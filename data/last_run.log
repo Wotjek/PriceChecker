@@ -1,177 +1,14 @@
 Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA', 'X0-CASSETTE', 'GX-DERAILLEUR', 'X0-CHAIN', 'XX-SL-POWERMETER', 'GARBARUK-40T-AERO']
 [KONFIG] SERPAPI_KEY: 64 znakow, odcisk sha256 31b3c0ca
 [KONFIG] SERPER_API_KEY: 40 znakow, odcisk sha256 246ee4c4
-[DISCOVERY] Silniki: ['serpapi', 'serpapi_shopping', 'serper', 'tavily', 'google']
-[DISCOVERY][serpapi] Blad zapytania 'Canyon S15 VCLS 2.0 CF seatpost': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Canyon+S15+VCLS+2.0+CF+seatpost&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'Canyon S15 VCLS 2.0 CF seatpost': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Canyon+S15+VCLS+2.0+CF+seatpost&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'Canyon S15 VCLS 2.0 CF seatpost': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Canyon+S15+VCLS+2.0+CF+seatpost&num=20&api_key=***&gl=it&google_domain=google.it
-[SHOPPING] Blad zapytania 'Canyon S15 VCLS 2.0 CF seatpost': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=Canyon+S15+VCLS+2.0+CF+seatpost&api_key=***&gl=de
-[SHOPPING] Blad zapytania 'Canyon S15 VCLS 2.0 CF seatpost': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=Canyon+S15+VCLS+2.0+CF+seatpost&api_key=***&gl=pl
-[SHOPPING] Blad zapytania 'Canyon S15 VCLS 2.0 CF seatpost': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=Canyon+S15+VCLS+2.0+CF+seatpost&api_key=***&gl=it
-[AUTH] serper: dostep odrzucony (HTTP 400) - wylaczam silnik do konca runu. HTTP 401/403: sprawdz odcisk sha256 klucza wyzej. HTTP 400 'not enough credits': konto Serper ma zero kredytow (darmowa pula 2500 jest jednorazowa, nie miesieczna) - lokalny licznik w data/serper_quota.json moze pokazywac wiecej niz naprawde zostalo (np. testy poza trackerem zuzywaja kredyty bez naszej wiedzy). Dokup kredyty na serper.dev albo czekaj na reset SerpAPI 1. dnia miesiaca.
-[AUTH] serper: poczatek odpowiedzi: {"message":"Not enough credits","statusCode":400}
-[AUTH] google: dostep odrzucony (HTTP 403) - wylaczam silnik do konca runu. Custom Search JSON API jest zamkniete dla nowych klientow (od 2026; starzy do 2027-01-01). Warstwa CSE dziala tylko na starych projektach Google Cloud - jesli nie masz takiego, usun sekrety GOOGLE_API_KEY/GOOGLE_CX.
-[AUTH] google: poczatek odpowiedzi: { "error": { "code": 403, "message": "This project does not have the access to Custom Search JSON API.", "errors": [ { "me
-[DISCOVERY][serpapi] Blad zapytania 'Canyon S15 VCLS Sattelstütze': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Canyon+S15+VCLS+Sattelst%C3%BCtze&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'Canyon S15 VCLS Sattelstütze': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Canyon+S15+VCLS+Sattelst%C3%BCtze&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'Canyon S15 VCLS Sattelstütze': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Canyon+S15+VCLS+Sattelst%C3%BCtze&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'Canyon S15 VCLS 2.0 27.2mm CF Seatpost': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Canyon+S15+VCLS+2.0+27.2mm+CF+Seatpost&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'Canyon S15 VCLS 2.0 27.2mm CF Seatpost': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Canyon+S15+VCLS+2.0+27.2mm+CF+Seatpost&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'Canyon S15 VCLS 2.0 27.2mm CF Seatpost': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Canyon+S15+VCLS+2.0+27.2mm+CF+Seatpost&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'Canyon S15 VCLS sztyca': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Canyon+S15+VCLS+sztyca&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'Canyon S15 VCLS sztyca': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Canyon+S15+VCLS+sztyca&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'Canyon S15 VCLS sztyca': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Canyon+S15+VCLS+sztyca&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY] Canyon S15 VCLS 2.0: +1 nowych URL-i (razem 221)
-[DISCOVERY][serpapi] Blad zapytania 'Infinity Bike Seat V1X saddle': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Infinity+Bike+Seat+V1X+saddle&num=20&api_key=***
-[SHOPPING] Blad zapytania 'Infinity Bike Seat V1X saddle': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=Infinity+Bike+Seat+V1X+saddle&api_key=***
-[DISCOVERY][serpapi] Blad zapytania 'Infinity Vegan V1X saddle': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Infinity+Vegan+V1X+saddle&num=20&api_key=***
-[DISCOVERY][serpapi] Blad zapytania '"IBS-V1X"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=%22IBS-V1X%22&num=20&api_key=***
-[DISCOVERY][serpapi] Blad zapytania 'Infinity Bike Seat V1X Sattel': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Infinity+Bike+Seat+V1X+Sattel&num=20&api_key=***
-[DISCOVERY][serpapi] Blad zapytania 'siodelko Infinity V1X': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=siodelko+Infinity+V1X&num=20&api_key=***
-[DISCOVERY] IBS-V1X: +7 nowych URL-i (razem 323)
-[DISCOVERY][serpapi] Blad zapytania '"00.7018.580.000"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=%2200.7018.580.000%22&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania '"00.7018.580.000"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=%2200.7018.580.000%22&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania '"00.7018.580.000"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=%2200.7018.580.000%22&num=20&api_key=***&gl=it&google_domain=google.it
-[SHOPPING] Blad zapytania '"00.7018.580.000"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=00.7018.580.000&api_key=***&gl=de
-[SHOPPING] Blad zapytania '"00.7018.580.000"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=00.7018.580.000&api_key=***&gl=pl
-[SHOPPING] Blad zapytania '"00.7018.580.000"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=00.7018.580.000&api_key=***&gl=it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 shift brake lever left': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+shift+brake+lever+left&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 shift brake lever left': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+shift+brake+lever+left&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 shift brake lever left': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+shift+brake+lever+left&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 Schalt-Bremshebel links': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+Schalt-Bremshebel+links&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 Schalt-Bremshebel links': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+Schalt-Bremshebel+links&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 Schalt-Bremshebel links': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+Schalt-Bremshebel+links&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 klamkomanetka lewa': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+klamkomanetka+lewa&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 klamkomanetka lewa': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+klamkomanetka+lewa&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 klamkomanetka lewa': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+klamkomanetka+lewa&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 leva freno cambio sinistra': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+leva+freno+cambio+sinistra&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 leva freno cambio sinistra': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+leva+freno+cambio+sinistra&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 leva freno cambio sinistra': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+leva+freno+cambio+sinistra&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 levier gauche': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+levier+gauche&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 levier gauche': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+levier+gauche&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 levier gauche': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+levier+gauche&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY] FORCE-AXS-LEWA: +12 nowych URL-i (razem 598)
-[DISCOVERY][serpapi] Blad zapytania '"710845916724"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=%22710845916724%22&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania '"710845916724"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=%22710845916724%22&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania '"710845916724"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=%22710845916724%22&num=20&api_key=***&gl=it&google_domain=google.it
-[SHOPPING] Blad zapytania '"710845916724"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=710845916724&api_key=***&gl=de
-[SHOPPING] Blad zapytania '"710845916724"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=710845916724&api_key=***&gl=pl
-[SHOPPING] Blad zapytania '"710845916724"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=710845916724&api_key=***&gl=it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 shift brake lever right': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+shift+brake+lever+right&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 shift brake lever right': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+shift+brake+lever+right&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 shift brake lever right': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+shift+brake+lever+right&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 Schalt-Bremshebel rechts': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+Schalt-Bremshebel+rechts&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 Schalt-Bremshebel rechts': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+Schalt-Bremshebel+rechts&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 Schalt-Bremshebel rechts': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+Schalt-Bremshebel+rechts&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 klamkomanetka prawa': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+klamkomanetka+prawa&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 klamkomanetka prawa': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+klamkomanetka+prawa&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 klamkomanetka prawa': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+klamkomanetka+prawa&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 leva freno cambio destra': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+leva+freno+cambio+destra&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 leva freno cambio destra': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+leva+freno+cambio+destra&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 leva freno cambio destra': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+leva+freno+cambio+destra&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 levier droit': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+levier+droit&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 levier droit': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+levier+droit&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM Force AXS E1 levier droit': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+Force+AXS+E1+levier+droit&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY] FORCE-AXS-PRAWA: +15 nowych URL-i (razem 598)
-[DISCOVERY][serpapi] Blad zapytania '"00.2418.126.000"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=%2200.2418.126.000%22&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania '"00.2418.126.000"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=%2200.2418.126.000%22&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania '"00.2418.126.000"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=%2200.2418.126.000%22&num=20&api_key=***&gl=it&google_domain=google.it
-[SHOPPING] Blad zapytania '"00.2418.126.000"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=00.2418.126.000&api_key=***&gl=de
-[SHOPPING] Blad zapytania '"00.2418.126.000"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=00.2418.126.000&api_key=***&gl=pl
-[SHOPPING] Blad zapytania '"00.2418.126.000"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=00.2418.126.000&api_key=***&gl=it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM X0 Eagle T-Type cassette XS-1295': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+X0+Eagle+T-Type+cassette+XS-1295&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM X0 Eagle T-Type cassette XS-1295': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+X0+Eagle+T-Type+cassette+XS-1295&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM X0 Eagle T-Type cassette XS-1295': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+X0+Eagle+T-Type+cassette+XS-1295&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM X0 Eagle Kassette T-Type': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+X0+Eagle+Kassette+T-Type&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM X0 Eagle Kassette T-Type': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+X0+Eagle+Kassette+T-Type&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM X0 Eagle Kassette T-Type': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+X0+Eagle+Kassette+T-Type&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM X0 Eagle kaseta T-Type': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+X0+Eagle+kaseta+T-Type&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM X0 Eagle kaseta T-Type': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+X0+Eagle+kaseta+T-Type&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM X0 Eagle kaseta T-Type': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+X0+Eagle+kaseta+T-Type&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM X0 Eagle cassetta T-Type': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+X0+Eagle+cassetta+T-Type&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM X0 Eagle cassetta T-Type': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+X0+Eagle+cassetta+T-Type&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM X0 Eagle cassetta T-Type': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+X0+Eagle+cassetta+T-Type&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY] X0-CASSETTE: +4 nowych URL-i (razem 341)
-[DISCOVERY][serpapi] Blad zapytania '"710845892929"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=%22710845892929%22&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania '"710845892929"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=%22710845892929%22&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania '"710845892929"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=%22710845892929%22&num=20&api_key=***&gl=it&google_domain=google.it
-[SHOPPING] Blad zapytania '"710845892929"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=710845892929&api_key=***&gl=de
-[SHOPPING] Blad zapytania '"710845892929"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=710845892929&api_key=***&gl=pl
-[SHOPPING] Blad zapytania '"710845892929"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=710845892929&api_key=***&gl=it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM GX Eagle AXS Transmission T-Type rear derailleur': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+GX+Eagle+AXS+Transmission+T-Type+rear+derailleur&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM GX Eagle AXS Transmission T-Type rear derailleur': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+GX+Eagle+AXS+Transmission+T-Type+rear+derailleur&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM GX Eagle AXS Transmission T-Type rear derailleur': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+GX+Eagle+AXS+Transmission+T-Type+rear+derailleur&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM GX Eagle Transmission Schaltwerk T-Type': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+GX+Eagle+Transmission+Schaltwerk+T-Type&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM GX Eagle Transmission Schaltwerk T-Type': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+GX+Eagle+Transmission+Schaltwerk+T-Type&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM GX Eagle Transmission Schaltwerk T-Type': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+GX+Eagle+Transmission+Schaltwerk+T-Type&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM GX Eagle Transmission przerzutka tylna': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+GX+Eagle+Transmission+przerzutka+tylna&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM GX Eagle Transmission przerzutka tylna': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+GX+Eagle+Transmission+przerzutka+tylna&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM GX Eagle Transmission przerzutka tylna': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+GX+Eagle+Transmission+przerzutka+tylna&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM GX Eagle Transmission deragliatore posteriore': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+GX+Eagle+Transmission+deragliatore+posteriore&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM GX Eagle Transmission deragliatore posteriore': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+GX+Eagle+Transmission+deragliatore+posteriore&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM GX Eagle Transmission deragliatore posteriore': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+GX+Eagle+Transmission+deragliatore+posteriore&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY] GX-DERAILLEUR: +9 nowych URL-i (razem 442)
-[DISCOVERY][serpapi] Blad zapytania '"710845891465"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=%22710845891465%22&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania '"710845891465"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=%22710845891465%22&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania '"710845891465"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=%22710845891465%22&num=20&api_key=***&gl=it&google_domain=google.it
-[SHOPPING] Blad zapytania '"710845891465"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=710845891465&api_key=***&gl=de
-[SHOPPING] Blad zapytania '"710845891465"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=710845891465&api_key=***&gl=pl
-[SHOPPING] Blad zapytania '"710845891465"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=710845891465&api_key=***&gl=it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM X0 Eagle T-Type Flattop chain': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+X0+Eagle+T-Type+Flattop+chain&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM X0 Eagle T-Type Flattop chain': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+X0+Eagle+T-Type+Flattop+chain&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM X0 Eagle T-Type Flattop chain': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+X0+Eagle+T-Type+Flattop+chain&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM X0 Eagle Flattop Kette T-Type': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+X0+Eagle+Flattop+Kette+T-Type&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM X0 Eagle Flattop Kette T-Type': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+X0+Eagle+Flattop+Kette+T-Type&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM X0 Eagle Flattop Kette T-Type': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+X0+Eagle+Flattop+Kette+T-Type&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM X0 Eagle Flattop łańcuch T-Type': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+X0+Eagle+Flattop+%C5%82a%C5%84cuch+T-Type&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM X0 Eagle Flattop łańcuch T-Type': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+X0+Eagle+Flattop+%C5%82a%C5%84cuch+T-Type&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM X0 Eagle Flattop łańcuch T-Type': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+X0+Eagle+Flattop+%C5%82a%C5%84cuch+T-Type&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'catena SRAM X0 Eagle Flattop T-Type': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=catena+SRAM+X0+Eagle+Flattop+T-Type&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'catena SRAM X0 Eagle Flattop T-Type': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=catena+SRAM+X0+Eagle+Flattop+T-Type&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'catena SRAM X0 Eagle Flattop T-Type': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=catena+SRAM+X0+Eagle+Flattop+T-Type&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY] X0-CHAIN: +18 nowych URL-i (razem 293)
-[DISCOVERY][serpapi] Blad zapytania '"710845886294"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=%22710845886294%22&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania '"710845886294"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=%22710845886294%22&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania '"710845886294"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=%22710845886294%22&num=20&api_key=***&gl=it&google_domain=google.it
-[SHOPPING] Blad zapytania '"710845886294"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=710845886294&api_key=***&gl=de
-[SHOPPING] Blad zapytania '"710845886294"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=710845886294&api_key=***&gl=pl
-[SHOPPING] Blad zapytania '"710845886294"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=710845886294&api_key=***&gl=it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM XX SL Eagle AXS Transmission Power Meter spider': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+XX+SL+Eagle+AXS+Transmission+Power+Meter+spider&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM XX SL Eagle AXS Transmission Power Meter spider': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+XX+SL+Eagle+AXS+Transmission+Power+Meter+spider&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM XX SL Eagle AXS Transmission Power Meter spider': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+XX+SL+Eagle+AXS+Transmission+Power+Meter+spider&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM XX SL Eagle Powermeter Spider AXS': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+XX+SL+Eagle+Powermeter+Spider+AXS&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM XX SL Eagle Powermeter Spider AXS': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+XX+SL+Eagle+Powermeter+Spider+AXS&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM XX SL Eagle Powermeter Spider AXS': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+XX+SL+Eagle+Powermeter+Spider+AXS&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM XX SL Eagle Transmission Leistungsmesser': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+XX+SL+Eagle+Transmission+Leistungsmesser&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM XX SL Eagle Transmission Leistungsmesser': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+XX+SL+Eagle+Transmission+Leistungsmesser&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM XX SL Eagle Transmission Leistungsmesser': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+XX+SL+Eagle+Transmission+Leistungsmesser&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'SRAM XX SL Eagle pomiar mocy pajak': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+XX+SL+Eagle+pomiar+mocy+pajak&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'SRAM XX SL Eagle pomiar mocy pajak': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+XX+SL+Eagle+pomiar+mocy+pajak&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'SRAM XX SL Eagle pomiar mocy pajak': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=SRAM+XX+SL+Eagle+pomiar+mocy+pajak&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY] XX-SL-POWERMETER: +12 nowych URL-i (razem 389)
-[DISCOVERY][serpapi] Blad zapytania '"590744166698"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=%22590744166698%22&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania '"590744166698"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=%22590744166698%22&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania '"590744166698"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=%22590744166698%22&num=20&api_key=***&gl=it&google_domain=google.it
-[SHOPPING] Blad zapytania '"590744166698"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=590744166698&api_key=***&gl=de
-[SHOPPING] Blad zapytania '"590744166698"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=590744166698&api_key=***&gl=pl
-[SHOPPING] Blad zapytania '"590744166698"': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google_shopping&q=590744166698&api_key=***&gl=it
-[DISCOVERY][serpapi] Blad zapytania 'Garbaruk MTB Aero chainring 40T thread mount': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Garbaruk+MTB+Aero+chainring+40T+thread+mount&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'Garbaruk MTB Aero chainring 40T thread mount': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Garbaruk+MTB+Aero+chainring+40T+thread+mount&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'Garbaruk MTB Aero chainring 40T thread mount': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Garbaruk+MTB+Aero+chainring+40T+thread+mount&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'Garbaruk koronka Aero 40T okragla': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Garbaruk+koronka+Aero+40T+okragla&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'Garbaruk koronka Aero 40T okragla': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Garbaruk+koronka+Aero+40T+okragla&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'Garbaruk koronka Aero 40T okragla': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Garbaruk+koronka+Aero+40T+okragla&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY][serpapi] Blad zapytania 'Garbaruk Kettenblatt Aero 40T rund': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Garbaruk+Kettenblatt+Aero+40T+rund&num=20&api_key=***&gl=de&google_domain=google.de
-[DISCOVERY][serpapi] Blad zapytania 'Garbaruk Kettenblatt Aero 40T rund': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Garbaruk+Kettenblatt+Aero+40T+rund&num=20&api_key=***&gl=pl&google_domain=google.pl
-[DISCOVERY][serpapi] Blad zapytania 'Garbaruk Kettenblatt Aero 40T rund': 429 Client Error: Too Many Requests for url: https://serpapi.com/search.json?engine=google&q=Garbaruk+Kettenblatt+Aero+40T+rund&num=20&api_key=***&gl=it&google_domain=google.it
-[DISCOVERY] GARBARUK-40T-AERO: +18 nowych URL-i (razem 435)
+[DISCOVERY] Light FIRE - pomijam discovery, tylko monitoring znanych URL-i (limit SerpAPI nietkniety)
 [SERPAPI] Limit: pozostalo 0 z 250 (zuzyte w tym miesiacu: 250)
 [FX] Kursy NBP pobrane (33 walut)
 [MONITOR] Canyon S15 VCLS 2.0: sprawdzam 221 URL-i
   + canyon.com: 199.99 EUR = 891.08 PLN
-[BROWSER] Start headless Chromium (fallback na blokady botow)
-  - handsonbike.blogspot.com: HTTP 429 (przegladarka tez nie przeszla)
+  ~ handsonbike.blogspot.com: brak ceny, ale znalazlem 3 link(i) produktowe - sprawdzam
   + canyon.com: 199.99 EUR = 891.08 PLN
+[BROWSER] Start headless Chromium (fallback na blokady botow)
   - velonova.lt: HTTP 403 (przegladarka tez nie przeszla)
   + canyon.com: 909.99 PLN = 909.99 PLN
   - mtbiker.pl: niedostepny (discontinued)
@@ -192,7 +29,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   + canyon.com: 199.99 EUR = 891.08 PLN
   - rennrad-news.de: HTTP 403 (przegladarka tez nie przeszla)
   ~ kleinanzeigen.de: brak ceny, ale znalazlem 3 link(i) produktowe - sprawdzam
-  ~ cyclingclaude.de: brak ceny, ale znalazlem 3 link(i) produktowe - sprawdzam
+  - cyclingclaude.de: brak danych o cenie (typy na stronie: blogposting, breadcrumblist, hentry, imageobject, newsmediaorganization, organization, person, webpage, website)
   - canyon.com: brak wymaganych slow (s15) - pomijam
   - testberichte.de: brak danych o cenie (typy na stronie: breadcrumblist, organization, product)
   + canyon.com: 909.99 PLN = 909.99 PLN
@@ -226,7 +63,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - road.cc: brak danych o cenie (typy na stronie: discussionforumposting)
   - buycycle.com: pomijam (blokada potwierdzona w tym runie)
   - mtbiker.de: niedostepny (discontinued)
-  - easypath.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - easypath.pl: blad pobierania (ReadTimeout)
   - canyon.com: brak wymaganych slow (s15) - pomijam
   + canyon.com: 5099.0 CZK = 929.04 PLN
   - mtbiker.cz: niedostepny (discontinued)
@@ -304,7 +141,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - mtbiker.it: niedostepny (discontinued)
   - manualslib.de: HTTP 403 (przegladarka tez nie przeszla)
   - mtbiker.pl: HTTP 404
-  - bikeroar.com: blad pobierania (ConnectionError)
+  - bikeroar.com: brak danych o cenie (typy na stronie: organization, website)
   - mtbiker.pl: HTTP 404
   - canyon.com: brak wymaganych slow (s15) - pomijam
   - theokrgroup.com: brak danych o cenie (typy na stronie: brak JSON-LD)
@@ -390,12 +227,14 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - tavily.com: brak danych o cenie (typy na stronie: webpage)
   - canyon.com: waluta USD poza dozwolonym regionem - pomijam
   - pitchbook.com: HTTP 403 (przegladarka tez nie przeszla)
+  - handsonbike.blogspot.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  + handsonbike.blogspot.com: blokada ominieta headless Chromium
+  - handsonbike.blogspot.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  + handsonbike.blogspot.com: blokada ominieta headless Chromium
+  - handsonbike.blogspot.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - kleinanzeigen.de: brak danych o cenie (typy na stronie: imageobject, website)
   - kleinanzeigen.de: brak danych o cenie (typy na stronie: website)
   - kleinanzeigen.de: brak danych o cenie (typy na stronie: website)
-  - cyclingclaude.de: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - cyclingclaude.de: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - cyclingclaude.de: brak danych o cenie (typy na stronie: breadcrumblist, collectionpage, newsmediaorganization, organization, website)
 [MONITOR] IBS-V1X: sprawdzam 323 URL-i
   ~ infinitybikeseat.com: brak ceny, ale znalazlem 3 link(i) produktowe - sprawdzam
   - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, organization, webpage, website)
@@ -515,7 +354,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - swingtalks.com: brak danych o cenie (typy na stronie: breadcrumblist, collectionpage, organization, website)
   - picclick.es: pomijam (blokada potwierdzona w tym runie)
   - infinitybikeseat.com: brak danych o cenie (typy na stronie: article, breadcrumblist, imageobject, organization, person, webpage, website)
-  - olx.pl: HTTP 202
+  - olx.pl: brak wymaganych slow (v1x) - pomijam
   - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
   - primepulselink.org: blad pobierania (ConnectionError)
   - rba-digital.com: brak danych o cenie (typy na stronie: brak JSON-LD)
@@ -688,7 +527,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - sprzedajemy.pl: brak danych o cenie (typy na stronie: breadcrumblist, itemlist)
   - mapquest.com: HTTP 202
   - mapquest.com: HTTP 202
-  - pl.thefreedictionary.com: HTTP 403 (przegladarka tez nie przeszla)
+  - pl.thefreedictionary.com: brak danych o cenie (typy na stronie: website)
   - mapquest.com: HTTP 202
   - mapquest.com: HTTP 202
   - infiniti.com: brak danych o cenie (typy na stronie: organization, videoobject)
@@ -747,8 +586,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - r2-bike.com: HTTP 403 (przegladarka tez nie przeszla)
   - worldwidecyclery.com: waluta USD poza dozwolonym regionem - pomijam
   - bike-discount.de: HTTP 403 (przegladarka tez nie przeszla)
-  + powermetercity.com: blokada ominieta headless Chromium
-  - powermetercity.com: brak wymaganych slow (left) - pomijam
+  - powermetercity.com: HTTP 403 (przegladarka tez nie przeszla)
   - bikable.com: niedostepny (outofstock)
   - r2-bike.com: pomijam (blokada potwierdzona w tym runie)
   ~ starbike.com: brak ceny, ale znalazlem 3 link(i) produktowe - sprawdzam
@@ -776,8 +614,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - spokex.com: niedostepny (outofstock)
   - racycles.com: brak wymaganych slow (force, left) - pomijam
   - seattleelectricbike.net: brak wymaganych slow (left) - pomijam
-  + powermetercity.com: blokada ominieta headless Chromium
-  - powermetercity.com: brak wymaganych slow (left) - pomijam
+  - powermetercity.com: pomijam (blokada potwierdzona w tym runie)
   - treefortbikes.com: niedostepny (outofstock)
   - tnc-hamburg.com: 846.12 PLN poza widelkami [1000.0..2600.0] - pomijam
   - procycle-parts.de: brak danych o cenie (typy na stronie: organization)
@@ -1002,13 +839,13 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bikestacja.pl: brak wymaganych slow (force, left) - pomijam
   - bike-discount.de: pomijam (blokada potwierdzona w tym runie)
   - ciclimattio.com: brak wymaganych slow (force) - pomijam
-  - ridewill.it: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - ridewill.it: blad pobierania (ReadTimeout)
   - alltricks.it: HTTP 403 (przegladarka tez nie przeszla)
   - shop.eatsleepcycle.com: waluta USD poza dozwolonym regionem - pomijam
   - bikeacademyshop.com: HTTP 403 (przegladarka tez nie przeszla)
   - ciclimattio.com: niedostepny (outofstock)
   - pedalmoto.com: brak wymaganych slow (left) - pomijam
-  + terra-bike.com: 304.0 EUR = 1354.5 PLN [EAN niepotwierdzony]
+  - terra-bike.com: HTTP 522
   - sanferbike.com: pomijam (blokada potwierdzona w tym runie)
   - bike24.es: pomijam (blokada potwierdzona w tym runie)
   - bikeacademyshop.com: pomijam (blokada potwierdzona w tym runie)
@@ -1020,14 +857,12 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - allbike.dk: HTTP 403 (przegladarka tez nie przeszla)
   - bike-components.de: niedostepny (backorder)
   - bici.cc: brak wymaganych slow (axs, left) - pomijam
-  + powermetercity.com: blokada ominieta headless Chromium
-  - powermetercity.com: brak wymaganych slow (force, left) - pomijam
+  - powermetercity.com: pomijam (blokada potwierdzona w tym runie)
   - idealo.fr: pomijam (blokada potwierdzona w tym runie)
   - idealo.es: pomijam (blokada potwierdzona w tym runie)
   - ccache.cc: waluta USD poza dozwolonym regionem - pomijam
   - tradeinn.com: brak danych o cenie (typy na stronie: faqpage, organization, webpage)
-  + powermetercity.com: blokada ominieta headless Chromium
-  - powermetercity.com: brak wymaganych slow (force, left) - pomijam
+  - powermetercity.com: pomijam (blokada potwierdzona w tym runie)
   - probikesupply.com: waluta USD poza dozwolonym regionem - pomijam
   - tradeinn.com: brak danych o cenie (typy na stronie: faqpage, organization, webpage)
   - bike-mailorder.com: brak wymaganych slow (left) - pomijam
@@ -1053,7 +888,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - lordgunbicycles.com: pomijam (blokada potwierdzona w tym runie)
   - it.wikipedia.org: brak danych o cenie (typy na stronie: article)
   - pro-mstore.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - ridewill.it: brak danych o cenie (typy na stronie: collectionpage)
+  - ridewill.it: blad pobierania (ReadTimeout)
   - odeon.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
   - royalvelofrance.fr: brak danych o cenie (typy na stronie: brak JSON-LD)
   - wareega.com: brak danych o cenie (typy na stronie: https://schema.org/breadcrumblist, https://schema.org/product)
@@ -1109,7 +944,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - google.de: brak danych o cenie (typy na stronie: brak JSON-LD)
   - velofactory.ch: pomijam (blokada potwierdzona w tym runie)
   - lordgunbicycles.com: pomijam (blokada potwierdzona w tym runie)
-  - ridewill.it: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - ridewill.it: blad pobierania (ReadTimeout)
   - lvr-cycles.com: pomijam (blokada potwierdzona w tym runie)
   - bike-cafe.fr: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, newsarticle, organization, person, webpage, website)
   + culturevelo.com: 380.0 EUR = 1693.13 PLN [EAN OK]
@@ -1365,7 +1200,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - spokex.com: brak wymaganych slow (right) - pomijam
   - mikesbikes.com: brak wymaganych slow (force, right) - pomijam
   - competitivecyclist.com: HTTP 202
-  - powermetercity.com: blokada botow (przegladarka tez nie przeszla)
+  - powermetercity.com: pomijam (blokada potwierdzona w tym runie)
   - r2-bike.com: pomijam (blokada potwierdzona w tym runie)
   - tnc-hamburg.com: 935.23 PLN poza widelkami [1000.0..2600.0] - pomijam
   - otto.de: HTTP 400
@@ -1406,7 +1241,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - en.wikipedia.org: brak danych o cenie (typy na stronie: article)
   - worldwidecyclery.com: waluta USD poza dozwolonym regionem - pomijam
   - universalcycles.com: brak wymaganych slow (force, right) - pomijam
-  - universalcycles.com: blad pobierania (ConnectionError)
+  - universalcycles.com: HTTP 404
   - bike24.com: pomijam (blokada potwierdzona w tym runie)
   - treefortbikes.com: waluta USD poza dozwolonym regionem - pomijam
   - epic-cycles.com: brak danych o cenie (typy na stronie: breadcrumblist, itemlist, organization)
@@ -1451,7 +1286,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   + bike-components.de: 359.0 EUR = 1599.56 PLN [EAN niepotwierdzony]
   - cyklozitny.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
   - bike24.com: pomijam (blokada potwierdzona w tym runie)
-  - pichon.fr: blad pobierania (ReadTimeout)
+  - pichon.fr: brak danych o cenie (typy na stronie: brak JSON-LD)
   - seven-equipement.fr: brak wymaganych slow (force, axs, right) - pomijam
   - provence-outillage.fr: brak danych o cenie (typy na stronie: itempage)
   - clairefontaine.com: brak danych o cenie (typy na stronie: brak JSON-LD)
@@ -1524,7 +1359,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - francesconibike.com: brak wymaganych slow (force, right) - pomijam
   - francesconibike.com: brak wymaganych slow (force, right) - pomijam
   - cingolanibikeshop.com: brak wymaganych slow (right) - pomijam
-  + terra-bike.com: 304.0 EUR = 1354.5 PLN [EAN OK]
+  - terra-bike.com: HTTP 522
   + materiel-velo.es: 228.32 EUR = 1017.3 PLN [EAN niepotwierdzony]
   - fabreguesbicicletas.com: pomijam (blokada potwierdzona w tym runie)
   - deporvillage.com: HTTP 403 (przegladarka tez nie przeszla)
@@ -1818,7 +1653,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - baldersbychurch.com: HTTP 404
   - jmpbteile.de: brak danych o cenie (typy na stronie: brak JSON-LD)
   - mapquest.com: HTTP 202
-  - olx.pl: brak wymaganych slow (axs, right) - pomijam
+  + olx.pl: 1800.0 PLN = 1800.0 PLN [EAN niepotwierdzony]
   - bike-rs.pl: brak danych o cenie (typy na stronie: breadcrumblist, http://schema.org/product, onlinestore, product)
   - evolutionbikes.it: niedostepny (outofstock)
   - velofactory.ch: pomijam (blokada potwierdzona w tym runie)
@@ -1916,7 +1751,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - alltricks.it: pomijam (blokada potwierdzona w tym runie)
   - bike-discount.de: pomijam (blokada potwierdzona w tym runie)
   - lordgunbicycles.com: pomijam (blokada potwierdzona w tym runie)
-  - school360life.com: HTTP 403 (przegladarka tez nie przeszla)
+  - school360life.com: brak wymaganych slow (right) - pomijam
   - trekclermont.com: brak wymaganych slow (right) - pomijam
   - epic-cycles.com: brak danych o cenie (typy na stronie: breadcrumblist, itemlist, organization)
   - theproscloset.com: brak danych o cenie (typy na stronie: bikestore, breadcrumblist, webpage)
@@ -2541,7 +2376,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bike24.lu: pomijam (blokada potwierdzona w tym runie)
   - idealo.fr: pomijam (blokada potwierdzona w tym runie)
   - gambacicli.fr: pomijam (blokada potwierdzona w tym runie)
-  - univers-carbone.com: HTTP 403 (przegladarka tez nie przeszla)
+  - univers-carbone.com: brak wymaganych slow (transmission, derailleur) - pomijam
   - alltricks.com: pomijam (blokada potwierdzona w tym runie)
   - vttae.fr: brak danych o cenie (typy na stronie: article, breadcrumblist, imageobject, person, webpage, website)
   - bike24.es: pomijam (blokada potwierdzona w tym runie)
@@ -2773,8 +2608,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - vitalbikechains.com: brak wymaganych slow (flattop) - pomijam
   + bikestacja.pl: 80.53 EUR = 358.81 PLN [EAN OK]
   - en.wiktionary.org: brak danych o cenie (typy na stronie: brak JSON-LD)
-  + merriam-webster.com: blokada ominieta headless Chromium
-  - merriam-webster.com: brak danych o cenie (typy na stronie: audioobject, book, definedterm, definedtermset, webpage, website)
+  - merriam-webster.com: HTTP 403 (przegladarka tez nie przeszla)
   - catena.com: brak danych o cenie (typy na stronie: organization, website)
   - catenagroup.es: brak danych o cenie (typy na stronie: breadcrumblist, organization, webpage, website)
   - catena-x.net: brak danych o cenie (typy na stronie: breadcrumblist, webpage, website)
@@ -2885,7 +2719,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - lordgunbicycles.es: pomijam (blokada potwierdzona w tym runie)
   - wysepka.pl: 349.99 PLN poza widelkami [350.0..900.0] - pomijam
   - jensonusa.com: pomijam (blokada potwierdzona w tym runie)
-  - ridewill.it: blad pobierania (ConnectTimeout)
+  - ridewill.it: brak danych o cenie (typy na stronie: brak JSON-LD)
   + all4cycling.com: 84.9 EUR = 378.28 PLN [EAN OK]
   + probikeshop.it: 91.79 EUR = 408.98 PLN [EAN OK]
   - bike24.it: pomijam (blokada potwierdzona w tym runie)
@@ -2894,14 +2728,14 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - lamacycles.com: waluta CAD poza dozwolonym regionem - pomijam
   - bicispasaje.es: pomijam (blokada potwierdzona w tym runie)
   + bici10.com: 104.96 EUR = 467.66 PLN [EAN OK]
-  - ridewill.it: blad pobierania (ReadTimeout)
+  - ridewill.it: brak danych o cenie (typy na stronie: brak JSON-LD)
   - maciag-offroad.de: brak wymaganych slow (flattop) - pomijam
   - ibksport.de: HTTP 404
   - zweiradnetz.de: brak wymaganych slow (flattop) - pomijam
   - bike4all.pl: brak wymaganych slow (x0, flattop, chain) - pomijam
   - hollandbikeshop.com: niedostepny (outofstock)
   - bikesystem.pl: brak danych o cenie (typy na stronie: itemlist)
-  - cyklobest.cz: brak wymaganych slow (flattop) - pomijam
+  - cyklobest.cz: HTTP 503 (przegladarka tez nie przeszla)
   - rosebikes.fr: brak wymaganych slow (flattop) - pomijam
   - trodo.fr: HTTP 403 (przegladarka tez nie przeszla)
   - bike24.fr: pomijam (blokada potwierdzona w tym runie)
@@ -2961,7 +2795,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - pianetamountainbike.it: brak danych o cenie (typy na stronie: newsarticle)
   + absolubike.fr: 108.0 EUR = 481.2 PLN [EAN niepotwierdzony]
   - bike24.com: pomijam (blokada potwierdzona w tym runie)
-  - bike-mailorder.com: 1544.62 PLN poza widelkami [350.0..900.0] - pomijam
+  - bike-mailorder.com: 1545.51 PLN poza widelkami [350.0..900.0] - pomijam
   - merlincycles.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   + francesconibike.com: 82.91 EUR = 369.41 PLN [EAN OK]
   - tudetic.com: HTTP 429 (przegladarka tez nie przeszla)
@@ -2970,7 +2804,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bikesnboards.de: brak wymaganych slow (flattop) - pomijam
   - ibksport.de: HTTP 404
   - rei.com: blad pobierania (ReadTimeout)
-  - landrys.com: HTTP 404
+  - landrys.com: waluta USD poza dozwolonym regionem - pomijam
   - jensonusa.com: pomijam (blokada potwierdzona w tym runie)
   - leagueoutfitters.com: niedostepny (outofstock)
   - bike24.it: pomijam (blokada potwierdzona w tym runie)
@@ -3096,7 +2930,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bike-discount.de: pomijam (blokada potwierdzona w tym runie)
   - ridewill.it: brak danych o cenie (typy na stronie: brak JSON-LD)
   - taddeistore.com: pomijam (blokada potwierdzona w tym runie)
-  - hollandbikeshop.com: blad pobierania (ConnectionError)
+  + hollandbikeshop.com: 367.95 EUR = 1639.44 PLN [EAN OK]
   + bortonemoto.com: 389.0 EUR = 1733.23 PLN [EAN niepotwierdzony]
   - pepebike.cz: 10385.22 PLN poza widelkami [1500.0..3200.0] - pomijam
   - hupnakolo.cz: 4513.09 PLN poza widelkami [1500.0..3200.0] - pomijam
@@ -3116,9 +2950,10 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   + brabantia.com: blokada ominieta headless Chromium
   - brabantia.com: brak wymaganych slow (xx, sl, power meter) - pomijam
   - amazon.com.be: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - picksly.fr: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - picksly.fr: blad pobierania (ReadTimeout)
   - rotoruabike.com: brak wymaganych slow (power meter) - pomijam
   - urbanobike.es: brak wymaganych slow (xx, sl, power meter) - pomijam
+  ! przegladarka: blad (Error) - restart Chromium
   - ciclosartia.com: HTTP 403 (przegladarka tez nie przeszla)
   - bikesuperior.com: 14253.46 PLN poza widelkami [1500.0..3200.0] - pomijam
   - leendersfietsen.nl: 5614.06 PLN poza widelkami [1500.0..3200.0] - pomijam
@@ -3180,7 +3015,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bike-discount.de: pomijam (blokada potwierdzona w tym runie)
   - bikesuperior.com: 14253.46 PLN poza widelkami [1500.0..3200.0] - pomijam
   - r2-bike.com: pomijam (blokada potwierdzona w tym runie)
-  - cycling-parts.ch: blad pobierania (ConnectTimeout)
+  - cycling-parts.ch: 9628.22 PLN poza widelkami [1500.0..3200.0] - pomijam
   - actionsports.de: 5279.44 PLN poza widelkami [1500.0..3200.0] - pomijam
   - spoke.cz: 9486.97 PLN poza widelkami [1500.0..3200.0] - pomijam
   - raaad.de: niedostepny (outofstock)
@@ -3212,6 +3047,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - cyklozitny.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
   - bikero.cz: niedostepny (outofstock)
   - wiflux.fr: brak danych o cenie (typy na stronie: organization)
+[BROWSER] Start headless Chromium (fallback na blokady botow)
   - komparzon.com: HTTP 503 (przegladarka tez nie przeszla)
   - fnac.com: pomijam (blokada potwierdzona w tym runie)
   - 123comparer.fr: brak wymaganych slow (xx, power meter) - pomijam
@@ -3328,7 +3164,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - centrumrowerowe.pl: brak wymaganych slow (xx, sl, power meter) - pomijam
   - walmart.com: brak danych o cenie (typy na stronie: webpage)
   - excelsports.com: brak wymaganych slow (xx, sl) - pomijam
-  - landrys.com: HTTP 404
+  - landrys.com: waluta USD poza dozwolonym regionem - pomijam
   - spotbikes.com: niedostepny (outofstock)
   - sledshedshop.com: HTTP 404
   - benscycle.com: niedostepny (outofstock)
@@ -3383,11 +3219,10 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - en.wikipedia.org: brak danych o cenie (typy na stronie: article)
   - en.wikipedia.org: brak danych o cenie (typy na stronie: article)
   - cbinsights.com: brak danych o cenie (typy na stronie: breadcrumblist, corporation, faqpage, profilepage)
-  + marketbeat.com: blokada ominieta headless Chromium
-  - marketbeat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - marketbeat.com: HTTP 403 (przegladarka tez nie przeszla)
   - cbinsights.com: brak danych o cenie (typy na stronie: breadcrumblist, corporation, profilepage)
   - coinmarketcap.com: brak danych o cenie (typy na stronie: breadcrumblist, faqpage)
-  - hollandbikeshop.com: 4450.48 PLN poza widelkami [1500.0..3200.0] - pomijam
+  - hollandbikeshop.com: 4435.47 PLN poza widelkami [1500.0..3200.0] - pomijam
   - jensonusa.com: pomijam (blokada potwierdzona w tym runie)
   - backcountry.com: HTTP 202
   - mapquest.com: HTTP 202
@@ -3531,7 +3366,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - galaxus.fr: HTTP 403 (przegladarka tez nie przeszla)
 [BROWSER] Start headless Chromium (fallback na blokady botow)
   - fr.kompass.com: HTTP 403 (przegladarka tez nie przeszla)
-  - kstools.fr: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - kstools.fr: brak wymaganych slow (garbaruk, aero) - pomijam
   - secomp.fr: brak danych o cenie (typy na stronie: breadcrumblist)
   - maxoutil.com: HTTP 403 (przegladarka tez nie przeszla)
   - sonepar.fr: brak danych o cenie (typy na stronie: organization)
@@ -3544,9 +3379,8 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - elmaestrodelailuminacion.es: brak wymaganych slow (garbaruk, aero) - pomijam
   - fnac.es: HTTP 403 (przegladarka tez nie przeszla)
   - worten.es: HTTP 403 (przegladarka tez nie przeszla)
-  + carrefour.es: blokada ominieta headless Chromium
-  - carrefour.es: brak wymaganych slow (garbaruk, aero) - pomijam
-  - cincodias.elpais.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - carrefour.es: HTTP 403 (przegladarka tez nie przeszla)
+  - cincodias.elpais.com: HTTP 403 (przegladarka tez nie przeszla)
   - bol.com: HTTP 403 (przegladarka tez nie przeszla)
   ! przegladarka: blad (Error) - restart Chromium
   - galaxus.nl: HTTP 403 (przegladarka tez nie przeszla)
@@ -3661,7 +3495,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - carrefour.fr: pomijam (blokada potwierdzona w tym runie)
   - kaufland.fr: HTTP 403 (przegladarka tez nie przeszla)
   - worten.es: pomijam (blokada potwierdzona w tym runie)
-  - cincodias.elpais.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - cincodias.elpais.com: pomijam (blokada potwierdzona w tym runie)
   - rossellimac.es: brak wymaganych slow (garbaruk, aero) - pomijam
   - worten.es: pomijam (blokada potwierdzona w tym runie)
   - galaxus.nl: pomijam (blokada potwierdzona w tym runie)
@@ -3735,11 +3569,11 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - carrefour.fr: pomijam (blokada potwierdzona w tym runie)
   - claudebernard.fr: brak danych o cenie (typy na stronie: brak JSON-LD)
   - leroymerlin.es: HTTP 403 (przegladarka tez nie przeszla)
-  - cincodias.elpais.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - cincodias.elpais.com: pomijam (blokada potwierdzona w tym runie)
   - acae.es: brak danych o cenie (typy na stronie: brak JSON-LD)
   - euroelectronics.eu: brak danych o cenie (typy na stronie: brak JSON-LD)
   - expansion.com: brak danych o cenie (typy na stronie: breadcrumblist, localbusiness)
-  - empresite.eleconomista.es: HTTP 429 (przegladarka tez nie przeszla)
+  - empresite.eleconomista.es: brak danych o cenie (typy na stronie: webpage)
   - axesor.es: brak danych o cenie (typy na stronie: breadcrumblist, faqpage, itemlist, organization, sitenavigationelement)
   - einforma.com: brak danych o cenie (typy na stronie: breadcrumblist, faqpage, organization, webpage)
   - ranking-empresas.lasprovincias.es: brak danych o cenie (typy na stronie: localbusiness, newsarticle, webpage)
@@ -3776,7 +3610,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - eveandersson.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - 17track.net: brak danych o cenie (typy na stronie: breadcrumblist)
   - zwieger.pl: HTTP 404
-  - okcaller.com: HTTP 202
+  - okcaller.com: HTTP 429 (przegladarka tez nie przeszla)
   - camelcamelcamel.com: HTTP 403 (przegladarka tez nie przeszla)
   - werth-metrology.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - axevotech.eu: pomijam (blokada potwierdzona w tym runie)
@@ -3883,9 +3717,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - lowes.com: pomijam (blokada potwierdzona w tym runie)
   - lowes.com: pomijam (blokada potwierdzona w tym runie)
   - hammerandhowl.com: waluta USD poza dozwolonym regionem - pomijam
-[BROWSER] Start headless Chromium (fallback na blokady botow)
-  + marketbeat.com: blokada ominieta headless Chromium
-  - marketbeat.com: brak danych o cenie (typy na stronie: breadcrumblist, corporation, sitenavigationelement, webpage)
+  - marketbeat.com: pomijam (blokada potwierdzona w tym runie)
   - mapquest.com: HTTP 202
   - cyklomania.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
   - cyklomania.pl: HTTP 404
@@ -3898,17 +3730,19 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - garbaruk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - garbaruk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - garbaruk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-[MONITOR] IBS-V1X: blind spoty do sprawdzenia przez Google: atypikwear.com, bikeforums.net, bowhunterssupplystore.com, britannica.com, businessinsider.com, caravelselect.com, diamondtechnique.com, dickssportinggoods.com, gearjunkie.com, golf.fandom.com, golfgalaxy.com, golfpass.com, goodrx.com, iccbusinessproducts.com, indeed.com, infinity-saddle.de, jtoudnqznwmu.lol, lifestylecollection.mbusa.com, lostgolfballs.com, m.alibaba.com, mapquest.com, martechfiresolutions.com, mountaingenius.org, olx.pl, pgn-nuenen.nl, picclick.es, pl.thefreedictionary.com, precise-performance.co.uk, primepulselink.org, prodieselparts.com, projectcece.com, pubs.acs.org, racearoundpoland.pl, rocketreach.co, store.dish.com, titleist.ca, titleist.co.kr, titleist.co.uk, titleist.com, titleist.eu, titleist.in.th, titleist.se, todays-golfer.com, tractorsupply.com, tracxn.com, virginiachronicle.com, weightweenies.starbike.com, wills-vegan-shoes.in, x.com, xfinity.com
-[MONITOR] FORCE-AXS-LEWA: blind spoty do sprawdzenia przez Google: allbike.dk, alltricks.com, alltricks.de, alltricks.fr, alltricks.it, baldersbychurch.com, bdc-mag.com, bike-discount.de, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fr, bike24.it, bike24.lu, bike24.pl, bikeacademyshop.com, bikecomponenti.com, bikeimport.ch, bikesportworld.de, britannica.com, buycycle.com, carlsbadinn.com, competitivecyclist.com, creoproject.pl, cryptorank.io, cyclehubbox.com, decathlon.pl, deporvillage.de, deporvillage.it, deporvillage.pl, dialedcyclinglab.com, elvmotors.com, exactlywhatistime.com, fabreguesbicicletas.com, fahrradteiledirekt.com, galaxus.it, gambacicli.com, gambacicli.fr, ibksport.es, ibksport.eu, idealo.es, idealo.fr, indeed.com, intheknowcycling.com, jensonusa.com, lordgun.com, lordgun.de, lordgunbicycles.com, lordgunbicycles.es, lordgunbicycles.fr, lvr-cycles.com, mapquest.com, movatik.com, nencinisport.it, parcosanpaolo.it, r2-bike.com, rower.com.pl, sanferbike.com, shop.free-bike.net, sprint-rowery.pl, starbike.com, tracxn.com, troc-velo.com, vcelisvet.cz, veloabike.pl, velofactory.ch, velondo.at, velondo.it, velondo.pl, velonova.ee, velopoint.pl, zoominfo.com
 [MONITOR] X0-CASSETTE: blind spoty do sprawdzenia przez Google: alfashirt.com, allbike.dk, alltricks.com, alltricks.de, alltricks.es, alltricks.fr, alltricks.it, alltricks.nl, bicispasaje.es, bike-discount.de, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.it, bike24.lu, bike24.nl, bike24.pl, bikeexchange.com, bikefast.pl, bikeimport.ch, buycycle.com, clcbike.com, community.mtb-mag.com, competitivecyclist.com, crunchbase.com, cyklomania.pl, decathlon.it, deporvillage.de, deporvillage.nl, deporvillage.pl, dieguteseiteberlin.de, fabreguesbicicletas.com, fiets.nl, gambacicli.com, gambacicli.fr, hb61bikes.com, idealo.es, idealo.fr, jensonusa.com, kazety.heureka.cz, kbike.es, kompletni-sady.heureka.cz, lordgun.com, lordgun.de, lordgunbicycles.com, lordgunbicycles.es, lordgunbicycles.fr, lvr-cycles.com, maklinbikeshop.com, mapquest.com, movatik.com, mytopbike.com, performancebike.com, pienarbikeshop.com, power-bikes.pl, powermetercity.com, probikeshop.de, prodieselparts.com, quantavici.com, r2-bike.com, rat-bikes.com, rei.com, rennrad-news.de, retezy.heureka.cz, ridewill.com, stashcycles.com, sunandski.com, tienda.benotto.com, usedbikes-ob.de, velofactory.ch, zonacycles.com, zumbistore.pl
-[MONITOR] XX-SL-POWERMETER: blind spoty do sprawdzenia przez Google: aktywnawyprawa.com, alltricks.es, alltricks.fr, alltricks.it, alltricks.nl, backcountry.com, bike-discount.de, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.lu, bike24.nl, bike24.pl, bikedepotonline.com, bikeimport.ch, carrefour.fr, chrissports.ch, chunkocycles.com, ciclosartia.com, competitivecyclist.com, cycling-parts.ch, cyclingweb.nl, cyklisticke-prislusenstvi.heureka.cz, cyklomania.pl, deporvillage.pl, eastcitycycles.com, erli.pl, erowery.pl, fnac.com, gambacicli.com, gambacicli.fr, hummibikes.com, ibkbike.com, ibkbike.fr, ibksport.com, ibksport.eu, jbi.bike, jensonusa.com, kastor-bike.erli.pl, kingcyclesport.com, komparzon.com, kompletni-sady.heureka.cz, landrys.com, lordgunbicycles.com, mapquest.com, n1bikes.com, nencinisport.it, performancebike.com, powermetercity.com, prontosoccorsoveterinarioroma.it, r2-bike.com, rei.com, ridewill.com, sledshedshop.com, starbike.com, taddeistore.com, veloabike.pl, velofactory.ch, velonova.ee, velonova.lt, weightweenies.starbike.com, zumbistore.pl
-[MONITOR] Canyon S15 VCLS 2.0: blind spoty do sprawdzenia przez Google: bikeroar.com, buycycle.com, dell.com, fiets.nl, fmaofns.com, handsonbike.blogspot.com, manualslib.de, mapquest.com, mtbiker.cz, mtbiker.pl, pitchbook.com, printables.com, rennrad-news.de, ricardo.ch, sets-robot.com, testbericht.de, tracxn.com, velonova.lt, weightweenies.starbike.com
-[MONITOR] FORCE-AXS-PRAWA: blind spoty do sprawdzenia przez Google: 3mpolska.pl, academiadetopografie.ro, alltricks.fr, alltricks.it, auto-doc.fr, autodoc.pl, baldersbychurch.com, bellatisport.com, bike-discount.de, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fr, bike24.it, bike24.lu, bike24.nl, bike24.pl, bikeacademyshop.com, bikefast.pl, birk.no, bretagne-materiaux.fr, buycycle.com, capsfc.org, chrissports.ch, competitivecyclist.com, cryptorank.io, cyklisticke-prislusenstvi.heureka.cz, cyklomania.pl, darfi.net, decathlon.de, deporvillage.com, deporvillage.de, deporvillage.it, eglisearena.com, fabreguesbicicletas.com, fnac.com, galaxus.de, gambacicli.com, gambacicli.fr, gastromania.pl, gtstore.cz, hygi.de, ibkbike.com, ibkbike.de, ibkbike.fr, ibksport.ch, ibksport.de, ibksport.es, idealo.es, idealo.fr, indeed.com, jensonusa.com, kola-radotin.cz, kompletni-sady.heureka.cz, kraftfahrrad.de, leboncoin.fr, lordgun.com, lordgun.de, lordgunbicycles.com, lordgunbicycles.fr, lvr-cycles.com, mapquest.com, nencinisport.it, otto.de, pajm.pl, papiermacherschule.at, pichon.fr, powermetercity.com, r2-bike.com, rat-bikes.com, rat-bikes.eu, rennrad-news.de, resocafecantineasso.fr, saintaubindecrosville.fr, sanferbike.com, school360life.com, servi-a.com, sklep.kadrzynski.pl, sprint-rowery.pl, tracxn.com, tradergames.fr, troc-velo.com, universalcycles.com, veloabike.pl, velodrom.cc, velofactory.ch, velonova.ee, velonova.lt, velopoint.pl, weightweenies.starbike.com
-[MONITOR] GARBARUK-40T-AERO: blind spoty do sprawdzenia przez Google: axevotech.eu, backcountry.com, batacz.cz, beko.com, belk.com, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.lu, bike24.nl, bike24.pl, binlist.io, bol.com, bruneau.nl, camelcamelcamel.com, carrefour.fr, competitivecyclist.com, cyklomania.pl, cz.kompass.com, digitalbayshop.it, elektro-produkt.cz, elektroshop.nl, empresite.eleconomista.es, es.kompass.com, fabreguesbicicletas.com, fcpeuro.com, fnac.com, fnac.es, fr.kompass.com, galaxus.de, galaxus.fr, galaxus.nl, gowork.pl, grabagun.com, hap.pl, homedepot.com, intermotors.pl, ipublimar.pl, it.kompass.com, kaufland.fr, kaufland.pl, kompass.com, leroymerlin.es, leroymerlin.fr, levelninesports.com, lordgun.com, lordgunbicycles.com, lowes.com, mapquest.com, maxoutil.com, mitap.cz, nfm.com, nl.kompass.com, nrpzs.uzis.cz, okcaller.com, owg.pl, pajm.pl, perfectplus.com.pl, pl.kompass.com, pl.rs-online.com, powermetercity.com, r2-bike.com, rennrad-news.de, schuurman-et.nl, shop.cec.com, shop.dece.cz, starbike.com, target.com, tellows.com, toolsxl.nl, traversbikes.com, turnermotorsport.com, weightweenies.starbike.com, worten.es, zoominfo.com, zwieger.pl
-[MONITOR] GX-DERAILLEUR: blind spoty do sprawdzenia przez Google: 2peaksbikes.com, abalos-tx.com, alberabike.fr, alltricks.com, alltricks.es, alltricks.fr, alltricks.it, alltricks.nl, ascekhn.com, benscycle.com, bike-discount.de, bike24.at, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.it, bike24.lu, bike24.nl, bike24.pl, bikefast.pl, bikegallery.cz, booniesbikes.com, buycycle.com, canadabicycleparts.com, carrefour.fr, chadjacksonpainting.com, codeval.es, competitivecyclist.com, deporvillage.pl, dispano.fr, dynamitebikelab.com, eagle.justrite.com, ebike-mag.com, emilebicyclettes.com, eubike.pl, eurodel.no, fiets.nl, fnac.com, gambacicli.com, gambacicli.fr, hb61bikes.com, hibike.com, ibksport.com, ibksport.fr, idealo.es, idealo.fr, jensonusa.com, katalog.pbspolska.eu, kompletni-sady.heureka.cz, kscycleworks.com, landrys.com, ltmracing.com, mapquest.com, marbleheadcycle.com, megabici.com, nencinisport.it, performancebike.com, pitchbook.com, power-bikes.pl, prehazovacky.heureka.cz, r2-bike.com, racycles.com, rat-bikes.com, rat-bikes.eu, ratscycles.com, redrockbicycle.com, rei.com, sardicicli.com, sportler.com, super-bike.pl, tracxn.com, trodo.nl, univers-carbone.com, veloabike.pl, velofactory.ch, velonova.lt, warszawakomornik.com.pl, weldom.fr, yawpcyclery.com, zumbistore.pl
-[MONITOR] X0-CHAIN: blind spoty do sprawdzenia przez Google: abalos-tx.com, alltricks.fr, alutech-cycles.com, best-bike-parts.de, bicicletasapedales.com, bicispasaje.es, bike-discount.de, bike24.at, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.it, bike24.pl, canadabicycleparts.com, competitivecyclist.com, fabreguesbicicletas.com, fanatykco.com, fnac.com, gambacicli.com, gambacicli.fr, grofova.cz, homedepot.com, ibkbike.com, ibkbike.fr, ibksport.com, ibksport.de, ibksport.es, ibksport.eu, ibksport.nl, idealo.at, idealo.es, idealo.fr, indeed.com, jensonusa.com, kbike.es, landrys.com, lordgun.com, lordgunbicycles.com, lordgunbicycles.es, lordgunbicycles.fr, mapquest.com, performancebike.com, placedeslibraires.fr, powermetercity.com, quantavici.com, r2-bike.com, rei.com, retezy.heureka.cz, ridewill.it, sklep.kadrzynski.pl, sportler.com, sprint-rowery.pl, taddeistore.com, trodo.es, trodo.fr, tudetic.com, tuning-bikes.de, vadebicis.com, velofactory.ch, wrightpediatricdentistry.com, x.com, zumbistore.pl
+[MONITOR] FORCE-AXS-LEWA: blind spoty do sprawdzenia przez Google: allbike.dk, alltricks.com, alltricks.de, alltricks.fr, alltricks.it, baldersbychurch.com, bdc-mag.com, bike-discount.de, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fr, bike24.it, bike24.lu, bike24.pl, bikeacademyshop.com, bikecomponenti.com, bikeimport.ch, bikesportworld.de, britannica.com, buycycle.com, carlsbadinn.com, competitivecyclist.com, creoproject.pl, cryptorank.io, cyclehubbox.com, decathlon.pl, deporvillage.de, deporvillage.it, deporvillage.pl, dialedcyclinglab.com, elvmotors.com, exactlywhatistime.com, fabreguesbicicletas.com, fahrradteiledirekt.com, galaxus.it, gambacicli.com, gambacicli.fr, ibksport.es, ibksport.eu, idealo.es, idealo.fr, indeed.com, intheknowcycling.com, jensonusa.com, lordgun.com, lordgun.de, lordgunbicycles.com, lordgunbicycles.es, lordgunbicycles.fr, lvr-cycles.com, mapquest.com, movatik.com, nencinisport.it, parcosanpaolo.it, powermetercity.com, r2-bike.com, ridewill.it, rower.com.pl, sanferbike.com, shop.free-bike.net, sprint-rowery.pl, starbike.com, terra-bike.com, tracxn.com, troc-velo.com, vcelisvet.cz, veloabike.pl, velofactory.ch, velondo.at, velondo.it, velondo.pl, velonova.ee, velopoint.pl, zoominfo.com
+[MONITOR] XX-SL-POWERMETER: blind spoty do sprawdzenia przez Google: aktywnawyprawa.com, alltricks.es, alltricks.fr, alltricks.it, alltricks.nl, backcountry.com, bike-discount.de, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.lu, bike24.nl, bike24.pl, bikedepotonline.com, bikeimport.ch, carrefour.fr, chrissports.ch, chunkocycles.com, ciclosartia.com, competitivecyclist.com, cyclingweb.nl, cyklisticke-prislusenstvi.heureka.cz, cyklomania.pl, deporvillage.pl, eastcitycycles.com, erli.pl, erowery.pl, fnac.com, gambacicli.com, gambacicli.fr, hummibikes.com, ibkbike.com, ibkbike.fr, ibksport.com, ibksport.eu, jbi.bike, jensonusa.com, kastor-bike.erli.pl, kingcyclesport.com, komparzon.com, kompletni-sady.heureka.cz, landrys.com, lordgunbicycles.com, mapquest.com, marketbeat.com, n1bikes.com, nencinisport.it, performancebike.com, picksly.fr, powermetercity.com, prontosoccorsoveterinarioroma.it, r2-bike.com, rei.com, ridewill.com, sledshedshop.com, starbike.com, taddeistore.com, veloabike.pl, velofactory.ch, velonova.ee, velonova.lt, weightweenies.starbike.com, zumbistore.pl
+[MONITOR] FORCE-AXS-PRAWA: blind spoty do sprawdzenia przez Google: 3mpolska.pl, academiadetopografie.ro, alltricks.fr, alltricks.it, auto-doc.fr, autodoc.pl, baldersbychurch.com, bellatisport.com, bike-discount.de, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fr, bike24.it, bike24.lu, bike24.nl, bike24.pl, bikeacademyshop.com, bikefast.pl, birk.no, bretagne-materiaux.fr, buycycle.com, capsfc.org, chrissports.ch, competitivecyclist.com, cryptorank.io, cyklisticke-prislusenstvi.heureka.cz, cyklomania.pl, darfi.net, decathlon.de, deporvillage.com, deporvillage.de, deporvillage.it, eglisearena.com, fabreguesbicicletas.com, fnac.com, galaxus.de, gambacicli.com, gambacicli.fr, gastromania.pl, gtstore.cz, hygi.de, ibkbike.com, ibkbike.de, ibkbike.fr, ibksport.ch, ibksport.de, ibksport.es, idealo.es, idealo.fr, indeed.com, jensonusa.com, kola-radotin.cz, kompletni-sady.heureka.cz, kraftfahrrad.de, leboncoin.fr, lordgun.com, lordgun.de, lordgunbicycles.com, lordgunbicycles.fr, lvr-cycles.com, mapquest.com, nencinisport.it, otto.de, pajm.pl, papiermacherschule.at, powermetercity.com, r2-bike.com, rat-bikes.com, rat-bikes.eu, rennrad-news.de, resocafecantineasso.fr, saintaubindecrosville.fr, sanferbike.com, servi-a.com, sklep.kadrzynski.pl, sprint-rowery.pl, terra-bike.com, tracxn.com, tradergames.fr, troc-velo.com, universalcycles.com, veloabike.pl, velodrom.cc, velofactory.ch, velonova.ee, velonova.lt, velopoint.pl, weightweenies.starbike.com
+[MONITOR] GARBARUK-40T-AERO: blind spoty do sprawdzenia przez Google: axevotech.eu, backcountry.com, batacz.cz, beko.com, belk.com, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.lu, bike24.nl, bike24.pl, binlist.io, bol.com, bruneau.nl, camelcamelcamel.com, carrefour.es, carrefour.fr, cincodias.elpais.com, competitivecyclist.com, cyklomania.pl, cz.kompass.com, digitalbayshop.it, elektro-produkt.cz, elektroshop.nl, es.kompass.com, fabreguesbicicletas.com, fcpeuro.com, fnac.com, fnac.es, fr.kompass.com, galaxus.de, galaxus.fr, galaxus.nl, gowork.pl, grabagun.com, hap.pl, homedepot.com, intermotors.pl, ipublimar.pl, it.kompass.com, kaufland.fr, kaufland.pl, kompass.com, leroymerlin.es, leroymerlin.fr, levelninesports.com, lordgun.com, lordgunbicycles.com, lowes.com, mapquest.com, marketbeat.com, maxoutil.com, mitap.cz, nfm.com, nl.kompass.com, nrpzs.uzis.cz, okcaller.com, owg.pl, pajm.pl, perfectplus.com.pl, pl.kompass.com, pl.rs-online.com, powermetercity.com, r2-bike.com, rennrad-news.de, schuurman-et.nl, shop.cec.com, shop.dece.cz, starbike.com, target.com, tellows.com, toolsxl.nl, traversbikes.com, turnermotorsport.com, weightweenies.starbike.com, worten.es, zoominfo.com, zwieger.pl
+[MONITOR] X0-CHAIN: blind spoty do sprawdzenia przez Google: abalos-tx.com, alltricks.fr, alutech-cycles.com, best-bike-parts.de, bicicletasapedales.com, bicispasaje.es, bike-discount.de, bike24.at, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.it, bike24.pl, canadabicycleparts.com, competitivecyclist.com, cyklobest.cz, fabreguesbicicletas.com, fanatykco.com, fnac.com, gambacicli.com, gambacicli.fr, grofova.cz, homedepot.com, ibkbike.com, ibkbike.fr, ibksport.com, ibksport.de, ibksport.es, ibksport.eu, ibksport.nl, idealo.at, idealo.es, idealo.fr, indeed.com, jensonusa.com, kbike.es, lordgun.com, lordgunbicycles.com, lordgunbicycles.es, lordgunbicycles.fr, mapquest.com, merriam-webster.com, performancebike.com, placedeslibraires.fr, powermetercity.com, quantavici.com, r2-bike.com, rei.com, retezy.heureka.cz, sklep.kadrzynski.pl, sportler.com, sprint-rowery.pl, taddeistore.com, trodo.es, trodo.fr, tudetic.com, tuning-bikes.de, vadebicis.com, velofactory.ch, wrightpediatricdentistry.com, x.com, zumbistore.pl
+[MONITOR] GX-DERAILLEUR: blind spoty do sprawdzenia przez Google: 2peaksbikes.com, abalos-tx.com, alberabike.fr, alltricks.com, alltricks.es, alltricks.fr, alltricks.it, alltricks.nl, ascekhn.com, benscycle.com, bike-discount.de, bike24.at, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.it, bike24.lu, bike24.nl, bike24.pl, bikefast.pl, bikegallery.cz, booniesbikes.com, buycycle.com, canadabicycleparts.com, carrefour.fr, chadjacksonpainting.com, codeval.es, competitivecyclist.com, deporvillage.pl, dispano.fr, dynamitebikelab.com, eagle.justrite.com, ebike-mag.com, emilebicyclettes.com, eubike.pl, eurodel.no, fiets.nl, fnac.com, gambacicli.com, gambacicli.fr, hb61bikes.com, hibike.com, ibksport.com, ibksport.fr, idealo.es, idealo.fr, jensonusa.com, katalog.pbspolska.eu, kompletni-sady.heureka.cz, kscycleworks.com, landrys.com, ltmracing.com, mapquest.com, marbleheadcycle.com, megabici.com, nencinisport.it, performancebike.com, pitchbook.com, power-bikes.pl, prehazovacky.heureka.cz, r2-bike.com, racycles.com, rat-bikes.com, rat-bikes.eu, ratscycles.com, redrockbicycle.com, rei.com, sardicicli.com, sportler.com, super-bike.pl, tracxn.com, trodo.nl, veloabike.pl, velofactory.ch, velonova.lt, warszawakomornik.com.pl, weldom.fr, yawpcyclery.com, zumbistore.pl
+[MONITOR] IBS-V1X: blind spoty do sprawdzenia przez Google: atypikwear.com, bikeforums.net, bowhunterssupplystore.com, britannica.com, businessinsider.com, caravelselect.com, diamondtechnique.com, dickssportinggoods.com, gearjunkie.com, golf.fandom.com, golfgalaxy.com, golfpass.com, goodrx.com, iccbusinessproducts.com, indeed.com, infinity-saddle.de, jtoudnqznwmu.lol, lifestylecollection.mbusa.com, lostgolfballs.com, m.alibaba.com, mapquest.com, martechfiresolutions.com, mountaingenius.org, pgn-nuenen.nl, picclick.es, precise-performance.co.uk, primepulselink.org, prodieselparts.com, projectcece.com, pubs.acs.org, racearoundpoland.pl, rocketreach.co, store.dish.com, titleist.ca, titleist.co.kr, titleist.co.uk, titleist.com, titleist.eu, titleist.in.th, titleist.se, todays-golfer.com, tractorsupply.com, tracxn.com, virginiachronicle.com, weightweenies.starbike.com, wills-vegan-shoes.in, x.com, xfinity.com
+[MONITOR] Canyon S15 VCLS 2.0: blind spoty do sprawdzenia przez Google: buycycle.com, dell.com, easypath.pl, fiets.nl, fmaofns.com, manualslib.de, mapquest.com, mtbiker.cz, mtbiker.pl, pitchbook.com, printables.com, rennrad-news.de, ricardo.ch, sets-robot.com, testbericht.de, tracxn.com, velonova.lt, weightweenies.starbike.com
 [SHOPPING] SerpAPI na wyczerpaniu (pozostalo 0, rezerwa 10) - pomijam ten silnik
 [SHOPPING] Canyon S15 VCLS 2.0: pomijam kraje si, nl, it, ch, lt, at (limit 3/produkt/run)
+[AUTH] serper: dostep odrzucony (HTTP 400) - wylaczam silnik do konca runu. HTTP 401/403: sprawdz odcisk sha256 klucza wyzej. HTTP 400 'not enough credits': konto Serper ma zero kredytow (darmowa pula 2500 jest jednorazowa, nie miesieczna) - lokalny licznik w data/serper_quota.json moze pokazywac wiecej niz naprawde zostalo (np. testy poza trackerem zuzywaja kredyty bez naszej wiedzy). Dokup kredyty na serper.dev albo czekaj na reset SerpAPI 1. dnia miesiaca.
+[AUTH] serper: poczatek odpowiedzi: {"message":"Not enough credits","statusCode":400}
 [SHOPPING] Canyon S15 VCLS 2.0 (gl=de, serper, fraza 1, str. 1): 0 ofert w feedzie, szukam: bike-magazin.de, bikeroar.com, buycycle.com, canyoncoolers.com, canyonspirit.com, community.broadcom.com, community.veeam.com, cyclingclaude.de, dell.com, education.nationalgeographic.org, en.wikipedia.org, fmaofns.com (+25)
 [SHOPPING] Canyon S15 VCLS 2.0 (gl=de, serper, fraza 2, str. 1): 0 ofert w feedzie, szukam: bike-magazin.de, bikeroar.com, buycycle.com, canyoncoolers.com, canyonspirit.com, community.broadcom.com, community.veeam.com, cyclingclaude.de, dell.com, education.nationalgeographic.org, en.wikipedia.org, fmaofns.com (+25)
 [SHOPPING] Canyon S15 VCLS 2.0 (gl=pl, serper, fraza 1, str. 1): 0 ofert w feedzie, szukam: allegrolokalnie.pl, easypath.pl, mtbiker.pl
@@ -3923,24 +3757,26 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
 [SHOPPING] IBS-V1X (gl=de, serper, fraza 1, str. 1): 0 ofert w feedzie, szukam: bike-magazin.de, elektrofahrrad24.de, ibs-workwear.de, infinity-saddle.de, microsonic.de, rad-forum.de
 [SHOPPING] IBS-V1X (gl=de, serper, fraza 2, str. 1): 0 ofert w feedzie, szukam: bike-magazin.de, elektrofahrrad24.de, ibs-workwear.de, infinity-saddle.de, microsonic.de, rad-forum.de
 [SHOPPING] FORCE-AXS-LEWA: pomijam kraje fr, ch, es, cz, at, dk, be, lu, si, ee (limit 3/produkt/run)
-[SHOPPING] FORCE-AXS-LEWA (gl=de, serper, fraza 1, str. 1): 0 ofert w feedzie, szukam: 24to12converter.com, 365cycles.com, alexbicycles.com, alltricks.com, alltricks.de, baldersbychurch.com, bdc-mag.com, bici.cc, bicycleparts24.com, bicyclewarehouse.com, bikable.com, bikable.de (+114)
-[SHOPPING] FORCE-AXS-LEWA (gl=de, serper, fraza 2, str. 1): 0 ofert w feedzie, szukam: 24to12converter.com, 365cycles.com, alexbicycles.com, alltricks.com, alltricks.de, baldersbychurch.com, bdc-mag.com, bici.cc, bicycleparts24.com, bicyclewarehouse.com, bikable.com, bikable.de (+114)
+[SHOPPING] FORCE-AXS-LEWA (gl=de, serper, fraza 1, str. 1): 0 ofert w feedzie, szukam: 24to12converter.com, 365cycles.com, alexbicycles.com, alltricks.com, alltricks.de, baldersbychurch.com, bdc-mag.com, bici.cc, bicycleparts24.com, bicyclewarehouse.com, bikable.com, bikable.de (+115)
+[SHOPPING] FORCE-AXS-LEWA (gl=de, serper, fraza 2, str. 1): 0 ofert w feedzie, szukam: 24to12converter.com, 365cycles.com, alexbicycles.com, alltricks.com, alltricks.de, baldersbychurch.com, bdc-mag.com, bici.cc, bicycleparts24.com, bicyclewarehouse.com, bikable.com, bikable.de (+115)
 [SHOPPING] FORCE-AXS-LEWA (gl=pl, serper, fraza 1, str. 1): 0 ofert w feedzie, szukam: 2wheels.pl, awbike24.pl, bike-rs.pl, bike24.pl, bikechill.pl, centrumrowerowe.pl, creoproject.pl, cyklomania.pl, decathlon.pl, deporvillage.pl, evolutionbikes.pl, formicki-bike.pl (+14)
 [SHOPPING] FORCE-AXS-LEWA (gl=pl, serper, fraza 2, str. 1): 0 ofert w feedzie, szukam: 2wheels.pl, awbike24.pl, bike-rs.pl, bike24.pl, bikechill.pl, centrumrowerowe.pl, creoproject.pl, cyklomania.pl, decathlon.pl, deporvillage.pl, evolutionbikes.pl, formicki-bike.pl (+14)
 [SHOPPING] FORCE-AXS-LEWA (gl=it, serper, fraza 1, str. 1): 0 ofert w feedzie, szukam: alltricks.it, bicidastrada.it, bike-store-treviso.it, bike24.it, deporvillage.it, ebikelab.it, evolutionbikes.it, f-bikestore.it, facilebike.it, galaxus.it, ibkbike.it, mtbiker.it (+6)
 [SHOPPING] FORCE-AXS-LEWA (gl=it, serper, fraza 2, str. 1): 0 ofert w feedzie, szukam: alltricks.it, bicidastrada.it, bike-store-treviso.it, bike24.it, deporvillage.it, ebikelab.it, evolutionbikes.it, f-bikestore.it, facilebike.it, galaxus.it, ibkbike.it, mtbiker.it (+6)
 [SHOPPING] FORCE-AXS-PRAWA: pomijam kraje it, cz, ch, at, es, nl, ro, be, lu, no, dk, si, ee, lt (limit 3/produkt/run)
 [SHOPPING] Budzet zapytan na ten run wyczerpany
+[AUTH] google: dostep odrzucony (HTTP 403) - wylaczam silnik do konca runu. Custom Search JSON API jest zamkniete dla nowych klientow (od 2026; starzy do 2027-01-01). Warstwa CSE dziala tylko na starych projektach Google Cloud - jesli nie masz takiego, usun sekrety GOOGLE_API_KEY/GOOGLE_CX.
+[AUTH] google: poczatek odpowiedzi: { "error": { "code": 403, "message": "This project does not have the access to Custom Search JSON API.", "errors": [ { "me
 [SERPER] Kredyty: zuzyte 0 w tym runie, lacznie 2500 z 2500 (pozostalo 0) - API POTWIERDZILO BRAK KREDYTOW
-[BLIND] IBS-V1X: bez ceny (sklep blokuje, Google nie pokryl): atypikwear.com, bikeforums.net, bowhunterssupplystore.com, britannica.com, businessinsider.com, caravelselect.com, diamondtechnique.com, dickssportinggoods.com, gearjunkie.com, golf.fandom.com, golfgalaxy.com, golfpass.com, goodrx.com, iccbusinessproducts.com, indeed.com, infinity-saddle.de, jtoudnqznwmu.lol, lifestylecollection.mbusa.com, lostgolfballs.com, m.alibaba.com, mapquest.com, martechfiresolutions.com, mountaingenius.org, olx.pl, pgn-nuenen.nl, picclick.es, pl.thefreedictionary.com, precise-performance.co.uk, primepulselink.org, prodieselparts.com, projectcece.com, pubs.acs.org, racearoundpoland.pl, rocketreach.co, store.dish.com, titleist.ca, titleist.co.kr, titleist.co.uk, titleist.com, titleist.eu, titleist.in.th, titleist.se, todays-golfer.com, tractorsupply.com, tracxn.com, virginiachronicle.com, weightweenies.starbike.com, wills-vegan-shoes.in, x.com, xfinity.com
-[BLIND] FORCE-AXS-LEWA: bez ceny (sklep blokuje, Google nie pokryl): allbike.dk, alltricks.com, alltricks.de, alltricks.fr, alltricks.it, baldersbychurch.com, bdc-mag.com, bike-discount.de, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fr, bike24.it, bike24.lu, bike24.pl, bikeacademyshop.com, bikecomponenti.com, bikeimport.ch, bikesportworld.de, britannica.com, buycycle.com, carlsbadinn.com, competitivecyclist.com, creoproject.pl, cryptorank.io, cyclehubbox.com, decathlon.pl, deporvillage.de, deporvillage.it, deporvillage.pl, dialedcyclinglab.com, elvmotors.com, exactlywhatistime.com, fabreguesbicicletas.com, fahrradteiledirekt.com, galaxus.it, gambacicli.com, gambacicli.fr, ibksport.es, ibksport.eu, idealo.es, idealo.fr, indeed.com, intheknowcycling.com, jensonusa.com, lordgun.com, lordgun.de, lordgunbicycles.com, lordgunbicycles.es, lordgunbicycles.fr, lvr-cycles.com, mapquest.com, movatik.com, nencinisport.it, parcosanpaolo.it, r2-bike.com, rower.com.pl, sanferbike.com, shop.free-bike.net, sprint-rowery.pl, starbike.com, tracxn.com, troc-velo.com, vcelisvet.cz, veloabike.pl, velofactory.ch, velondo.at, velondo.it, velondo.pl, velonova.ee, velopoint.pl, zoominfo.com
 [BLIND] X0-CASSETTE: bez ceny (sklep blokuje, Google nie pokryl): alfashirt.com, allbike.dk, alltricks.com, alltricks.de, alltricks.es, alltricks.fr, alltricks.it, alltricks.nl, bicispasaje.es, bike-discount.de, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.it, bike24.lu, bike24.nl, bike24.pl, bikeexchange.com, bikefast.pl, bikeimport.ch, buycycle.com, clcbike.com, community.mtb-mag.com, competitivecyclist.com, crunchbase.com, cyklomania.pl, decathlon.it, deporvillage.de, deporvillage.nl, deporvillage.pl, dieguteseiteberlin.de, fabreguesbicicletas.com, fiets.nl, gambacicli.com, gambacicli.fr, hb61bikes.com, idealo.es, idealo.fr, jensonusa.com, kazety.heureka.cz, kbike.es, kompletni-sady.heureka.cz, lordgun.com, lordgun.de, lordgunbicycles.com, lordgunbicycles.es, lordgunbicycles.fr, lvr-cycles.com, maklinbikeshop.com, mapquest.com, movatik.com, mytopbike.com, performancebike.com, pienarbikeshop.com, power-bikes.pl, powermetercity.com, probikeshop.de, prodieselparts.com, quantavici.com, r2-bike.com, rat-bikes.com, rei.com, rennrad-news.de, retezy.heureka.cz, ridewill.com, stashcycles.com, sunandski.com, tienda.benotto.com, usedbikes-ob.de, velofactory.ch, zonacycles.com, zumbistore.pl
-[BLIND] XX-SL-POWERMETER: bez ceny (sklep blokuje, Google nie pokryl): aktywnawyprawa.com, alltricks.es, alltricks.fr, alltricks.it, alltricks.nl, backcountry.com, bike-discount.de, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.lu, bike24.nl, bike24.pl, bikedepotonline.com, bikeimport.ch, carrefour.fr, chrissports.ch, chunkocycles.com, ciclosartia.com, competitivecyclist.com, cycling-parts.ch, cyclingweb.nl, cyklisticke-prislusenstvi.heureka.cz, cyklomania.pl, deporvillage.pl, eastcitycycles.com, erli.pl, erowery.pl, fnac.com, gambacicli.com, gambacicli.fr, hummibikes.com, ibkbike.com, ibkbike.fr, ibksport.com, ibksport.eu, jbi.bike, jensonusa.com, kastor-bike.erli.pl, kingcyclesport.com, komparzon.com, kompletni-sady.heureka.cz, landrys.com, lordgunbicycles.com, mapquest.com, n1bikes.com, nencinisport.it, performancebike.com, powermetercity.com, prontosoccorsoveterinarioroma.it, r2-bike.com, rei.com, ridewill.com, sledshedshop.com, starbike.com, taddeistore.com, veloabike.pl, velofactory.ch, velonova.ee, velonova.lt, weightweenies.starbike.com, zumbistore.pl
-[BLIND] Canyon S15 VCLS 2.0: bez ceny (sklep blokuje, Google nie pokryl): bikeroar.com, buycycle.com, dell.com, fiets.nl, fmaofns.com, handsonbike.blogspot.com, manualslib.de, mapquest.com, mtbiker.cz, mtbiker.pl, pitchbook.com, printables.com, rennrad-news.de, ricardo.ch, sets-robot.com, testbericht.de, tracxn.com, velonova.lt, weightweenies.starbike.com
-[BLIND] FORCE-AXS-PRAWA: bez ceny (sklep blokuje, Google nie pokryl): 3mpolska.pl, academiadetopografie.ro, alltricks.fr, alltricks.it, auto-doc.fr, autodoc.pl, baldersbychurch.com, bellatisport.com, bike-discount.de, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fr, bike24.it, bike24.lu, bike24.nl, bike24.pl, bikeacademyshop.com, bikefast.pl, birk.no, bretagne-materiaux.fr, buycycle.com, capsfc.org, chrissports.ch, competitivecyclist.com, cryptorank.io, cyklisticke-prislusenstvi.heureka.cz, cyklomania.pl, darfi.net, decathlon.de, deporvillage.com, deporvillage.de, deporvillage.it, eglisearena.com, fabreguesbicicletas.com, fnac.com, galaxus.de, gambacicli.com, gambacicli.fr, gastromania.pl, gtstore.cz, hygi.de, ibkbike.com, ibkbike.de, ibkbike.fr, ibksport.ch, ibksport.de, ibksport.es, idealo.es, idealo.fr, indeed.com, jensonusa.com, kola-radotin.cz, kompletni-sady.heureka.cz, kraftfahrrad.de, leboncoin.fr, lordgun.com, lordgun.de, lordgunbicycles.com, lordgunbicycles.fr, lvr-cycles.com, mapquest.com, nencinisport.it, otto.de, pajm.pl, papiermacherschule.at, pichon.fr, powermetercity.com, r2-bike.com, rat-bikes.com, rat-bikes.eu, rennrad-news.de, resocafecantineasso.fr, saintaubindecrosville.fr, sanferbike.com, school360life.com, servi-a.com, sklep.kadrzynski.pl, sprint-rowery.pl, tracxn.com, tradergames.fr, troc-velo.com, universalcycles.com, veloabike.pl, velodrom.cc, velofactory.ch, velonova.ee, velonova.lt, velopoint.pl, weightweenies.starbike.com
-[BLIND] GARBARUK-40T-AERO: bez ceny (sklep blokuje, Google nie pokryl): axevotech.eu, backcountry.com, batacz.cz, beko.com, belk.com, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.lu, bike24.nl, bike24.pl, binlist.io, bol.com, bruneau.nl, camelcamelcamel.com, carrefour.fr, competitivecyclist.com, cyklomania.pl, cz.kompass.com, digitalbayshop.it, elektro-produkt.cz, elektroshop.nl, empresite.eleconomista.es, es.kompass.com, fabreguesbicicletas.com, fcpeuro.com, fnac.com, fnac.es, fr.kompass.com, galaxus.de, galaxus.fr, galaxus.nl, gowork.pl, grabagun.com, hap.pl, homedepot.com, intermotors.pl, ipublimar.pl, it.kompass.com, kaufland.fr, kaufland.pl, kompass.com, leroymerlin.es, leroymerlin.fr, levelninesports.com, lordgun.com, lordgunbicycles.com, lowes.com, mapquest.com, maxoutil.com, mitap.cz, nfm.com, nl.kompass.com, nrpzs.uzis.cz, okcaller.com, owg.pl, pajm.pl, perfectplus.com.pl, pl.kompass.com, pl.rs-online.com, powermetercity.com, r2-bike.com, rennrad-news.de, schuurman-et.nl, shop.cec.com, shop.dece.cz, starbike.com, target.com, tellows.com, toolsxl.nl, traversbikes.com, turnermotorsport.com, weightweenies.starbike.com, worten.es, zoominfo.com, zwieger.pl
-[BLIND] GX-DERAILLEUR: bez ceny (sklep blokuje, Google nie pokryl): 2peaksbikes.com, abalos-tx.com, alberabike.fr, alltricks.com, alltricks.es, alltricks.fr, alltricks.it, alltricks.nl, ascekhn.com, benscycle.com, bike-discount.de, bike24.at, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.it, bike24.lu, bike24.nl, bike24.pl, bikefast.pl, bikegallery.cz, booniesbikes.com, buycycle.com, canadabicycleparts.com, carrefour.fr, chadjacksonpainting.com, codeval.es, competitivecyclist.com, deporvillage.pl, dispano.fr, dynamitebikelab.com, eagle.justrite.com, ebike-mag.com, emilebicyclettes.com, eubike.pl, eurodel.no, fiets.nl, fnac.com, gambacicli.com, gambacicli.fr, hb61bikes.com, hibike.com, ibksport.com, ibksport.fr, idealo.es, idealo.fr, jensonusa.com, katalog.pbspolska.eu, kompletni-sady.heureka.cz, kscycleworks.com, landrys.com, ltmracing.com, mapquest.com, marbleheadcycle.com, megabici.com, nencinisport.it, performancebike.com, pitchbook.com, power-bikes.pl, prehazovacky.heureka.cz, r2-bike.com, racycles.com, rat-bikes.com, rat-bikes.eu, ratscycles.com, redrockbicycle.com, rei.com, sardicicli.com, sportler.com, super-bike.pl, tracxn.com, trodo.nl, univers-carbone.com, veloabike.pl, velofactory.ch, velonova.lt, warszawakomornik.com.pl, weldom.fr, yawpcyclery.com, zumbistore.pl
-[BLIND] X0-CHAIN: bez ceny (sklep blokuje, Google nie pokryl): abalos-tx.com, alltricks.fr, alutech-cycles.com, best-bike-parts.de, bicicletasapedales.com, bicispasaje.es, bike-discount.de, bike24.at, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.it, bike24.pl, canadabicycleparts.com, competitivecyclist.com, fabreguesbicicletas.com, fanatykco.com, fnac.com, gambacicli.com, gambacicli.fr, grofova.cz, homedepot.com, ibkbike.com, ibkbike.fr, ibksport.com, ibksport.de, ibksport.es, ibksport.eu, ibksport.nl, idealo.at, idealo.es, idealo.fr, indeed.com, jensonusa.com, kbike.es, landrys.com, lordgun.com, lordgunbicycles.com, lordgunbicycles.es, lordgunbicycles.fr, mapquest.com, performancebike.com, placedeslibraires.fr, powermetercity.com, quantavici.com, r2-bike.com, rei.com, retezy.heureka.cz, ridewill.it, sklep.kadrzynski.pl, sportler.com, sprint-rowery.pl, taddeistore.com, trodo.es, trodo.fr, tudetic.com, tuning-bikes.de, vadebicis.com, velofactory.ch, wrightpediatricdentistry.com, x.com, zumbistore.pl
+[BLIND] FORCE-AXS-LEWA: bez ceny (sklep blokuje, Google nie pokryl): allbike.dk, alltricks.com, alltricks.de, alltricks.fr, alltricks.it, baldersbychurch.com, bdc-mag.com, bike-discount.de, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fr, bike24.it, bike24.lu, bike24.pl, bikeacademyshop.com, bikecomponenti.com, bikeimport.ch, bikesportworld.de, britannica.com, buycycle.com, carlsbadinn.com, competitivecyclist.com, creoproject.pl, cryptorank.io, cyclehubbox.com, decathlon.pl, deporvillage.de, deporvillage.it, deporvillage.pl, dialedcyclinglab.com, elvmotors.com, exactlywhatistime.com, fabreguesbicicletas.com, fahrradteiledirekt.com, galaxus.it, gambacicli.com, gambacicli.fr, ibksport.es, ibksport.eu, idealo.es, idealo.fr, indeed.com, intheknowcycling.com, jensonusa.com, lordgun.com, lordgun.de, lordgunbicycles.com, lordgunbicycles.es, lordgunbicycles.fr, lvr-cycles.com, mapquest.com, movatik.com, nencinisport.it, parcosanpaolo.it, powermetercity.com, r2-bike.com, ridewill.it, rower.com.pl, sanferbike.com, shop.free-bike.net, sprint-rowery.pl, starbike.com, terra-bike.com, tracxn.com, troc-velo.com, vcelisvet.cz, veloabike.pl, velofactory.ch, velondo.at, velondo.it, velondo.pl, velonova.ee, velopoint.pl, zoominfo.com
+[BLIND] XX-SL-POWERMETER: bez ceny (sklep blokuje, Google nie pokryl): aktywnawyprawa.com, alltricks.es, alltricks.fr, alltricks.it, alltricks.nl, backcountry.com, bike-discount.de, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.lu, bike24.nl, bike24.pl, bikedepotonline.com, bikeimport.ch, carrefour.fr, chrissports.ch, chunkocycles.com, ciclosartia.com, competitivecyclist.com, cyclingweb.nl, cyklisticke-prislusenstvi.heureka.cz, cyklomania.pl, deporvillage.pl, eastcitycycles.com, erli.pl, erowery.pl, fnac.com, gambacicli.com, gambacicli.fr, hummibikes.com, ibkbike.com, ibkbike.fr, ibksport.com, ibksport.eu, jbi.bike, jensonusa.com, kastor-bike.erli.pl, kingcyclesport.com, komparzon.com, kompletni-sady.heureka.cz, landrys.com, lordgunbicycles.com, mapquest.com, marketbeat.com, n1bikes.com, nencinisport.it, performancebike.com, picksly.fr, powermetercity.com, prontosoccorsoveterinarioroma.it, r2-bike.com, rei.com, ridewill.com, sledshedshop.com, starbike.com, taddeistore.com, veloabike.pl, velofactory.ch, velonova.ee, velonova.lt, weightweenies.starbike.com, zumbistore.pl
+[BLIND] FORCE-AXS-PRAWA: bez ceny (sklep blokuje, Google nie pokryl): 3mpolska.pl, academiadetopografie.ro, alltricks.fr, alltricks.it, auto-doc.fr, autodoc.pl, baldersbychurch.com, bellatisport.com, bike-discount.de, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fr, bike24.it, bike24.lu, bike24.nl, bike24.pl, bikeacademyshop.com, bikefast.pl, birk.no, bretagne-materiaux.fr, buycycle.com, capsfc.org, chrissports.ch, competitivecyclist.com, cryptorank.io, cyklisticke-prislusenstvi.heureka.cz, cyklomania.pl, darfi.net, decathlon.de, deporvillage.com, deporvillage.de, deporvillage.it, eglisearena.com, fabreguesbicicletas.com, fnac.com, galaxus.de, gambacicli.com, gambacicli.fr, gastromania.pl, gtstore.cz, hygi.de, ibkbike.com, ibkbike.de, ibkbike.fr, ibksport.ch, ibksport.de, ibksport.es, idealo.es, idealo.fr, indeed.com, jensonusa.com, kola-radotin.cz, kompletni-sady.heureka.cz, kraftfahrrad.de, leboncoin.fr, lordgun.com, lordgun.de, lordgunbicycles.com, lordgunbicycles.fr, lvr-cycles.com, mapquest.com, nencinisport.it, otto.de, pajm.pl, papiermacherschule.at, powermetercity.com, r2-bike.com, rat-bikes.com, rat-bikes.eu, rennrad-news.de, resocafecantineasso.fr, saintaubindecrosville.fr, sanferbike.com, servi-a.com, sklep.kadrzynski.pl, sprint-rowery.pl, terra-bike.com, tracxn.com, tradergames.fr, troc-velo.com, universalcycles.com, veloabike.pl, velodrom.cc, velofactory.ch, velonova.ee, velonova.lt, velopoint.pl, weightweenies.starbike.com
+[BLIND] GARBARUK-40T-AERO: bez ceny (sklep blokuje, Google nie pokryl): axevotech.eu, backcountry.com, batacz.cz, beko.com, belk.com, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.lu, bike24.nl, bike24.pl, binlist.io, bol.com, bruneau.nl, camelcamelcamel.com, carrefour.es, carrefour.fr, cincodias.elpais.com, competitivecyclist.com, cyklomania.pl, cz.kompass.com, digitalbayshop.it, elektro-produkt.cz, elektroshop.nl, es.kompass.com, fabreguesbicicletas.com, fcpeuro.com, fnac.com, fnac.es, fr.kompass.com, galaxus.de, galaxus.fr, galaxus.nl, gowork.pl, grabagun.com, hap.pl, homedepot.com, intermotors.pl, ipublimar.pl, it.kompass.com, kaufland.fr, kaufland.pl, kompass.com, leroymerlin.es, leroymerlin.fr, levelninesports.com, lordgun.com, lordgunbicycles.com, lowes.com, mapquest.com, marketbeat.com, maxoutil.com, mitap.cz, nfm.com, nl.kompass.com, nrpzs.uzis.cz, okcaller.com, owg.pl, pajm.pl, perfectplus.com.pl, pl.kompass.com, pl.rs-online.com, powermetercity.com, r2-bike.com, rennrad-news.de, schuurman-et.nl, shop.cec.com, shop.dece.cz, starbike.com, target.com, tellows.com, toolsxl.nl, traversbikes.com, turnermotorsport.com, weightweenies.starbike.com, worten.es, zoominfo.com, zwieger.pl
+[BLIND] X0-CHAIN: bez ceny (sklep blokuje, Google nie pokryl): abalos-tx.com, alltricks.fr, alutech-cycles.com, best-bike-parts.de, bicicletasapedales.com, bicispasaje.es, bike-discount.de, bike24.at, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.it, bike24.pl, canadabicycleparts.com, competitivecyclist.com, cyklobest.cz, fabreguesbicicletas.com, fanatykco.com, fnac.com, gambacicli.com, gambacicli.fr, grofova.cz, homedepot.com, ibkbike.com, ibkbike.fr, ibksport.com, ibksport.de, ibksport.es, ibksport.eu, ibksport.nl, idealo.at, idealo.es, idealo.fr, indeed.com, jensonusa.com, kbike.es, lordgun.com, lordgunbicycles.com, lordgunbicycles.es, lordgunbicycles.fr, mapquest.com, merriam-webster.com, performancebike.com, placedeslibraires.fr, powermetercity.com, quantavici.com, r2-bike.com, rei.com, retezy.heureka.cz, sklep.kadrzynski.pl, sportler.com, sprint-rowery.pl, taddeistore.com, trodo.es, trodo.fr, tudetic.com, tuning-bikes.de, vadebicis.com, velofactory.ch, wrightpediatricdentistry.com, x.com, zumbistore.pl
+[BLIND] GX-DERAILLEUR: bez ceny (sklep blokuje, Google nie pokryl): 2peaksbikes.com, abalos-tx.com, alberabike.fr, alltricks.com, alltricks.es, alltricks.fr, alltricks.it, alltricks.nl, ascekhn.com, benscycle.com, bike-discount.de, bike24.at, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.it, bike24.lu, bike24.nl, bike24.pl, bikefast.pl, bikegallery.cz, booniesbikes.com, buycycle.com, canadabicycleparts.com, carrefour.fr, chadjacksonpainting.com, codeval.es, competitivecyclist.com, deporvillage.pl, dispano.fr, dynamitebikelab.com, eagle.justrite.com, ebike-mag.com, emilebicyclettes.com, eubike.pl, eurodel.no, fiets.nl, fnac.com, gambacicli.com, gambacicli.fr, hb61bikes.com, hibike.com, ibksport.com, ibksport.fr, idealo.es, idealo.fr, jensonusa.com, katalog.pbspolska.eu, kompletni-sady.heureka.cz, kscycleworks.com, landrys.com, ltmracing.com, mapquest.com, marbleheadcycle.com, megabici.com, nencinisport.it, performancebike.com, pitchbook.com, power-bikes.pl, prehazovacky.heureka.cz, r2-bike.com, racycles.com, rat-bikes.com, rat-bikes.eu, ratscycles.com, redrockbicycle.com, rei.com, sardicicli.com, sportler.com, super-bike.pl, tracxn.com, trodo.nl, veloabike.pl, velofactory.ch, velonova.lt, warszawakomornik.com.pl, weldom.fr, yawpcyclery.com, zumbistore.pl
+[BLIND] IBS-V1X: bez ceny (sklep blokuje, Google nie pokryl): atypikwear.com, bikeforums.net, bowhunterssupplystore.com, britannica.com, businessinsider.com, caravelselect.com, diamondtechnique.com, dickssportinggoods.com, gearjunkie.com, golf.fandom.com, golfgalaxy.com, golfpass.com, goodrx.com, iccbusinessproducts.com, indeed.com, infinity-saddle.de, jtoudnqznwmu.lol, lifestylecollection.mbusa.com, lostgolfballs.com, m.alibaba.com, mapquest.com, martechfiresolutions.com, mountaingenius.org, pgn-nuenen.nl, picclick.es, precise-performance.co.uk, primepulselink.org, prodieselparts.com, projectcece.com, pubs.acs.org, racearoundpoland.pl, rocketreach.co, store.dish.com, titleist.ca, titleist.co.kr, titleist.co.uk, titleist.com, titleist.eu, titleist.in.th, titleist.se, todays-golfer.com, tractorsupply.com, tracxn.com, virginiachronicle.com, weightweenies.starbike.com, wills-vegan-shoes.in, x.com, xfinity.com
+[BLIND] Canyon S15 VCLS 2.0: bez ceny (sklep blokuje, Google nie pokryl): buycycle.com, dell.com, easypath.pl, fiets.nl, fmaofns.com, manualslib.de, mapquest.com, mtbiker.cz, mtbiker.pl, pitchbook.com, printables.com, rennrad-news.de, ricardo.ch, sets-robot.com, testbericht.de, tracxn.com, velonova.lt, weightweenies.starbike.com
 [HISTORIA] Canyon S15 VCLS 2.0: najnizsza 416.45 PLN (biclo.pl)
 [HISTORIA] IBS-V1X: najnizsza 1571.26 PLN (cyclingupgrades.com)
 [HISTORIA] FORCE-AXS-LEWA: najnizsza 1006.89 PLN (bikefast.pl)
@@ -3951,6 +3787,6 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
 [HISTORIA] XX-SL-POWERMETER: najnizsza 1639.44 PLN (hollandbikeshop.com)
 [HISTORIA] GARBARUK-40T-AERO: najnizsza 296.52 PLN (derbaranski.shop)
 [EXCEL] Zapisano /home/runner/work/PriceChecker/PriceChecker/output/prices.xlsx
-[CZAS] run z harmonogramu: przebieg trwal 194 min 38 s
+[CZAS] Light FIRE: przebieg trwal 187 min 19 s
 [DASHBOARD] Zapisano /home/runner/work/PriceChecker/PriceChecker/output/dashboard.html (+ docs/index.html dla GitHub Pages)
 Gotowe.
