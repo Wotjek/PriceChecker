@@ -1,8 +1,8 @@
 Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA', 'X0-CASSETTE', 'GX-DERAILLEUR', 'X0-CHAIN', 'XX-SL-POWERMETER', 'GARBARUK-40T-AERO']
 [KONFIG] SERPAPI_KEY: 64 znakow, odcisk sha256 31b3c0ca
 [KONFIG] SERPER_API_KEY: 40 znakow, odcisk sha256 246ee4c4
-[DISCOVERY] Light FIRE - pomijam discovery, tylko monitoring znanych URL-i (limit SerpAPI nietkniety)
-[SERPAPI] Limit: pozostalo 67 z 250 (zuzyte w tym miesiacu: 183)
+[DISCOVERY] Tryb weekly - dzis pomijam (silniki: ['serpapi', 'serpapi_shopping', 'serper', 'tavily', 'google']), monitoring dziala normalnie
+[SERPAPI] Limit: pozostalo 60 z 250 (zuzyte w tym miesiacu: 190)
 [FX] Kursy NBP pobrane (33 walut)
 [MONITOR] Canyon S15 VCLS 2.0: sprawdzam 221 URL-i
   + canyon.com: 199.99 EUR = 895.72 PLN
@@ -222,7 +222,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - canyon.com: waluta USD poza dozwolonym regionem - pomijam
   - olx.pl: HTTP 410
   - mtbiker.pl: HTTP 410
-  - bajk.si: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - bajk.si: 358.3 PLN poza widelkami [400.0..1800.0] - pomijam
   - printables.com: HTTP 403 (przegladarka tez nie przeszla)
   - tavily.com: brak danych o cenie (typy na stronie: webpage)
   - canyon.com: waluta USD poza dozwolonym regionem - pomijam
@@ -234,29 +234,29 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - kleinanzeigen.de: brak danych o cenie (typy na stronie: website)
   - kleinanzeigen.de: brak danych o cenie (typy na stronie: website)
 [MONITOR] IBS-V1X: sprawdzam 323 URL-i
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  ~ infinitybikeseat.com: brak ceny, ale znalazlem 3 link(i) produktowe - sprawdzam
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, organization, webpage, website)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
   ~ cyclingupgrades.com: brak ceny, ale znalazlem 3 link(i) produktowe - sprawdzam
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: article, breadcrumblist, imageobject, organization, person, webpage, website)
   + radkomfort.de: 368.91 EUR = 1652.27 PLN
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: article, breadcrumblist, imageobject, organization, person, webpage, website)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, collectionpage, organization, website)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, organization, webpage, website)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
   - lancasterarchery.com: brak wymaganych slow (v1x) - pomijam
   - breeches.com: brak wymaganych slow (infinity, v1x) - pomijam
   - huntarsenal.com: brak wymaganych slow (v1x) - pomijam
   - tractorsupply.com: blad pobierania (ReadTimeout)
   - bikeforums.net: HTTP 403 (przegladarka tez nie przeszla)
   - adamellissaddles.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, webpage, website)
-  ~ lovelybike.blogspot.com: brak ceny, ale znalazlem 3 link(i) produktowe - sprawdzam
+  - lovelybike.blogspot.com: brak danych o cenie (typy na stronie: blogposting)
   - newatlas.com: brak danych o cenie (typy na stronie: imageobject, newsarticle, organization, person, webpage, website)
   - golflocker.com: brak danych o cenie (typy na stronie: breadcrumblist)
   + big5sportinggoods.com: blokada ominieta headless Chromium
@@ -266,21 +266,21 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - golfballplanet.com: brak wymaganych slow (infinity) - pomijam
   - embersgolf.com: brak wymaganych slow (infinity) - pomijam
   - titleist.com: HTTP 403 (przegladarka tez nie przeszla)
-  - golfballs.com: brak wymaganych slow (infinity) - pomijam
+  - golfballs.com: HTTP 403 (przegladarka tez nie przeszla)
   - blog.lostgolfballs.com: brak danych o cenie (typy na stronie: blogposting)
   + radkomfort.de: 368.91 EUR = 1652.27 PLN
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
   - fatbeardedandtattooedcyclist.wordpress.com: brak danych o cenie (typy na stronie: article, breadcrumblist, organization, person)
   - totalwomenscycling.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
   - community.escapecollective.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - atriathletesdiary.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
+  - atriathletesdiary.com: brak danych o cenie (typy na stronie: article, breadcrumblist, imageobject, organization, person, webpage, website)
   - cyclingupgrades.com: HTTP 404
-  - racearoundpoland.pl: blad pobierania (ConnectTimeout)
+  - racearoundpoland.pl: blad pobierania (SSLError)
   - wrower.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - racearoundpoland.pl: blad pobierania (ConnectTimeout)
+  - racearoundpoland.pl: blad pobierania (SSLError)
   - precise-performance.co.uk: HTTP 403 (przegladarka tez nie przeszla)
   - gearjunkie.com: HTTP 403 (przegladarka tez nie przeszla)
   - iamgosolo.com: brak wymaganych slow (v1x) - pomijam
@@ -288,7 +288,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - forums.electricbikereview.com: brak danych o cenie (typy na stronie: discussionforumposting)
   - parwestgolf.com: brak wymaganych slow (infinity) - pomijam
   - onpargolfballs.com: brak wymaganych slow (infinity) - pomijam
-  - golfballs.com: brak wymaganych slow (infinity) - pomijam
+  - golfballs.com: pomijam (blokada potwierdzona w tym runie)
   - golfhq.com: brak wymaganych slow (infinity) - pomijam
   - rockbottomgolf.com: brak wymaganych slow (infinity) - pomijam
   - golflocker.com: brak danych o cenie (typy na stronie: breadcrumblist)
@@ -296,7 +296,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - foundgolfballs.com: brak wymaganych slow (infinity) - pomijam
   - practical-golf.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - breakfastballs.golf: brak danych o cenie (typy na stronie: blogposting, imageobject, organization, sportinggoodsstore, webpage, website)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: article, breadcrumblist, imageobject, organization, person, webpage, website)
   - forums.electricbikereview.com: brak danych o cenie (typy na stronie: discussionforumposting)
   - huntarsenal.com: brak wymaganych slow (v1x) - pomijam
   - byronandbarclay.com: brak wymaganych slow (infinity, v1x) - pomijam
@@ -323,12 +323,12 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - todays-golfer.com: HTTP 404
   - tgw.com: brak danych o cenie (typy na stronie: article, breadcrumblist, imageobject, organization, person, webpage, website)
   - mygolfspy.com: brak danych o cenie (typy na stronie: article, breadcrumblist, imageobject, organization, person, webpage, website)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
   - yellowcrank.com: brak danych o cenie (typy na stronie: blogposting, breadcrumblist, organization, person, webpage, website)
   - handybikesdc.com: brak danych o cenie (typy na stronie: breadcrumblist, product)
   - onebody.com.au: brak wymaganych slow (v1x) - pomijam
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
   - tgw.com: brak wymaganych slow (infinity) - pomijam
   - onpargolfballs.com: brak wymaganych slow (infinity) - pomijam
   - intheswag.com: brak danych o cenie (typy na stronie: brak JSON-LD)
@@ -347,13 +347,13 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - titleist.eu: pomijam (blokada potwierdzona w tym runie)
   - titleist.co.uk: HTTP 403 (przegladarka tez nie przeszla)
   - golfmagic.com: brak danych o cenie (typy na stronie: breadcrumblist)
-  - picclick.es: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - picclick.es: HTTP 403 (przegladarka tez nie przeszla)
   - golfmagic.com: brak danych o cenie (typy na stronie: breadcrumblist)
   - swingtalks.com: brak danych o cenie (typy na stronie: breadcrumblist, collectionpage, organization, website)
-  - picclick.es: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - picclick.es: pomijam (blokada potwierdzona w tym runie)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: article, breadcrumblist, imageobject, organization, person, webpage, website)
   - olx.pl: brak wymaganych slow (v1x) - pomijam
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
   - primepulselink.org: blad pobierania (ConnectionError)
   - rba-digital.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - primepulselink.org: blad pobierania (ConnectionError)
@@ -369,11 +369,11 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   + golfdigest.com: blokada ominieta headless Chromium
   - golfdigest.com: brak danych o cenie (typy na stronie: newsarticle)
   - rapsodo.com: brak danych o cenie (typy na stronie: product)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
   - forum.slowtwitch.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
   - bikeroar.com: brak danych o cenie (typy na stronie: organization, website)
   - elektrofahrrad24.de: brak danych o cenie (typy na stronie: brak JSON-LD)
   - bike-magazin.de: brak danych o cenie (typy na stronie: breadcrumblist, collectionpage, newsmediaorganization, webpage, website)
@@ -386,9 +386,9 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - legami.com: brak wymaganych slow (infinity, v1x) - pomijam
   - caravelselect.com: blad pobierania (SSLError)
   - cyclingupgrades.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: article, breadcrumblist, imageobject, organization, person, webpage, website)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, organization, webpage, website)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
   - everychina.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - m.made-in-china.com: brak danych o cenie (typy na stronie: videoobject)
   - cyclingkinetics.com: brak wymaganych slow (infinity, v1x) - pomijam
@@ -415,7 +415,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - sprzedajemy.pl: brak danych o cenie (typy na stronie: breadcrumblist)
   - dictionary.cambridge.org: brak danych o cenie (typy na stronie: brak JSON-LD)
   - sprzedajemy.pl: brak wymaganych slow (infinity, v1x) - pomijam
-  - rinascltabike.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - rinascltabike.com: brak wymaganych slow (infinity, v1x) - pomijam
   - morele.net: brak wymaganych slow (infinity, v1x) - pomijam
   - pilnyuczen.pl: brak danych o cenie (typy na stronie: article, breadcrumblist)
   - infinity-saddle.de: HTTP 429 (przegladarka tez nie przeszla)
@@ -426,15 +426,15 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - golf.com: brak danych o cenie (typy na stronie: article, imageobject, organization, videoobject, website)
   - pluggedingolf.com: brak danych o cenie (typy na stronie: blogposting, breadcrumblist, imageobject, organization, person, webpage, website)
   - titleist.co.uk: pomijam (blokada potwierdzona w tym runie)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, organization, webpage, website)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: article, breadcrumblist, imageobject, organization, person, webpage, website)
   - bikeforums.net: pomijam (blokada potwierdzona w tym runie)
-  - diamondtechnique.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - diamondtechnique.com: HTTP 404
   - weightweenies.starbike.com: pomijam (blokada potwierdzona w tym runie)
   - fusionpeak.cc: brak danych o cenie (typy na stronie: brak JSON-LD)
   - bikewheelshub.com: 450.44 PLN poza widelkami [900.0..2200.0] - pomijam
   - voltairedesign.com: brak danych o cenie (typy na stronie: breadcrumblist, organization, webpage)
-  - pgn-nuenen.nl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - pgn-nuenen.nl: HTTP 404
   - bike-magazin.de: brak danych o cenie (typy na stronie: breadcrumblist, collectionpage, newsmediaorganization, webpage, website)
   - bike-magazin.de: brak danych o cenie (typy na stronie: breadcrumblist, collectionpage, newsmediaorganization, webpage, website)
   - infinitycycleworks.com: brak danych o cenie (typy na stronie: breadcrumblist)
@@ -452,15 +452,16 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - todays-golfer.com: brak wymaganych slow (infinity) - pomijam
   - ballpro.com: brak danych o cenie (typy na stronie: organization)
   - ibs-workwear.de: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
-  - cvs.com: HTTP 403 (przegladarka tez nie przeszla)
+  + cvs.com: blokada ominieta headless Chromium
+  - cvs.com: brak danych o cenie (typy na stronie: newsarticle)
   - healthline.com: brak danych o cenie (typy na stronie: medicalwebpage)
   - cbinsights.com: brak danych o cenie (typy na stronie: breadcrumblist, corporation, faqpage, profilepage)
   - rocketreach.co: HTTP 403 (przegladarka tez nie przeszla)
-  - cbinsights.com: brak danych o cenie (typy na stronie: breadcrumblist, corporation, profilepage)
+  - cbinsights.com: brak danych o cenie (typy na stronie: breadcrumblist, corporation, faqpage, profilepage)
   - tracxn.com: pomijam (blokada potwierdzona w tym runie)
   - indeed.com: HTTP 403 (przegladarka tez nie przeszla)
-  - velonews.pl: HTTP 429 (przegladarka tez nie przeszla)
-  - racearoundpoland.pl: blad pobierania (ConnectTimeout)
+  - velonews.pl: brak danych o cenie (typy na stronie: article, breadcrumblist)
+  - racearoundpoland.pl: blad pobierania (SSLError)
   - olx.pl: brak wymaganych slow (v1x) - pomijam
   - forumrowerowe.org: brak danych o cenie (typy na stronie: breadcrumblist, discussionforumposting, organization, website)
   - izigsm.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
@@ -470,8 +471,8 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - mapquest.com: HTTP 202
   - mapquest.com: HTTP 202
   - mapquest.com: HTTP 202
-  - x.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - x.com: HTTP 403 (przegladarka tez nie przeszla)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, collectionpage, organization, webpage, website)
   - en.wikipedia.org: brak danych o cenie (typy na stronie: article)
   - simple.wikipedia.org: brak danych o cenie (typy na stronie: article)
   - en.wikipedia.org: brak danych o cenie (typy na stronie: article)
@@ -500,22 +501,23 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - veganfoundry.com: brak danych o cenie (typy na stronie: blogposting, imageobject, organization, person, webpage, website)
   - bluefairyacres.square.site: brak danych o cenie (typy na stronie: brak JSON-LD)
   - ridepeaksupply.com: blad pobierania (ConnectionError)
-  - saddleroute.com: HTTP 522
+  - saddleroute.com: brak wymaganych slow (infinity, v1x) - pomijam
   - equestriansupplyllcstore.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - drivechainss.com: HTTP 522
+  - drivechainss.com: 599.21 PLN poza widelkami [900.0..2200.0] - pomijam
   - mapquest.com: HTTP 202
   - mapquest.com: HTTP 202
   - mapquest.com: HTTP 202
   - admadison.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - mountaingenius.org: blad pobierania (SSLError)
   - ifbiondemand.com: brak wymaganych slow (infinity) - pomijam
-  - golfballs.com: brak wymaganych slow (infinity) - pomijam
+  - golfballs.com: pomijam (blokada potwierdzona w tym runie)
   - resortsportswear.com: brak wymaganych slow (infinity) - pomijam
-  - iccbusinessproducts.com: HTTP 403 (przegladarka tez nie przeszla)
+  + iccbusinessproducts.com: blokada ominieta headless Chromium
+  - iccbusinessproducts.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - intheswag.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - clubrehabgolf.com: brak wymaganych slow (infinity) - pomijam
   - vaclaimsinsider.com: brak danych o cenie (typy na stronie: blogposting, imageobject, organization, person, place, webpage, website)
-  - golfpass.com: brak danych o cenie (typy na stronie: article)
+  - golfpass.com: HTTP 403 (przegladarka tez nie przeszla)
   - cedars-sinai.org: brak danych o cenie (typy na stronie: blogposting, breadcrumblist)
   - mapquest.com: HTTP 202
   - coastalwellnessva.com: brak danych o cenie (typy na stronie: breadcrumblist, organization, webpage, website)
@@ -537,9 +539,9 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - golflocker.com: brak danych o cenie (typy na stronie: breadcrumblist)
   - shop.pebblebeach.com: brak wymaganych slow (infinity) - pomijam
   - golf.fandom.com: HTTP 403 (przegladarka tez nie przeszla)
-  - golfusa.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - golfusa.com: brak wymaganych slow (infinity) - pomijam
   - golfgalaxy.com: HTTP 403 (przegladarka tez nie przeszla)
-  - infinitybikeseat.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, organization, webpage, website)
   - mapquest.com: HTTP 202
   - mapquest.com: HTTP 202
   - mapquest.com: HTTP 202
@@ -560,41 +562,43 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - titleist.com: pomijam (blokada potwierdzona w tym runie)
   - mapquest.com: HTTP 202
   - mapquest.com: HTTP 202
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
+  - infinitybikeseat.com: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
   - cyclingupgrades.com: brak wymaganych slow (v1x) - pomijam
   - cyclingupgrades.com: brak wymaganych slow (v1x) - pomijam
   - cyclingupgrades.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - lovelybike.blogspot.com: brak danych o cenie (typy na stronie: blogposting)
-  - lovelybike.blogspot.com: brak danych o cenie (typy na stronie: blogposting)
-  - lovelybike.blogspot.com: brak danych o cenie (typy na stronie: blogposting)
-[MONITOR] FORCE-AXS-LEWA: sprawdzam 598 URL-i
+[MONITOR] FORCE-AXS-LEWA: sprawdzam 599 URL-i
   - contenderbicycles.com: brak wymaganych slow (left) - pomijam
   - performancebike.com: niedostepny (outofstock)
-  - biketiresdirect.com: waluta USD poza dozwolonym regionem - pomijam
+  - biketiresdirect.com: brak wymaganych slow (left) - pomijam
   - twohoosierscyclery.com: brak wymaganych slow (left) - pomijam
   - lvr-cycles.com: HTTP 403 (przegladarka tez nie przeszla)
   - zbozi.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
   - universalcycles.com: brak wymaganych slow (left) - pomijam
   - lordgun.com: HTTP 403 (przegladarka tez nie przeszla)
+  ! przegladarka: blad (Error) - restart Chromium
   - alltricks.com: HTTP 403 (przegladarka tez nie przeszla)
-  - prolocotrade.si: blad pobierania (ConnectionError)
+  ~ prolocotrade.si: brak ceny, ale znalazlem 2 link(i) produktowe - sprawdzam
   - steedcycles.com: brak wymaganych slow (left) - pomijam
   - excelsports.com: waluta USD poza dozwolonym regionem - pomijam
+[BROWSER] Start headless Chromium (fallback na blokady botow)
   - bike24.com: HTTP 403 (przegladarka tez nie przeszla)
   - r2-bike.com: HTTP 403 (przegladarka tez nie przeszla)
-  - worldwidecyclery.com: waluta USD poza dozwolonym regionem - pomijam
+  - worldwidecyclery.com: niedostepny (outofstock)
   - bike-discount.de: brak wymaganych slow (left) - pomijam
   - powermetercity.com: HTTP 403 (przegladarka tez nie przeszla)
   - bikable.com: niedostepny (outofstock)
   - r2-bike.com: pomijam (blokada potwierdzona w tym runie)
   ~ starbike.com: brak ceny, ale znalazlem 3 link(i) produktowe - sprawdzam
-  - bikestacja.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  + bikestacja.pl: 309.23 EUR = 1384.98 PLN [EAN OK]
   - rosebikes.pl: brak wymaganych slow (left) - pomijam
   - bike24.com: pomijam (blokada potwierdzona w tym runie)
   - velofactory.ch: HTTP 403 (przegladarka tez nie przeszla)
   - velonova.ee: HTTP 403 (przegladarka tez nie przeszla)
   - lvr-cycles.com: pomijam (blokada potwierdzona w tym runie)
   - buycycle.com: pomijam (blokada potwierdzona w tym runie)
-  - tradeinn.com: HTTP 403 (przegladarka tez nie przeszla)
+  ~ tradeinn.com: brak ceny, ale znalazlem 1 link(i) produktowe - sprawdzam
   - lvr-cycles.com: pomijam (blokada potwierdzona w tym runie)
   - bike-discount.de: brak wymaganych slow (left) - pomijam
   - intheknowcycling.com: HTTP 403 (przegladarka tez nie przeszla)
@@ -604,7 +608,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - racycles.com: niedostepny (backorder)
   - spokex.com: niedostepny (outofstock)
   - tweekscycles.com: brak wymaganych slow (left) - pomijam
-  - bikesheduk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - bikesheduk.com: brak wymaganych slow (left) - pomijam
   - bouldernordic.com: niedostepny (outofstock)
   - performancebike.com: niedostepny (outofstock)
   - 365cycles.com: waluta USD poza dozwolonym regionem - pomijam
@@ -614,7 +618,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - powermetercity.com: pomijam (blokada potwierdzona w tym runie)
   - treefortbikes.com: niedostepny (outofstock)
   - tnc-hamburg.com: 850.52 PLN poza widelkami [1000.0..2600.0] - pomijam
-  ~ procycle-parts.de: brak ceny, ale znalazlem 3 link(i) produktowe - sprawdzam
+  - procycle-parts.de: brak danych o cenie (typy na stronie: organization)
   - r2-bike.com: pomijam (blokada potwierdzona w tym runie)
   - bike24.de: HTTP 403 (przegladarka tez nie przeszla)
   - lordgun.de: HTTP 403 (przegladarka tez nie przeszla)
@@ -637,7 +641,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bike-mailorder.com: brak wymaganych slow (left) - pomijam
   - r2-bike.com: pomijam (blokada potwierdzona w tym runie)
   - suicycle-store.com: niedostepny (outofstock)
-  - mantel.com: HTTP 403 (przegladarka tez nie przeszla)
+  - mantel.com: brak wymaganych slow (left) - pomijam
   - bike-components.de: brak wymaganych slow (left) - pomijam
   - procycle-parts.de: brak danych o cenie (typy na stronie: organization)
   - rowertour.com: brak wymaganych slow (left) - pomijam
@@ -649,15 +653,15 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - veloabike.pl: blad pobierania (ConnectionError)
   - centrumrowerowe.pl: brak wymaganych slow (left) - pomijam
   - bike24.pl: HTTP 403 (przegladarka tez nie przeszla)
-  - wertykal.com: brak danych o cenie (typy na stronie: breadcrumblist, http://schema.org/product, onlinestore, product)
+  - wertykal.com: HTTP 403 (przegladarka tez nie przeszla)
   - mtbiker.pl: brak danych o cenie (typy na stronie: breadcrumblist, collectionpage)
   - centrumrowerowe.pl: brak danych o cenie (typy na stronie: breadcrumblist, itemlist, webpage)
   - velopoint.pl: HTTP 403 (przegladarka tez nie przeszla)
   - rowertour.com: brak danych o cenie (typy na stronie: breadcrumblist, itemlist, webpage)
   - helmansport.pl: brak wymaganych slow (left) - pomijam
   - e-velomania.pl: brak wymaganych slow (left) - pomijam
-  - wertykal.com: brak danych o cenie (typy na stronie: breadcrumblist, http://schema.org/product, onlinestore, product)
-  - bikestacja.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - wertykal.com: pomijam (blokada potwierdzona w tym runie)
+  - bikestacja.pl: brak wymaganych slow (left) - pomijam
   - bike24.it: HTTP 403 (przegladarka tez nie przeszla)
   - cingolanibikeshop.com: brak wymaganych slow (left) - pomijam
   - ebikelab.it: 819.17 PLN poza widelkami [1000.0..2600.0] - pomijam
@@ -666,7 +670,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - gambacicli.com: HTTP 403 (przegladarka tez nie przeszla)
   - bike-store-treviso.it: brak danych o cenie (typy na stronie: brak JSON-LD)
   - sanferbike.com: HTTP 403 (przegladarka tez nie przeszla)
-  - mantel.com: pomijam (blokada potwierdzona w tym runie)
+  - mantel.com: brak wymaganych slow (left) - pomijam
   - lvr-cycles.com: pomijam (blokada potwierdzona w tym runie)
   - lordgunbicycles.com: pomijam (blokada potwierdzona w tym runie)
   - cingolanibikeshop.com: brak wymaganych slow (left) - pomijam
@@ -674,13 +678,13 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   + probikeshop.fr: 269.9 EUR = 1208.83 PLN [EAN OK]
   + werideoncycling-shop.com: 235.0 EUR = 1052.52 PLN [EAN niepotwierdzony]
   - lvr-cycles.com: pomijam (blokada potwierdzona w tym runie)
-  - mantel.com: pomijam (blokada potwierdzona w tym runie)
+  - mantel.com: brak wymaganych slow (left) - pomijam
   - bike-components.de: brak wymaganych slow (left) - pomijam
   - royalvelofrance.fr: brak danych o cenie (typy na stronie: brak JSON-LD)
   - planete-velo.fr: brak danych o cenie (typy na stronie: https://schema.org/breadcrumblist, https://schema.org/product)
   + bouticycle.com: 269.0 EUR = 1204.8 PLN [EAN niepotwierdzony]
   - idealo.fr: HTTP 403 (przegladarka tez nie przeszla)
-  - leboncoin.fr: HTTP 403 (przegladarka tez nie przeszla)
+  - leboncoin.fr: brak danych o cenie (typy na stronie: brak JSON-LD)
   - bike24.fr: HTTP 403 (przegladarka tez nie przeszla)
   - bike24.be: HTTP 403 (przegladarka tez nie przeszla)
   - bike24.lu: HTTP 403 (przegladarka tez nie przeszla)
@@ -768,7 +772,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - sportano.pl: brak wymaganych slow (left) - pomijam
   - velofactory.ch: pomijam (blokada potwierdzona w tym runie)
   - ttw-offroad.de: niedostepny (outofstock)
-  - tradeinn.com: pomijam (blokada potwierdzona w tym runie)
+  - tradeinn.com: brak danych o cenie (typy na stronie: faqpage, organization, webpage)
   - jedi-sports.de: brak danych o cenie (typy na stronie: breadcrumblist, organization, website)
   - ridewill.it: brak danych o cenie (typy na stronie: brak JSON-LD)
   - evolutionbikes.it: brak wymaganych slow (force, left) - pomijam
@@ -797,7 +801,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - slowtwitch.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - competitivecyclist.com: HTTP 202
   - meinhartje.com: brak wymaganych slow (force, axs, left) - pomijam
-  - mantel.com: pomijam (blokada potwierdzona w tym runie)
+  - mantel.com: brak wymaganych slow (left) - pomijam
   - bicycleparts24.com: 895.31 PLN poza widelkami [1000.0..2600.0] - pomijam
   - dialedcyclinglab.com: HTTP 404
   - bikellantas.com: waluta USD poza dozwolonym regionem - pomijam
@@ -833,7 +837,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - cyklomania.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
   - e-velomania.pl: brak wymaganych slow (force, left) - pomijam
   - bikefast.pl: blad pobierania (ConnectTimeout)
-  - bikestacja.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - bikestacja.pl: brak wymaganych slow (force, left) - pomijam
   - bike-discount.de: brak danych o cenie (typy na stronie: breadcrumblist, onlinebusiness, onlinestore)
   - ciclimattio.com: brak wymaganych slow (force) - pomijam
   - ridewill.it: brak danych o cenie (typy na stronie: brak JSON-LD)
@@ -858,17 +862,17 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - idealo.fr: pomijam (blokada potwierdzona w tym runie)
   - idealo.es: pomijam (blokada potwierdzona w tym runie)
   - ccache.cc: waluta USD poza dozwolonym regionem - pomijam
-  - tradeinn.com: pomijam (blokada potwierdzona w tym runie)
+  - tradeinn.com: brak danych o cenie (typy na stronie: faqpage, organization, webpage)
   - powermetercity.com: pomijam (blokada potwierdzona w tym runie)
   - probikesupply.com: waluta USD poza dozwolonym regionem - pomijam
-  - tradeinn.com: pomijam (blokada potwierdzona w tym runie)
+  - tradeinn.com: brak danych o cenie (typy na stronie: faqpage, organization, webpage)
   - bike-mailorder.com: brak wymaganych slow (left) - pomijam
   - performancebike.com: brak danych o cenie (typy na stronie: breadcrumblist)
   - bikestage.pl: brak wymaganych slow (force) - pomijam
   - bikestacja.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - eubike.pl: niedostepny (outofstock)
+  + eubike.pl: 1615.9 PLN = 1615.9 PLN [EAN niepotwierdzony]
   + e-velomania.pl: 1199.0 PLN = 1199.0 PLN [EAN OK]
-  - mantel.com: pomijam (blokada potwierdzona w tym runie)
+  - mantel.com: brak wymaganych slow (left) - pomijam
   - roweryonline.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - olx.pl: 549.0 PLN poza widelkami [1000.0..2600.0] - pomijam
   - bike24.pl: pomijam (blokada potwierdzona w tym runie)
@@ -941,7 +945,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - google.de: brak danych o cenie (typy na stronie: brak JSON-LD)
   - velofactory.ch: pomijam (blokada potwierdzona w tym runie)
   - lordgunbicycles.com: pomijam (blokada potwierdzona w tym runie)
-  - ridewill.it: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - ridewill.it: blad pobierania (ReadTimeout)
   - lvr-cycles.com: pomijam (blokada potwierdzona w tym runie)
   - bike-cafe.fr: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, newsarticle, organization, person, webpage, website)
   + culturevelo.com: 380.0 EUR = 1701.94 PLN [EAN OK]
@@ -960,14 +964,14 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - r2-bike.com: pomijam (blokada potwierdzona w tym runie)
   - ibkbike.com: HTTP 404
   + fullbike.com: 269.0 EUR = 1204.8 PLN [EAN niepotwierdzony]
-  - tradeinn.com: pomijam (blokada potwierdzona w tym runie)
+  - tradeinn.com: brak danych o cenie (typy na stronie: faqpage, organization, webpage)
   - cingolanibikeshop.com: brak wymaganych slow (force, left) - pomijam
   - meinhartje.com: brak wymaganych slow (force, axs, left) - pomijam
-  - tradeinn.com: pomijam (blokada potwierdzona w tym runie)
+  - tradeinn.com: brak danych o cenie (typy na stronie: faqpage, organization, webpage)
   + materiel-velo.com: 314.6 EUR = 1409.03 PLN [EAN OK]
   - werideoncycling-shop.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   + velomania.ch: 269.9 CHF = 1302.97 PLN [EAN niepotwierdzony]
-  - biketiresdirect.com: waluta USD poza dozwolonym regionem - pomijam
+  - biketiresdirect.com: niedostepny (outofstock)
   + probikeshop.com.pl: 269.9 EUR = 1208.83 PLN [EAN OK]
   - velopoint.pl: pomijam (blokada potwierdzona w tym runie)
   - bike24.it: pomijam (blokada potwierdzona w tym runie)
@@ -992,14 +996,14 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bikestacja.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
   - bike-rs.pl: brak danych o cenie (typy na stronie: breadcrumblist, http://schema.org/product, onlinestore, product)
   - f-bikestore.it: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - biketiresdirect.com: waluta USD poza dozwolonym regionem - pomijam
+  - biketiresdirect.com: niedostepny (outofstock)
   - mikesbikes.com: brak wymaganych slow (left) - pomijam
   - de.wikipedia.org: brak danych o cenie (typy na stronie: article)
   - bike24.de: pomijam (blokada potwierdzona w tym runie)
   - messingschlager.com: brak danych o cenie (typy na stronie: breadcrumblist, corporation, webpage)
   - bike24.com: pomijam (blokada potwierdzona w tym runie)
   + fitstore24.com: 236.72 EUR = 1060.22 PLN [EAN niepotwierdzony]
-  - tradeinn.com: pomijam (blokada potwierdzona w tym runie)
+  - tradeinn.com: brak danych o cenie (typy na stronie: faqpage, organization, webpage)
   - tweekscycles.com: brak wymaganych slow (left) - pomijam
   - bike-mailorder.com: brak wymaganych slow (left) - pomijam
   - fahrrad24.de: brak wymaganych slow (force) - pomijam
@@ -1008,37 +1012,37 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bike24.de: pomijam (blokada potwierdzona w tym runie)
   + olx.pl: 1800.0 PLN = 1800.0 PLN [EAN niepotwierdzony]
   + olx.pl: 1800.0 PLN = 1800.0 PLN [EAN niepotwierdzony]
-  - tradeinn.com: pomijam (blokada potwierdzona w tym runie)
+  - tradeinn.com: brak danych o cenie (typy na stronie: faqpage, organization, webpage)
   - super-bike.pl: brak wymaganych slow (left) - pomijam
   - francesconibike.com: brak wymaganych slow (force) - pomijam
   - sanferbike.com: pomijam (blokada potwierdzona w tym runie)
   - cingolanibikeshop.com: brak wymaganych slow (force, left) - pomijam
   - mondobicistore.com: brak wymaganych slow (left) - pomijam
-  - bicidastrada.it: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - bicidastrada.it: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, newsarticle, organization, person, sportsclub, webpage, website)
   - bikecomponenti.com: HTTP 403 (przegladarka tez nie przeszla)
-  - hollandbikeshop.com: niedostepny (outofstock)
-  - bicidastrada.it: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - hollandbikeshop.com: 970.65 PLN poza widelkami [1000.0..2600.0] - pomijam
+  - bicidastrada.it: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, newsarticle, organization, person, sportsclub, videoobject, webpage, website)
   ! przegladarka: blad (Error) - restart Chromium
   - galaxus.it: HTTP 403 (przegladarka tez nie przeszla)
   - velofactory.ch: pomijam (blokada potwierdzona w tym runie)
-  - tradeinn.com: pomijam (blokada potwierdzona w tym runie)
+  - tradeinn.com: brak danych o cenie (typy na stronie: faqpage, organization, webpage)
 [BROWSER] Start headless Chromium (fallback na blokady botow)
   - bdc-mag.com: HTTP 403 (przegladarka tez nie przeszla)
-  - tradeinn.com: pomijam (blokada potwierdzona w tym runie)
+  - tradeinn.com: brak danych o cenie (typy na stronie: faqpage, organization, webpage)
   - shop.free-bike.net: blad pobierania (ConnectionError)
   - lordgunbicycles.com: pomijam (blokada potwierdzona w tym runie)
-  - bicidastrada.it: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - bicidastrada.it: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, newsarticle, organization, person, sportsclub, videoobject, webpage, website)
   - troc-velo.com: HTTP 403 (przegladarka tez nie przeszla)
   - parcosanpaolo.it: HTTP 404
   - h8sports.com: waluta USD poza dozwolonym regionem - pomijam
-  - carlsbadinn.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - carlsbadinn.com: HTTP 404
   - excelsports.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - excelsports.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - performancebike.com: niedostepny (outofstock)
   - mapquest.com: HTTP 202
   - indeed.com: pomijam (blokada potwierdzona w tym runie)
   - tracxn.com: pomijam (blokada potwierdzona w tym runie)
-  - baldersbychurch.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - baldersbychurch.com: HTTP 404
   - bike-mailorder.com: brak wymaganych slow (left) - pomijam
   - ttw-offroad.de: niedostepny (outofstock)
   - leadiq.com: brak danych o cenie (typy na stronie: breadcrumblist, faqpage, organization)
@@ -1052,7 +1056,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - zoominfo.com: HTTP 403 (przegladarka tez nie przeszla)
   - tracxn.com: pomijam (blokada potwierdzona w tym runie)
   - bike24.it: pomijam (blokada potwierdzona w tym runie)
-  - tradeinn.com: pomijam (blokada potwierdzona w tym runie)
+  - tradeinn.com: brak danych o cenie (typy na stronie: faqpage, organization, webpage)
   - ebikelab.it: brak wymaganych slow (left) - pomijam
   - cryptorank.io: HTTP 403 (przegladarka tez nie przeszla)
   - cryptorank.io: pomijam (blokada potwierdzona w tym runie)
@@ -1066,7 +1070,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - indeed.com: pomijam (blokada potwierdzona w tym runie)
   - ms-exclusiv-bikes.de: brak danych o cenie (typy na stronie: localbusiness)
   - leadiq.com: brak danych o cenie (typy na stronie: breadcrumblist, faqpage, organization)
-  - wertykal.com: brak danych o cenie (typy na stronie: breadcrumblist, http://schema.org/product, onlinestore, product)
+  - wertykal.com: pomijam (blokada potwierdzona w tym runie)
   - bikefast.pl: blad pobierania (ConnectTimeout)
   - ibkbike.it: niedostepny (outofstock)
   - bike-discount.de: brak wymaganych slow (force, left) - pomijam
@@ -1076,14 +1080,14 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   + jihercet.com: 410.4 EUR = 1838.1 PLN [EAN OK]
   - troc-velo.com: pomijam (blokada potwierdzona w tym runie)
   - alltricks.fr: brak danych o cenie (typy na stronie: collectionpage)
-  - bikestacja.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - bikestacja.pl: brak wymaganych slow (force, left) - pomijam
   - deporvillage.pl: HTTP 403 (przegladarka tez nie przeszla)
   - bike24.pl: pomijam (blokada potwierdzona w tym runie)
   - rowertour.com: brak wymaganych slow (force, left) - pomijam
   - cyklomania.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
   - facilebike.it: brak wymaganych slow (left) - pomijam
-  - ridewill.it: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - cingolanibikeshop.com: niedostepny (outofstock)
+  - ridewill.it: blad pobierania (ReadTimeout)
+  - cingolanibikeshop.com: blad pobierania (ReadTimeout)
   - ridewill.it: brak danych o cenie (typy na stronie: brak JSON-LD)
   - cingolanibikeshop.com: brak wymaganych slow (axs, left) - pomijam
   - ridewill.it: brak danych o cenie (typy na stronie: brak JSON-LD)
@@ -1095,7 +1099,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bikable.com: brak wymaganych slow (left) - pomijam
   - bike-discount.de: brak wymaganych slow (force, left) - pomijam
   - bike24.com: pomijam (blokada potwierdzona w tym runie)
-  - tradeinn.com: pomijam (blokada potwierdzona w tym runie)
+  - tradeinn.com: brak danych o cenie (typy na stronie: faqpage, organization, webpage)
   - performancebike.com: brak danych o cenie (typy na stronie: breadcrumblist)
   - trainerroad.com: brak danych o cenie (typy na stronie: qapage, videoobject)
   - tnc-hamburg.com: brak wymaganych slow (left) - pomijam
@@ -1109,13 +1113,13 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   + sm-parts.net: 319.33 EUR = 1430.22 PLN [EAN niepotwierdzony]
   - 2wheels.pl: brak wymaganych slow (left) - pomijam
   - formicki-bike.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - wertykal.com: brak danych o cenie (typy na stronie: breadcrumblist, http://schema.org/product, onlinestore, product)
+  - wertykal.com: pomijam (blokada potwierdzona w tym runie)
   - formicki-bike.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
   - rowerowaholandia.pl: brak wymaganych slow (left) - pomijam
-  - rower.com.pl: HTTP 429 (przegladarka tez nie przeszla)
+  - rower.com.pl: HTTP 404
   - strefasportu.pl: brak danych o cenie (typy na stronie: breadcrumblist, http://schema.org/product, onlinestore, product)
   - bikefast.pl: blad pobierania (ConnectTimeout)
-  - hollandbikeshop.com: niedostepny (outofstock)
+  - hollandbikeshop.com: 970.65 PLN poza widelkami [1000.0..2600.0] - pomijam
   - lvr-cycles.com: pomijam (blokada potwierdzona w tym runie)
   + giangisbike.it: 228.65 EUR = 1024.08 PLN [EAN niepotwierdzony]
   - evolutionbikes.it: niedostepny (outofstock)
@@ -1129,7 +1133,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bike24.fr: pomijam (blokada potwierdzona w tym runie)
   - royalvelofrance.fr: brak danych o cenie (typy na stronie: brak JSON-LD)
   - bike-components.de: brak wymaganych slow (force, left) - pomijam
-  - mantel.com: pomijam (blokada potwierdzona w tym runie)
+  - mantel.com: brak wymaganych slow (force, left) - pomijam
   - jihercet.com: niedostepny (outofstock)
   - velo-store.pl: niedostepny (outofstock)
   - cyclesdupont.fr: brak wymaganych slow (force, left) - pomijam
@@ -1154,25 +1158,28 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - epic-cycles.com: brak danych o cenie (typy na stronie: breadcrumblist, itemlist, organization)
   - tavily.com: brak danych o cenie (typy na stronie: webpage)
   - r2-bike.com: pomijam (blokada potwierdzona w tym runie)
+  ! przegladarka: blad (Error) - restart Chromium
   - alltricks.fr: HTTP 403 (przegladarka tez nie przeszla)
   + pro-mstore.com: 304.01 EUR = 1361.6 PLN [EAN OK]
   - bikable.de: brak wymaganych slow (left) - pomijam
   - velondo.com: niedostepny (outofstock)
   - najsbike.pl: brak danych o cenie (typy na stronie: bikestore, breadcrumblist)
   - bike-discount.de: brak wymaganych slow (left) - pomijam
-  - wertykal.com: brak danych o cenie (typy na stronie: breadcrumblist, onlinestore)
+  - wertykal.com: pomijam (blokada potwierdzona w tym runie)
   - leadiq.com: brak danych o cenie (typy na stronie: breadcrumblist, faqpage, organization)
+[BROWSER] Start headless Chromium (fallback na blokady botow)
   - velondo.it: HTTP 403 (przegladarka tez nie przeszla)
   - profline.it: brak wymaganych slow (left) - pomijam
   - galaxus.it: pomijam (blokada potwierdzona w tym runie)
   + velostation.com: 269.0 EUR = 1204.8 PLN [EAN niepotwierdzony]
   - cyclesdupont.fr: brak wymaganych slow (force, left) - pomijam
-  - starbike.com: HTTP 404
-  - starbike.com: HTTP 404
-  - starbike.com: HTTP 404
   + procycle-parts.de: 279.95 EUR = 1253.84 PLN [EAN niepotwierdzony]
-  - procycle-parts.de: brak wymaganych slow (left) - pomijam
-  - procycle-parts.de: brak wymaganych slow (left) - pomijam
+  - prolocotrade.si: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - prolocotrade.si: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - starbike.com: HTTP 404
+  - starbike.com: HTTP 404
+  - starbike.com: HTTP 404
+  - tradeinn.com: brak danych o cenie (typy na stronie: brak JSON-LD)
 [MONITOR] FORCE-AXS-PRAWA: sprawdzam 598 URL-i
   + bikable.com: 267.99 EUR = 1200.27 PLN [EAN OK]
   - noboundariessport.com: waluta USD poza dozwolonym regionem - pomijam
@@ -1231,14 +1238,14 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - gambacicli.com: pomijam (blokada potwierdzona w tym runie)
   - bike-discount.de: brak danych o cenie (typy na stronie: breadcrumblist, onlinebusiness, onlinestore)
   - giangisbike.it: brak wymaganych slow (right) - pomijam
-  - mantel.com: pomijam (blokada potwierdzona w tym runie)
+  - mantel.com: brak wymaganych slow (right) - pomijam
   - lordgunbicycles.com: pomijam (blokada potwierdzona w tym runie)
   - bikemart.com: brak danych o cenie (typy na stronie: organization)
   - bikesonline.com: brak danych o cenie (typy na stronie: organization)
   - en.wikipedia.org: brak danych o cenie (typy na stronie: article)
   - worldwidecyclery.com: waluta USD poza dozwolonym regionem - pomijam
   - universalcycles.com: brak wymaganych slow (force, right) - pomijam
-  - universalcycles.com: HTTP 404
+  - universalcycles.com: blad pobierania (ConnectionError)
   - bike24.com: pomijam (blokada potwierdzona w tym runie)
   - treefortbikes.com: niedostepny (outofstock)
   - epic-cycles.com: brak danych o cenie (typy na stronie: breadcrumblist, itemlist, organization)
@@ -1250,7 +1257,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bike24.de: pomijam (blokada potwierdzona w tym runie)
   - bike-components.de: brak wymaganych slow (right) - pomijam
   - tnc-hamburg.com: 895.31 PLN poza widelkami [1000.0..2600.0] - pomijam
-  - mantel.com: pomijam (blokada potwierdzona w tym runie)
+  - mantel.com: brak wymaganych slow (right) - pomijam
   - centrumrowerowe.pl: brak danych o cenie (typy na stronie: breadcrumblist, itemlist, webpage)
   - helmansport.pl: brak wymaganych slow (right) - pomijam
   - 2wheels.pl: brak wymaganych slow (right) - pomijam
@@ -1261,7 +1268,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bike-discount.de: brak wymaganych slow (force, right) - pomijam
   - lvr-cycles.com: pomijam (blokada potwierdzona w tym runie)
   - lordgunbicycles.fr: pomijam (blokada potwierdzona w tym runie)
-  - mantel.com: pomijam (blokada potwierdzona w tym runie)
+  - mantel.com: brak wymaganych slow (right) - pomijam
   - probikeshop.fr: brak wymaganych slow (right) - pomijam
   - troc-velo.com: pomijam (blokada potwierdzona w tym runie)
   - bike-components.de: brak wymaganych slow (right) - pomijam
@@ -1307,7 +1314,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - r2-bike.com: pomijam (blokada potwierdzona w tym runie)
   - powermetercity.com: pomijam (blokada potwierdzona w tym runie)
   - bike-components.de: brak wymaganych slow (right) - pomijam
-  - bikestacja.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - bikestacja.pl: brak wymaganych slow (right) - pomijam
   + rosebikes.pl: 268.95 EUR = 1204.57 PLN [EAN OK]
   - bike24.com: pomijam (blokada potwierdzona w tym runie)
   - meinhartje.com: brak wymaganych slow (force, axs, right) - pomijam
@@ -1338,14 +1345,14 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bike-mailorder.com: brak wymaganych slow (right) - pomijam
   - centrumrowerowe.pl: brak wymaganych slow (right) - pomijam
   - bikefast.pl: blad pobierania (ConnectTimeout)
-  - bikestacja.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - wertykal.com: brak danych o cenie (typy na stronie: breadcrumblist, http://schema.org/product, onlinestore, product)
+  + bikestacja.pl: 1385.0 PLN = 1385.0 PLN [EAN OK]
+  - wertykal.com: pomijam (blokada potwierdzona w tym runie)
   - velopoint.pl: pomijam (blokada potwierdzona w tym runie)
   - formicki-bike.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
   - rowertour.com: brak danych o cenie (typy na stronie: breadcrumblist, itemlist, webpage)
   - veloabike.pl: blad pobierania (ConnectionError)
   - 2wheels.pl: brak wymaganych slow (right) - pomijam
-  - bikestacja.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - bikestacja.pl: brak wymaganych slow (force, right) - pomijam
   - axit.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
   - cyklozitny.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
   - bikefast.pl: blad pobierania (ConnectTimeout)
@@ -1375,24 +1382,24 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bouticycle.com: brak wymaganych slow (right) - pomijam
   - papiermacherschule.at: HTTP 404
   - royalvelofrance.fr: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - velostation.com: blad pobierania (ReadTimeout)
+  - velostation.com: brak wymaganych slow (right) - pomijam
   - werideoncycling-shop.com: brak wymaganych slow (right) - pomijam
-  - bouticycle.com: blad pobierania (ReadTimeout)
+  - bouticycle.com: brak wymaganych slow (right) - pomijam
   - bike24.fr: pomijam (blokada potwierdzona w tym runie)
   - eglisearena.com: HTTP 404
-  - mantel.com: pomijam (blokada potwierdzona w tym runie)
+  - mantel.com: brak wymaganych slow (right) - pomijam
   - bike-components.de: brak wymaganych slow (right) - pomijam
   - royalvelofrance.fr: brak danych o cenie (typy na stronie: brak JSON-LD)
   - werideoncycling-shop.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - culturevelo.com: niedostepny (instoreonly)
   - jihercet.com: brak wymaganych slow (right) - pomijam
   - velostation.com: brak wymaganych slow (right) - pomijam
-  - nextag.de: HTTP 403 (przegladarka tez nie przeszla)
+  - nextag.de: brak danych o cenie (typy na stronie: breadcrumblist)
   - ik.pl: brak danych o cenie (typy na stronie: breadcrumblist, localbusiness)
   - gastromania.pl: brak wymaganych slow (force, axs, right) - pomijam
   - dcfoto.pl: brak wymaganych slow (force, axs, right) - pomijam
   - 3mpolska.pl: HTTP 403 (przegladarka tez nie przeszla)
-  - batna24.com: HTTP 500
+  - batna24.com: brak wymaganych slow (force, axs, right) - pomijam
   - lazienkarium.pl: brak wymaganych slow (force, axs, right) - pomijam
   - autodoc.pl: HTTP 403 (przegladarka tez nie przeszla)
   - imperiumlamp.pl: brak wymaganych slow (force, axs, right) - pomijam
@@ -1465,7 +1472,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - velofactory.ch: pomijam (blokada potwierdzona w tym runie)
   - saintaubindecrosville.fr: HTTP 404
   - bike-discount.de: brak danych o cenie (typy na stronie: breadcrumblist, onlinebusiness, onlinestore)
-  - tradeinn.com: pomijam (blokada potwierdzona w tym runie)
+  - tradeinn.com: brak danych o cenie (typy na stronie: faqpage, organization, webpage)
   - sanferbike.com: pomijam (blokada potwierdzona w tym runie)
   - bike24.it: pomijam (blokada potwierdzona w tym runie)
   - bike24.it: pomijam (blokada potwierdzona w tym runie)
@@ -1484,7 +1491,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bike24.it: pomijam (blokada potwierdzona w tym runie)
   - bike24.it: pomijam (blokada potwierdzona w tym runie)
   - bike24.it: pomijam (blokada potwierdzona w tym runie)
-  - leboncoin.fr: pomijam (blokada potwierdzona w tym runie)
+  - leboncoin.fr: HTTP 403 (przegladarka tez nie przeszla)
   + materiel-velo.com: 314.6 EUR = 1409.03 PLN [EAN OK]
   - gambacicli.fr: pomijam (blokada potwierdzona w tym runie)
   - materiel-velo.com: niedostepny (outofstock)
@@ -1508,7 +1515,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - racycles.com: niedostepny (backorder)
   - bikecomponents-us.com: waluta USD poza dozwolonym regionem - pomijam
   - cambriabike.com: brak wymaganych slow (right) - pomijam
-  - bikestacja.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - bikestacja.pl: brak danych o cenie (typy na stronie: localbusiness)
   - kola-radotin.cz: HTTP 403 (przegladarka tez nie przeszla)
   - bike24.com: pomijam (blokada potwierdzona w tym runie)
   - meinhartje.com: brak wymaganych slow (force, axs, right) - pomijam
@@ -1534,14 +1541,14 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - ibksport.es: HTTP 404
   - bike24.es: pomijam (blokada potwierdzona w tym runie)
   - idealo.es: pomijam (blokada potwierdzona w tym runie)
-  - mantel.com: pomijam (blokada potwierdzona w tym runie)
+  - mantel.com: brak wymaganych slow (right) - pomijam
   - worden.fr: brak wymaganych slow (right) - pomijam
   - bike24.pl: pomijam (blokada potwierdzona w tym runie)
   - m.sergedutouron.com: brak wymaganych slow (right) - pomijam
   - sergedutouron.com: brak wymaganych slow (right) - pomijam
   - sanferbike.com: pomijam (blokada potwierdzona w tym runie)
   - bike24.fr: pomijam (blokada potwierdzona w tym runie)
-  - mantel.com: pomijam (blokada potwierdzona w tym runie)
+  - mantel.com: brak wymaganych slow (force, right) - pomijam
   - cyclesetsports.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - culturevelo.com: brak wymaganych slow (right) - pomijam
   - performancebike.com: brak danych o cenie (typy na stronie: breadcrumblist)
@@ -1582,7 +1589,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - excelsports.com: brak wymaganych slow (force, right) - pomijam
   - spokex.com: brak wymaganych slow (right) - pomijam
   - sklep.kadrzynski.pl: blad pobierania (ConnectTimeout)
-  - wertykal.com: brak danych o cenie (typy na stronie: breadcrumblist, http://schema.org/product, onlinestore, product)
+  - wertykal.com: pomijam (blokada potwierdzona w tym runie)
   - ibkbike.it: niedostepny (outofstock)
   - bikeacademyshop.com: pomijam (blokada potwierdzona w tym runie)
   - probikeshop.it: brak wymaganych slow (force) - pomijam
@@ -1635,7 +1642,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - cykelpartner.dk: brak wymaganych slow (right) - pomijam
   - performancebike.com: brak danych o cenie (typy na stronie: breadcrumblist)
   - tnc-hamburg.com: brak wymaganych slow (right) - pomijam
-  - baldersbychurch.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - baldersbychurch.com: HTTP 404
   - bike24.de: pomijam (blokada potwierdzona w tym runie)
   - kleinanzeigen.de: brak danych o cenie (typy na stronie: imageobject, website)
   - kraftfahrrad.de: blad pobierania (ConnectionError)
@@ -1647,7 +1654,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - capsfc.org: HTTP 403 (przegladarka tez nie przeszla)
   - mapquest.com: HTTP 202
   - indeed.com: pomijam (blokada potwierdzona w tym runie)
-  - baldersbychurch.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - baldersbychurch.com: HTTP 404
   - jmpbteile.de: brak danych o cenie (typy na stronie: brak JSON-LD)
   - mapquest.com: HTTP 202
   + olx.pl: 1800.0 PLN = 1800.0 PLN [EAN niepotwierdzony]
@@ -1671,7 +1678,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - antymateria.com: brak wymaganych slow (right) - pomijam
   - bikestacja.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
   - strefasportu.pl: brak danych o cenie (typy na stronie: breadcrumblist, http://schema.org/product, onlinestore, product)
-  - tradeinn.com: pomijam (blokada potwierdzona w tym runie)
+  - tradeinn.com: brak danych o cenie (typy na stronie: faqpage, organization, webpage)
   - cryptorank.io: pomijam (blokada potwierdzona w tym runie)
   - cryptorank.io: pomijam (blokada potwierdzona w tym runie)
   - tracxn.com: pomijam (blokada potwierdzona w tym runie)
@@ -1691,9 +1698,9 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bike-components.de: brak wymaganych slow (right) - pomijam
   - bike24.com: pomijam (blokada potwierdzona w tym runie)
   - bike24.pl: pomijam (blokada potwierdzona w tym runie)
-  - prolocotrade.si: blad pobierania (ConnectionError)
+  - prolocotrade.si: brak danych o cenie (typy na stronie: brak JSON-LD)
   - r2-bike.com: pomijam (blokada potwierdzona w tym runie)
-  - tradeinn.com: pomijam (blokada potwierdzona w tym runie)
+  - tradeinn.com: brak danych o cenie (typy na stronie: faqpage, organization, webpage)
   - lvr-cycles.com: pomijam (blokada potwierdzona w tym runie)
   - bike24.com: pomijam (blokada potwierdzona w tym runie)
   - excelsports.com: brak wymaganych slow (force, right) - pomijam
@@ -1719,7 +1726,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - deporvillage.it: pomijam (blokada potwierdzona w tym runie)
   - francesconibike.com: brak wymaganych slow (force, right) - pomijam
   - lvr-cycles.com: pomijam (blokada potwierdzona w tym runie)
-  - tradeinn.com: pomijam (blokada potwierdzona w tym runie)
+  - tradeinn.com: brak danych o cenie (typy na stronie: organization, webpage)
   - bike24.it: pomijam (blokada potwierdzona w tym runie)
   - evolutionbikes.pl: niedostepny (outofstock)
   - ridewill.it: brak danych o cenie (typy na stronie: brak JSON-LD)
@@ -1728,9 +1735,9 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - cryptorank.io: pomijam (blokada potwierdzona w tym runie)
   - bike-discount.de: brak wymaganych slow (right) - pomijam
   - lesequipiers.cc: brak wymaganych slow (force, right) - pomijam
-  - mantel.com: pomijam (blokada potwierdzona w tym runie)
+  - mantel.com: brak wymaganych slow (force, right) - pomijam
   - probikeshop.fr: brak wymaganych slow (right) - pomijam
-  - veloaxe.com: blad pobierania (ConnectionError)
+  - veloaxe.com: brak wymaganych slow (right) - pomijam
   - bike24.fr: pomijam (blokada potwierdzona w tym runie)
   - royalvelofrance.fr: brak danych o cenie (typy na stronie: brak JSON-LD)
   - lvr-cycles.com: pomijam (blokada potwierdzona w tym runie)
@@ -1746,7 +1753,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   + fahrrad24.de: 269.0 EUR = 1204.8 PLN [EAN niepotwierdzony]
   - r2-bike.com: pomijam (blokada potwierdzona w tym runie)
   - alltricks.it: pomijam (blokada potwierdzona w tym runie)
-  - bike-discount.de: 940.5 PLN poza widelkami [1000.0..2600.0] - pomijam
+  - bike-discount.de: niedostepny (outofstock)
   - lordgunbicycles.com: pomijam (blokada potwierdzona w tym runie)
   - school360life.com: brak wymaganych slow (right) - pomijam
   - trekclermont.com: brak wymaganych slow (right) - pomijam
@@ -1765,7 +1772,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - excelsports.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - evolutionbikes.it: niedostepny (outofstock)
   - bike-components.de: brak wymaganych slow (right) - pomijam
-  - bike-discount.de: 940.5 PLN poza widelkami [1000.0..2600.0] - pomijam
+  - bike-discount.de: niedostepny (outofstock)
   - bike-components.de: brak wymaganych slow (right) - pomijam
   + ttw-offroad.de: 276.5 EUR = 1238.39 PLN [EAN niepotwierdzony]
   - koloshop24.at: brak danych o cenie (typy na stronie: brak JSON-LD)
@@ -1807,7 +1814,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - fanatikbike.com: waluta USD poza dozwolonym regionem - pomijam
   - bikestacja.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
   - rei.com: blad pobierania (ReadTimeout)
-  - cozmobike.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  + cozmobike.pl: 1450.0 PLN = 1450.0 PLN [EAN niepotwierdzony]
   - twohoosierscyclery.com: waluta USD poza dozwolonym regionem - pomijam
   - mikesbikes.com: waluta USD poza dozwolonym regionem - pomijam
   - powermetercity.com: pomijam (blokada potwierdzona w tym runie)
@@ -1824,7 +1831,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - worldwidecyclery.com: brak danych o cenie (typy na stronie: breadcrumblist, localbusiness, organization)
   - probikesupply.com: waluta USD poza dozwolonym regionem - pomijam
   - lordgun.com: pomijam (blokada potwierdzona w tym runie)
-  - mantel.com: pomijam (blokada potwierdzona w tym runie)
+  + mantel.com: 332.68 EUR = 1490.01 PLN [EAN OK]
   + bike-discount.de: 319.99 EUR = 1433.17 PLN [EAN OK]
   - decathlon.it: HTTP 403 (przegladarka tez nie przeszla)
   - bikesportadventure.com: niedostepny (outofstock)
@@ -1851,7 +1858,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - kazety.heureka.cz: HTTP 403 (przegladarka tez nie przeszla)
   - koloshop.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
   - buycycle.com: pomijam (blokada potwierdzona w tym runie)
-  - mtbstupak.cz: HTTP 403 (przegladarka tez nie przeszla)
+  - mtbstupak.cz: brak wymaganych slow (cassette) - pomijam
   - alltricks.fr: pomijam (blokada potwierdzona w tym runie)
   - probikeshop.fr: brak wymaganych slow (x0) - pomijam
   + velostation.com: 480.0 EUR = 2149.82 PLN [EAN OK]
@@ -1868,7 +1875,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - fabreguesbicicletas.com: pomijam (blokada potwierdzona w tym runie)
   + rosebikes.nl: 324.4 EUR = 1452.92 PLN [EAN OK]
   - alltricks.nl: HTTP 403 (przegladarka tez nie przeszla)
-  - mantel.com: pomijam (blokada potwierdzona w tym runie)
+  + mantel.com: 329.95 EUR = 1477.78 PLN [EAN OK]
   - canyon.com: brak wymaganych slow (eagle) - pomijam
   + rullensfietsen.nl: 379.0 EUR = 1697.47 PLN [EAN niepotwierdzony]
   - bike24.be: pomijam (blokada potwierdzona w tym runie)
@@ -1891,12 +1898,12 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - probikeshop.de: HTTP 404
   + premium-bikeshop.de: 439.0 EUR = 1966.19 PLN [EAN OK]
   - bikeimport.ch: pomijam (blokada potwierdzona w tym runie)
-  - cozmobike.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  + cozmobike.pl: 1450.0 PLN = 1450.0 PLN [EAN niepotwierdzony]
   - power-bikes.pl: HTTP 403 (przegladarka tez nie przeszla)
   - lvr-cycles.com: pomijam (blokada potwierdzona w tym runie)
   - evolutionbikes.it: brak wymaganych slow (cassette) - pomijam
   - clcbike.com: pomijam (blokada potwierdzona w tym runie)
-  - spectrumbike.cz: HTTP 403 (przegladarka tez nie przeszla)
+  - spectrumbike.cz: brak wymaganych slow (cassette) - pomijam
   - kupkolo.cz: brak wymaganych slow (cassette) - pomijam
   - kazety.heureka.cz: pomijam (blokada potwierdzona w tym runie)
   - kolokram.cz: brak wymaganych slow (cassette) - pomijam
@@ -1906,25 +1913,25 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   + all4cycling.com: 368.0 EUR = 1648.2 PLN [EAN OK]
   - fabreguesbicicletas.com: pomijam (blokada potwierdzona w tym runie)
   - mytopbike.com: HTTP 404
-  - grintacycling.nl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - grintacycling.nl: brak wymaganych slow (cassette) - pomijam
   - shop.bikenation.nl: brak wymaganych slow (cassette) - pomijam
   + bike-components.de: 319.0 EUR = 1428.74 PLN [EAN OK]
   - lisalolasanchez.com: brak danych o cenie (typy na stronie: person, website)
   + bike-components.de: 319.0 EUR = 1428.74 PLN [EAN OK]
   - merlincycles.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   + tnc-hamburg.com: 346.9 EUR = 1553.7 PLN [EAN OK]
-  - cozmobike.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  + cozmobike.pl: 1824.0 PLN = 1824.0 PLN [EAN niepotwierdzony]
   - goride.pl: brak danych o cenie (typy na stronie: store)
   - zumbistore.pl: blad pobierania (SSLError)
   + 2wheels.pl: 1959.0 PLN = 1959.0 PLN [EAN OK]
-  - bikestacja.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - bikestacja.pl: niedostepny (outofstock)
   - deporvillage.pl: pomijam (blokada potwierdzona w tym runie)
   - cingolanibikeshop.com: brak wymaganych slow (x0) - pomijam
   - evolutionbikes.it: brak wymaganych slow (cassette) - pomijam
   - probikeshop.it: brak wymaganych slow (cassette) - pomijam
   + all4cycling.com: 368.0 EUR = 1648.2 PLN [EAN OK]
   - gambacicli.fr: pomijam (blokada potwierdzona w tym runie)
-  - mantel.com: pomijam (blokada potwierdzona w tym runie)
+  - mantel.com: brak wymaganych slow (cassette) - pomijam
   - fiets.nl: HTTP 405
   - maklinbikeshop.com: HTTP 404
   - bike24.com: pomijam (blokada potwierdzona w tym runie)
@@ -1990,7 +1997,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - pedaldrivenco.com: niedostepny (outofstock)
   + rosebikes.pl: 318.95 EUR = 1428.51 PLN [EAN OK]
   - canyon.com: brak wymaganych slow (eagle) - pomijam
-  - pepebike.cz: HTTP 403 (przegladarka tez nie przeszla)
+  - pepebike.cz: brak wymaganych slow (cassette) - pomijam
   - kazety.heureka.cz: pomijam (blokada potwierdzona w tym runie)
   + rotoruabike.fr: 402.1 EUR = 1800.93 PLN [EAN niepotwierdzony]
   - ebike24.fr: brak wymaganych slow (x0) - pomijam
@@ -2007,7 +2014,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - idealo.fr: pomijam (blokada potwierdzona w tym runie)
   - centrumrowerowe.pl: brak wymaganych slow (x0) - pomijam
   - retezy.heureka.cz: pomijam (blokada potwierdzona w tym runie)
-  - 123kolo.cz: HTTP 403 (przegladarka tez nie przeszla)
+  - 123kolo.cz: brak wymaganych slow (cassette) - pomijam
   - cicloscabello.com: brak danych o cenie (typy na stronie: organization)
   + rowerowaholandia.pl: 1746.99 PLN = 1746.99 PLN [EAN OK]
   - kastor-bike.pl: HTTP 404
@@ -2016,11 +2023,10 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - alltricks.it: pomijam (blokada potwierdzona w tym runie)
   - akumo.cz: brak danych o cenie (typy na stronie: breadcrumblist)
   - pedalmoto.com: brak wymaganych slow (cassette) - pomijam
-  - mantel.com: pomijam (blokada potwierdzona w tym runie)
+  - mantel.com: brak wymaganych slow (cassette) - pomijam
   - velofactory.ch: pomijam (blokada potwierdzona w tym runie)
-  + stashcycles.com: blokada ominieta headless Chromium
-  - stashcycles.com: brak wymaganych slow (cassette) - pomijam
-  - mtbcult.it: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - stashcycles.com: HTTP 403 (przegladarka tez nie przeszla)
+  - mtbcult.it: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, newsarticle, organization, person, videoobject, webpage, website)
   + rowertour.com: 1479.16 PLN = 1479.16 PLN [EAN OK]
   - mammothbikes.com: brak wymaganych slow (cassette) - pomijam
   - mtbiker.pl: brak wymaganych slow (x0) - pomijam
@@ -2093,7 +2099,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bike-components.de: brak wymaganych slow (x0) - pomijam
   - rvebike.com: waluta USD poza dozwolonym regionem - pomijam
   - bikeexchange.com: HTTP 429 (przegladarka tez nie przeszla)
-  - cozmobike.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  + cozmobike.pl: 1824.0 PLN = 1824.0 PLN [EAN niepotwierdzony]
   - universalcycles.com: brak wymaganych slow (x0) - pomijam
   - universalcycles.com: brak wymaganych slow (x0) - pomijam
   - bike-discount.de: HTTP 404
@@ -2153,11 +2159,11 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   ~ tnc-hamburg.com: brak ceny, ale znalazlem 3 link(i) produktowe - sprawdzam
   - racycles.com: brak wymaganych slow (transmission, derailleur) - pomijam
   - bike-mailorder.com: brak wymaganych slow (transmission) - pomijam
-  - trailforks.com: HTTP 403 (przegladarka tez nie przeszla)
+  - trailforks.com: brak danych o cenie (typy na stronie: videoobject)
   + centrumrowerowe.pl: 1539.0 PLN = 1539.0 PLN [EAN OK]
   - bikefast.pl: blad pobierania (ConnectTimeout)
   - forumrowerowe.org: brak danych o cenie (typy na stronie: breadcrumblist, discussionforumposting, organization, website)
-  - bikestacja.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - bikestacja.pl: brak wymaganych slow (transmission) - pomijam
   ~ rowerowy.com: brak ceny, ale znalazlem 3 link(i) produktowe - sprawdzam
   - bike24.pl: pomijam (blokada potwierdzona w tym runie)
   - rowertour.com: brak wymaganych slow (transmission) - pomijam
@@ -2209,20 +2215,20 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - e-domus.com.pl: brak wymaganych slow (gx, transmission, derailleur) - pomijam
   - pancernik.eu: brak danych o cenie (typy na stronie: brak JSON-LD)
   - magboss.pl: brak wymaganych slow (gx, transmission, derailleur) - pomijam
-  - 3mk.pl: HTTP 403 (przegladarka tez nie przeszla)
+  - 3mk.pl: brak wymaganych slow (gx, transmission, derailleur) - pomijam
   - morele.net: brak wymaganych slow (gx, transmission, derailleur) - pomijam
   + rosebikes.it: 353.7 EUR = 1584.15 PLN [EAN OK]
   - bike24.it: pomijam (blokada potwierdzona w tym runie)
   - alltricks.it: pomijam (blokada potwierdzona w tym runie)
   - buycycle.com: pomijam (blokada potwierdzona w tym runie)
   - rossi-print.it: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - ebikestore.shop: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - ebikestore.shop: blad pobierania (ReadTimeout)
   - kupkolo.cz: brak wymaganych slow (derailleur) - pomijam
-  - hupnakolo.cz: HTTP 403 (przegladarka tez nie przeszla)
+  - hupnakolo.cz: brak wymaganych slow (derailleur) - pomijam
   - koloshop.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
   - mtbiker.cz: brak wymaganych slow (transmission, derailleur) - pomijam
   + bike-discount.de: 335.98 EUR = 1504.79 PLN [EAN OK]
-  - bikegallery.cz: HTTP 403 (przegladarka tez nie przeszla)
+  - bikegallery.cz: HTTP 404
   - cyklozitny.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
   - bike24.fr: pomijam (blokada potwierdzona w tym runie)
   - maciag-offroad.fr: brak wymaganych slow (transmission) - pomijam
@@ -2235,7 +2241,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - rat-bikes.eu: pomijam (blokada potwierdzona w tym runie)
   - deltabikes.nl: brak wymaganych slow (transmission) - pomijam
   - sportokay.com: niedostepny (outofstock)
-  - mantel.com: pomijam (blokada potwierdzona w tym runie)
+  - mantel.com: brak wymaganych slow (transmission) - pomijam
   - velonova.lt: pomijam (blokada potwierdzona w tym runie)
   - bike24.nl: pomijam (blokada potwierdzona w tym runie)
   - truebicycles.com: brak wymaganych slow (transmission, derailleur) - pomijam
@@ -2246,13 +2252,13 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - mikesbikes.com: brak wymaganych slow (transmission) - pomijam
   - velofactory.ch: pomijam (blokada potwierdzona w tym runie)
   - airbike.pl: brak danych o cenie (typy na stronie: breadcrumblist, http://schema.org/product, onlinestore, product)
-  - bikestacja.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - bikestacja.pl: brak wymaganych slow (transmission) - pomijam
   - bike24.pl: pomijam (blokada potwierdzona w tym runie)
   - centrumrowerowe.pl: brak wymaganych slow (derailleur) - pomijam
   + rosebikes.pl: 344.95 EUR = 1544.96 PLN [EAN OK]
   - all4cycling.com: brak wymaganych slow (transmission) - pomijam
   - mondobicistore.com: brak wymaganych slow (transmission, derailleur) - pomijam
-  - fitness-zone.cz: HTTP 403 (przegladarka tez nie przeszla)
+  - fitness-zone.cz: 552.18 PLN poza widelkami [1400.0..2700.0] - pomijam
   - krabcycles.cz: brak wymaganych slow (transmission, derailleur) - pomijam
   - prehazovacky.heureka.cz: HTTP 403 (przegladarka tez nie przeszla)
   - kolokram.cz: brak wymaganych slow (derailleur) - pomijam
@@ -2286,11 +2292,11 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - roadbikeshop.cz: brak wymaganych slow (derailleur) - pomijam
   - koloshop.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
   - zbozi.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - flybike.cz: HTTP 403 (przegladarka tez nie przeszla)
+  - flybike.cz: brak wymaganych slow (derailleur) - pomijam
   - idealo.fr: pomijam (blokada potwierdzona w tym runie)
   - bike24.fr: pomijam (blokada potwierdzona w tym runie)
   - buycycle.com: pomijam (blokada potwierdzona w tym runie)
-  - fullattack.cc: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - fullattack.cc: brak danych o cenie (typy na stronie: article, breadcrumblist, imageobject, person, webpage, website)
   - bike-mailorder.com: brak wymaganych slow (transmission) - pomijam
   - alltricks.fr: pomijam (blokada potwierdzona w tym runie)
   + bike-components.de: 319.0 EUR = 1428.74 PLN [EAN OK]
@@ -2321,19 +2327,19 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   + bike-discount.de: 335.98 EUR = 1504.79 PLN [EAN OK]
   - sportokay.com: niedostepny (outofstock)
   - bike-discount.de: HTTP 404
-  - ebikestore.shop: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - mantel.com: pomijam (blokada potwierdzona w tym runie)
+  - ebikestore.shop: blad pobierania (ReadTimeout)
+  - mantel.com: brak wymaganych slow (transmission) - pomijam
   - ridewill.it: brak danych o cenie (typy na stronie: brak JSON-LD)
   - bike-discount.de: HTTP 404
   - sardicicli.com: HTTP 403 (przegladarka tez nie przeszla)
   - ebike-mag.com: HTTP 403 (przegladarka tez nie przeszla)
   - velofactory.ch: pomijam (blokada potwierdzona w tym runie)
-  - mtbcult.it: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - mtbcult.it: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, newsarticle, organization, person, videoobject, webpage, website)
   - sportano.it: brak wymaganych slow (transmission) - pomijam
   - alltricks.it: pomijam (blokada potwierdzona w tym runie)
   - sportler.com: HTTP 403 (przegladarka tez nie przeszla)
   - bike24.it: pomijam (blokada potwierdzona w tym runie)
-  - mtbcult.it: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - mtbcult.it: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, newsarticle, organization, person, videoobject, webpage, website)
   - ebike-mag.com: pomijam (blokada potwierdzona w tym runie)
   - radversender.de: brak danych o cenie (typy na stronie: brak JSON-LD)
   - bike24.it: pomijam (blokada potwierdzona w tym runie)
@@ -2355,11 +2361,11 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - alltricks.es: pomijam (blokada potwierdzona w tym runie)
   - alberabike.fr: HTTP 403 (przegladarka tez nie przeszla)
   - bike-components.de: brak wymaganych slow (transmission) - pomijam
-  - mantel.com: pomijam (blokada potwierdzona w tym runie)
+  - mantel.com: brak wymaganych slow (transmission) - pomijam
   - productvraag.nl: HTTP 410
   - redrockbicycle.com: HTTP 404
   - booniesbikes.com: HTTP 404
-  - ofbike.cz: HTTP 403 (przegladarka tez nie przeszla)
+  - ofbike.cz: 124.82 PLN poza widelkami [1400.0..2700.0] - pomijam
   - vojomag.com: brak danych o cenie (typy na stronie: article, breadcrumblist, imageobject, organization, person, webpage, website)
   - probikeshop.fr: brak wymaganych slow (transmission, derailleur) - pomijam
   - bike24.com: pomijam (blokada potwierdzona w tym runie)
@@ -2370,13 +2376,13 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bike24.it: pomijam (blokada potwierdzona w tym runie)
   - alltricks.it: pomijam (blokada potwierdzona w tym runie)
   - kompletni-sady.heureka.cz: pomijam (blokada potwierdzona w tym runie)
-  - hupnakolo.cz: pomijam (blokada potwierdzona w tym runie)
+  - hupnakolo.cz: brak wymaganych slow (derailleur) - pomijam
   - bike24.lu: pomijam (blokada potwierdzona w tym runie)
   - idealo.fr: pomijam (blokada potwierdzona w tym runie)
   - gambacicli.fr: pomijam (blokada potwierdzona w tym runie)
   - univers-carbone.com: HTTP 403 (przegladarka tez nie przeszla)
   - alltricks.com: pomijam (blokada potwierdzona w tym runie)
-  - vttae.fr: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - vttae.fr: brak danych o cenie (typy na stronie: article, breadcrumblist, imageobject, person, webpage, website)
   - bike24.es: pomijam (blokada potwierdzona w tym runie)
   - mountainbike.es: brak danych o cenie (typy na stronie: itemlist, newsarticle, organization, videoobject)
   - idealo.es: pomijam (blokada potwierdzona w tym runie)
@@ -2391,32 +2397,32 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - ebike-mag.com: pomijam (blokada potwierdzona w tym runie)
   - gambacicli.com: pomijam (blokada potwierdzona w tym runie)
   - sportler.com: pomijam (blokada potwierdzona w tym runie)
-  - chadjacksonpainting.com: blad pobierania (ConnectTimeout)
+  - chadjacksonpainting.com: HTTP 404
   - ridewill.it: brak danych o cenie (typy na stronie: collectionpage)
   - bikegunner.it: brak wymaganych slow (derailleur) - pomijam
   - ridewill.it: brak danych o cenie (typy na stronie: brak JSON-LD)
   + bike-discount.de: 335.98 EUR = 1504.79 PLN [EAN OK]
   - actionsports.de: brak wymaganych slow (transmission, derailleur) - pomijam
   - silverbackbikes.de: brak wymaganych slow (transmission) - pomijam
-  - bikestacja.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - bikestacja.pl: brak wymaganych slow (transmission) - pomijam
   - cyklomania.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
   - sklepprosport.pl: brak wymaganych slow (transmission) - pomijam
   - zumbistore.pl: blad pobierania (SSLError)
   - thokbikes.com: 1204.8 PLN poza widelkami [1400.0..2700.0] - pomijam
   - bikero.cz: brak wymaganych slow (transmission, derailleur) - pomijam
   - cyklozitny.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - 123kolo.cz: pomijam (blokada potwierdzona w tym runie)
-  - 2mcyklosport.cz: HTTP 403 (przegladarka tez nie przeszla)
-  - pepebike.cz: pomijam (blokada potwierdzona w tym runie)
+  - 123kolo.cz: brak wymaganych slow (derailleur) - pomijam
+  - 2mcyklosport.cz: brak wymaganych slow (transmission, derailleur) - pomijam
+  - pepebike.cz: brak wymaganych slow (transmission, derailleur) - pomijam
   - ibksport.fr: HTTP 404
-  - bici10.com: HTTP 403 (przegladarka tez nie przeszla)
+  - bici10.com: brak wymaganych slow (transmission, derailleur) - pomijam
   - trodo.nl: HTTP 403 (przegladarka tez nie przeszla)
   - rat-bikes.com: pomijam (blokada potwierdzona w tym runie)
   - bikecomponents-us.com: niedostepny (outofstock)
   - bike24.com: pomijam (blokada potwierdzona w tym runie)
   - sanvit.com: brak wymaganych slow (derailleur) - pomijam
   - alltricks.it: pomijam (blokada potwierdzona w tym runie)
-  - hupnakolo.cz: pomijam (blokada potwierdzona w tym runie)
+  - hupnakolo.cz: brak wymaganych slow (derailleur) - pomijam
   - biketime.de: brak wymaganych slow (derailleur) - pomijam
   - hibike.com: pomijam (blokada potwierdzona w tym runie)
   - pianetamountainbike.it: brak danych o cenie (typy na stronie: newsarticle)
@@ -2433,7 +2439,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   + velotracker.pl: 1539.0 PLN = 1539.0 PLN [EAN niepotwierdzony]
   - fanatikbike.com: brak danych o cenie (typy na stronie: breadcrumblist, organization)
   - thundermountainbikes.com: brak danych o cenie (typy na stronie: collectionpage)
-  - biciesportstore.it: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - biciesportstore.it: brak wymaganych slow (gx, derailleur) - pomijam
   - codeval.es: HTTP 404
   - gambacicli.fr: pomijam (blokada potwierdzona w tym runie)
   - bike24.com: pomijam (blokada potwierdzona w tym runie)
@@ -2462,7 +2468,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - hibike.com: pomijam (blokada potwierdzona w tym runie)
   - bike-test.com: brak danych o cenie (typy na stronie: article, imageobject, organization, person, webpage, website)
   - performancebike.com: pomijam (blokada potwierdzona w tym runie)
-  - bikestacja.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - bikestacja.pl: brak wymaganych slow (transmission) - pomijam
   - eubike.pl: blad pobierania (ConnectTimeout)
   - bike24.it: pomijam (blokada potwierdzona w tym runie)
   - bike24.it: pomijam (blokada potwierdzona w tym runie)
@@ -2522,22 +2528,22 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - racycles.com: HTTP 404
   - worldwidecyclery.com: brak wymaganych slow (transmission) - pomijam
   - mapquest.com: HTTP 202
-  - cbinsights.com: brak danych o cenie (typy na stronie: breadcrumblist, corporation, profilepage)
+  - cbinsights.com: brak danych o cenie (typy na stronie: breadcrumblist, corporation, faqpage, profilepage)
   - cbinsights.com: brak danych o cenie (typy na stronie: breadcrumblist, corporation, profilepage)
   - cbinsights.com: brak danych o cenie (typy na stronie: breadcrumblist, corporation, profilepage)
   - mapquest.com: HTTP 202
   - tracxn.com: pomijam (blokada potwierdzona w tym runie)
   - centrumrowerowe.pl: brak wymaganych slow (transmission) - pomijam
   - bike24.it: pomijam (blokada potwierdzona w tym runie)
-  - wheelworx.ie: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - astunke.lt: blad pobierania (ConnectTimeout)
-  - abalos-tx.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - wheelworx.ie: brak wymaganych slow (transmission) - pomijam
+  - astunke.lt: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
+  - abalos-tx.com: HTTP 404
   - marchisiobici.it: brak wymaganych slow (transmission) - pomijam
   - nowbikes-fitness.com: waluta USD poza dozwolonym regionem - pomijam
   - ltmracing.com: HTTP 403 (przegladarka tez nie przeszla)
   - pitchbook.com: pomijam (blokada potwierdzona w tym runie)
   - fanatikbike.com: brak wymaganych slow (derailleur) - pomijam
-  - davemellorcycles.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - davemellorcycles.com: brak wymaganych slow (transmission) - pomijam
   - thebikeshop.com: brak wymaganych slow (transmission) - pomijam
   - wheelwizardmalta.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - cykelpartner.dk: brak wymaganych slow (transmission, derailleur) - pomijam
@@ -2551,7 +2557,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - eagle-network.eu: brak danych o cenie (typy na stronie: brak JSON-LD)
   - cityofeagle.org: brak danych o cenie (typy na stronie: brak JSON-LD)
   - arxiv.org: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - eagle.justrite.com: brak danych o cenie (typy na stronie: organization, webpage, website)
+  - eagle.justrite.com: HTTP 403 (przegladarka tez nie przeszla)
   - eagleroofing.com: brak danych o cenie (typy na stronie: breadcrumblist, organization, webpage, website)
   - townofeagle.org: brak danych o cenie (typy na stronie: brak JSON-LD)
   - eaglerestaurant.com: brak danych o cenie (typy na stronie: brak JSON-LD)
@@ -2603,14 +2609,14 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - velofactory.ch: pomijam (blokada potwierdzona w tym runie)
   - treefortbikes.com: waluta USD poza dozwolonym regionem - pomijam
   - bike-discount.de: 320.5 PLN poza widelkami [350.0..900.0] - pomijam
-  - vitalbikechains.com: blad pobierania (ConnectionError)
-  - bikestacja.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - vitalbikechains.com: brak wymaganych slow (flattop) - pomijam
+  - bikestacja.pl: niedostepny (outofstock)
   - en.wiktionary.org: brak danych o cenie (typy na stronie: brak JSON-LD)
   - merriam-webster.com: HTTP 403 (przegladarka tez nie przeszla)
   - catena.com: brak danych o cenie (typy na stronie: organization, website)
-  - catenagroup.es: blad pobierania (ConnectTimeout)
+  - catenagroup.es: brak danych o cenie (typy na stronie: breadcrumblist, organization, webpage, website)
   - catena-x.net: brak danych o cenie (typy na stronie: breadcrumblist, webpage, website)
-  - x.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - x.com: pomijam (blokada potwierdzona w tym runie)
   - en.wikipedia.org: brak danych o cenie (typy na stronie: article)
   ~ linkedin.com: brak ceny, ale znalazlem 1 link(i) produktowe - sprawdzam
   - catenabible.com: brak danych o cenie (typy na stronie: brak JSON-LD)
@@ -2618,7 +2624,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - stealthtahoe.com: waluta USD poza dozwolonym regionem - pomijam
   - bikebling.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   + ebike24.fr: 100.74 EUR = 451.19 PLN [EAN OK]
-  - hollandbikeshop.com: niedostepny (outofstock)
+  + hollandbikeshop.com: 86.95 EUR = 389.43 PLN [EAN OK]
   - outlet.wheelandsprocket.com: waluta USD poza dozwolonym regionem - pomijam
   - ultimatesportstrinidad.com: waluta USD poza dozwolonym regionem - pomijam
   + cavalierebici.it: 98.32 EUR = 440.36 PLN [EAN OK]
@@ -2642,14 +2648,14 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - cyklomania.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
   + kastor-bike.pl: 394.99 PLN = 394.99 PLN [EAN OK]
   - rosebikes.nl: brak wymaganych slow (flattop) - pomijam
-  - bikestacja.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - bikestacja.pl: niedostepny (outofstock)
   - cingolanibikeshop.com: brak wymaganych slow (flattop) - pomijam
   + bikeshopping.it: 93.56 EUR = 419.04 PLN [EAN OK]
   - bicispasaje.es: pomijam (blokada potwierdzona w tym runie)
   - r2-bike.com: pomijam (blokada potwierdzona w tym runie)
   - kupkolo.cz: 343.67 PLN poza widelkami [350.0..900.0] - pomijam
-  - bikesportul.cz: HTTP 403 (przegladarka tez nie przeszla)
-  - 123kolo.cz: pomijam (blokada potwierdzona w tym runie)
+  + bikesportul.cz: 2999.0 CZK = 548.52 PLN [EAN OK]
+  + 123kolo.cz: 1949.0 CZK = 356.47 PLN [EAN OK]
   - ibkbike.com: HTTP 404
   - fnac.com: pomijam (blokada potwierdzona w tym runie)
   - 123comparer.fr: brak wymaganych slow (x0, flattop, chain) - pomijam
@@ -2662,11 +2668,13 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - achatmoinscher.com: brak wymaganych slow (x0, flattop, chain) - pomijam
   - castorama.fr: brak wymaganych slow (x0, flattop, chain) - pomijam
   - rotoruabike.com: brak wymaganych slow (flattop) - pomijam
+  ! przegladarka: blad (Error) - restart Chromium
   - vadebicis.com: HTTP 403 (przegladarka tez nie przeszla)
+[BROWSER] Start headless Chromium (fallback na blokady botow)
   - bicicletasapedales.com: HTTP 403 (przegladarka tez nie przeszla)
   - ibksport.es: HTTP 404
   - trekdonostia.com: brak wymaganych slow (flattop) - pomijam
-  - hollandbikeshop.com: niedostepny (outofstock)
+  - hollandbikeshop.com: waluta GBP poza dozwolonym regionem - pomijam
   - truebicycles.com: brak wymaganych slow (flattop, chain) - pomijam
   - tweekscycles.com: brak wymaganych slow (flattop) - pomijam
   - bike24.pl: pomijam (blokada potwierdzona w tym runie)
@@ -2691,7 +2699,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - cyclosphere.com: brak wymaganych slow (x0) - pomijam
   - stage21bikes.com: waluta USD poza dozwolonym regionem - pomijam
   - idealo.at: HTTP 403 (przegladarka tez nie przeszla)
-  - alutech-cycles.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - alutech-cycles.com: HTTP 404
   + all4cycling.com: 84.9 EUR = 380.25 PLN [EAN OK]
   + elektrofahrrad24.de: 99.9 EUR = 447.43 PLN [EAN OK]
   - bikedirection.com: brak danych o cenie (typy na stronie: brak JSON-LD)
@@ -2725,13 +2733,13 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bike-discount.de: 320.5 PLN poza widelkami [350.0..900.0] - pomijam
   - lamacycles.com: waluta CAD poza dozwolonym regionem - pomijam
   - bicispasaje.es: pomijam (blokada potwierdzona w tym runie)
-  - bici10.com: pomijam (blokada potwierdzona w tym runie)
+  + bici10.com: 104.96 EUR = 470.09 PLN [EAN OK]
   - ridewill.it: brak danych o cenie (typy na stronie: brak JSON-LD)
   - maciag-offroad.de: brak wymaganych slow (flattop) - pomijam
   - ibksport.de: HTTP 404
   - zweiradnetz.de: brak wymaganych slow (flattop) - pomijam
   - bike4all.pl: brak danych o cenie (typy na stronie: onlinestore, webpage, website)
-  - hollandbikeshop.com: niedostepny (outofstock)
+  + hollandbikeshop.com: 86.95 EUR = 389.43 PLN [EAN OK]
   - bikesystem.pl: brak danych o cenie (typy na stronie: itemlist)
   - cyklobest.cz: brak wymaganych slow (flattop) - pomijam
   - rosebikes.fr: brak wymaganych slow (flattop) - pomijam
@@ -2765,7 +2773,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   + tnc-hamburg.com: 84.9 EUR = 380.25 PLN [EAN OK]
   - elektrofahrrad24.de: brak wymaganych slow (x0) - pomijam
   - elektrofahrrad24.de: brak wymaganych slow (x0) - pomijam
-  - spectrumbike.cz: pomijam (blokada potwierdzona w tym runie)
+  - spectrumbike.cz: brak wymaganych slow (flattop, chain) - pomijam
   - grofova.cz: HTTP 410
   + probikeshop.fr: 89.99 EUR = 403.05 PLN [EAN OK]
   - bike24.pl: pomijam (blokada potwierdzona w tym runie)
@@ -2789,11 +2797,11 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   + sportokay.com: 99.99 EUR = 447.84 PLN [EAN OK]
   - bike-mailorder.com: 332.42 PLN poza widelkami [350.0..900.0] - pomijam
   - community.escapecollective.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - alutech-cycles.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - alutech-cycles.com: brak wymaganych slow (flattop) - pomijam
   - pianetamountainbike.it: brak danych o cenie (typy na stronie: newsarticle)
   + absolubike.fr: 108.0 EUR = 483.71 PLN [EAN niepotwierdzony]
   - bike24.com: pomijam (blokada potwierdzona w tym runie)
-  - bike-mailorder.com: 1539.99 PLN poza widelkami [350.0..900.0] - pomijam
+  - bike-mailorder.com: 1539.81 PLN poza widelkami [350.0..900.0] - pomijam
   - merlincycles.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   + francesconibike.com: 82.91 EUR = 371.34 PLN [EAN OK]
   - tudetic.com: HTTP 429 (przegladarka tez nie przeszla)
@@ -2817,10 +2825,10 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - nanobike.de: brak wymaganych slow (flattop) - pomijam
   - wheelandsprocket.com: waluta USD poza dozwolonym regionem - pomijam
   - thepathbikeshop.com: waluta USD poza dozwolonym regionem - pomijam
-  - abalos-tx.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - abalos-tx.com: HTTP 404
   - maciag-offroad.com: brak wymaganych slow (flattop) - pomijam
   - veloteile-schweiz.ch: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - davemellorcycles.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - davemellorcycles.com: brak wymaganych slow (flattop) - pomijam
   - sbybikes.com: brak wymaganych slow (flattop) - pomijam
   - homedepot.com: HTTP 403 (przegladarka tez nie przeszla)
   - thundermountainbikes.com: brak wymaganych slow (x0) - pomijam
@@ -2828,13 +2836,13 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - mapquest.com: HTTP 202
   - mapquest.com: HTTP 202
   - indeed.com: pomijam (blokada potwierdzona w tym runie)
-  - astunke.lt: blad pobierania (ConnectTimeout)
+  - astunke.lt: brak danych o cenie (typy na stronie: breadcrumblist, imageobject, organization, webpage, website)
   - wrightpediatricdentistry.com: HTTP 404
-  - pepebike.cz: pomijam (blokada potwierdzona w tym runie)
+  - pepebike.cz: brak wymaganych slow (flattop) - pomijam
   - thebikeshop.com: waluta CAD poza dozwolonym regionem - pomijam
   - lakeshorecyclery.com: waluta USD poza dozwolonym regionem - pomijam
   - cykelpartner.dk: brak wymaganych slow (flattop, chain) - pomijam
-  - bikesportul.cz: pomijam (blokada potwierdzona w tym runie)
+  + bikesportul.cz: 2999.0 CZK = 548.52 PLN [EAN OK]
   - businessinsider.com: brak danych o cenie (typy na stronie: breadcrumblist, newsarticle)
   - leadiq.com: brak danych o cenie (typy na stronie: breadcrumblist, faqpage, organization)
   - mapquest.com: HTTP 202
@@ -2855,18 +2863,18 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - tavily.com: brak danych o cenie (typy na stronie: webpage)
   - sportler.com: pomijam (blokada potwierdzona w tym runie)
   - thewheelhousebikes.com: waluta USD poza dozwolonym regionem - pomijam
-  - davemellorcycles.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - davemellorcycles.com: brak wymaganych slow (flattop) - pomijam
   - mtbhq.com: waluta USD poza dozwolonym regionem - pomijam
   - dashbicycle.com: waluta USD poza dozwolonym regionem - pomijam
   - trekbikesflorida.com: waluta USD poza dozwolonym regionem - pomijam
-  - demersbicycles.com: waluta CAD poza dozwolonym regionem - pomijam
+  - demersbicycles.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - thebikevillage.com: brak wymaganych slow (flattop) - pomijam
   - sportsplusdenver.com: brak wymaganych slow (flattop) - pomijam
   - kylesbikes.com: brak danych o cenie (typy na stronie: breadcrumblist, collectionpage, organization)
   - powermetercity.com: pomijam (blokada potwierdzona w tym runie)
   - sportler.com: pomijam (blokada potwierdzona w tym runie)
   - tuning-bikes.de: pomijam (blokada potwierdzona w tym runie)
-  - alutech-cycles.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - alutech-cycles.com: brak wymaganych slow (flattop) - pomijam
   - maklinbikeshop.com: waluta USD poza dozwolonym regionem - pomijam
   - goodsport.pl: brak wymaganych slow (flattop) - pomijam
   - thebicyclestation.com: waluta USD poza dozwolonym regionem - pomijam
@@ -2930,15 +2938,15 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - taddeistore.com: pomijam (blokada potwierdzona w tym runie)
   + hollandbikeshop.com: 367.95 EUR = 1647.97 PLN [EAN OK]
   - bortonemoto.com: HTTP 403 (przegladarka tez nie przeszla)
-  - pepebike.cz: pomijam (blokada potwierdzona w tym runie)
-  - hupnakolo.cz: pomijam (blokada potwierdzona w tym runie)
+  - pepebike.cz: 10425.12 PLN poza widelkami [1500.0..3200.0] - pomijam
+  - hupnakolo.cz: 4296.32 PLN poza widelkami [1500.0..3200.0] - pomijam
   - cyklozitny.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
   - kupkolo.cz: 10972.17 PLN poza widelkami [1500.0..3200.0] - pomijam
   - kompletni-sady.heureka.cz: pomijam (blokada potwierdzona w tym runie)
-  - 123kolo.cz: pomijam (blokada potwierdzona w tym runie)
+  - 123kolo.cz: 115.04 PLN poza widelkami [1500.0..3200.0] - pomijam
   - koloshop.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
   - mtbiker.cz: brak wymaganych slow (sl, power meter) - pomijam
-  - spectrumbike.cz: pomijam (blokada potwierdzona w tym runie)
+  - spectrumbike.cz: brak wymaganych slow (power meter) - pomijam
   - rueducommerce.fr: brak wymaganych slow (xx, sl, power meter) - pomijam
   - fnac.com: pomijam (blokada potwierdzona w tym runie)
   - 123comparer.fr: brak wymaganych slow (xx, sl, power meter) - pomijam
@@ -2954,7 +2962,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bikesuperior.com: 14327.68 PLN poza widelkami [1500.0..3200.0] - pomijam
   - leendersfietsen.nl: 5643.29 PLN poza widelkami [1500.0..3200.0] - pomijam
   - 12gobiking.nl: niedostepny (outofstock)
-  - stappenbelt.com: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - stappenbelt.com: 4232.47 PLN poza widelkami [1500.0..3200.0] - pomijam
   - angrycatfishbicycle.com: brak danych o cenie (typy na stronie: bicyclestore, breadcrumblist, organization, product, website)
   - tomsbicycles.com: niedostepny (outofstock)
   - landrys.com: HTTP 404
@@ -2970,7 +2978,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   + 2wheels.pl: 2019.0 PLN = 2019.0 PLN [EAN niepotwierdzony]
   - evolutionbikes.it: waluta USD poza dozwolonym regionem - pomijam
   - velofactory.ch: pomijam (blokada potwierdzona w tym runie)
-  - fitness-zone.cz: pomijam (blokada potwierdzona w tym runie)
+  - fitness-zone.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
   - cyklisticke-prislusenstvi.heureka.cz: pomijam (blokada potwierdzona w tym runie)
   - alltricks.fr: pomijam (blokada potwierdzona w tym runie)
   - ridewill.com: brak danych o cenie (typy na stronie: brak JSON-LD)
@@ -2979,7 +2987,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bike-components.de: niedostepny (discontinued)
   - mammothbikes.com: niedostepny (outofstock)
   - alltricks.es: pomijam (blokada potwierdzona w tym runie)
-  - mtbblog.nl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - mtbblog.nl: brak danych o cenie (typy na stronie: article, breadcrumblist, imageobject, organization, person, webpage, website)
   - leendersfietsen.nl: 5643.29 PLN poza widelkami [1500.0..3200.0] - pomijam
   - tormino.com: HTTP 403 (przegladarka tez nie przeszla)
   - shop.howlerbikepark.com: waluta USD poza dozwolonym regionem - pomijam
@@ -2993,7 +3001,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - alltricks.it: pomijam (blokada potwierdzona w tym runie)
   - bike-discount.de: HTTP 404
   - lordgunbicycles.com: pomijam (blokada potwierdzona w tym runie)
-  - spectrumbike.cz: pomijam (blokada potwierdzona w tym runie)
+  - spectrumbike.cz: 5486.82 PLN poza widelkami [1500.0..3200.0] - pomijam
   - mtbiker.cz: brak wymaganych slow (sl) - pomijam
   - kolokram.cz: niedostepny (outofstock)
   - probikeshop.fr: 10748.67 PLN poza widelkami [1500.0..3200.0] - pomijam
@@ -3038,7 +3046,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - cingolanibikeshop.com: niedostepny (outofstock)
   - gambacicli.com: pomijam (blokada potwierdzona w tym runie)
   - nencinisport.it: pomijam (blokada potwierdzona w tym runie)
-  - s1w.cz: HTTP 403 (przegladarka tez nie przeszla)
+  - s1w.cz: brak wymaganych slow (sl, power meter) - pomijam
   - slapacikolo.cz: HTTP 404
   - cyklozitny.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
   - bikero.cz: niedostepny (outofstock)
@@ -3097,7 +3105,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - trailheadcycling.com: brak danych o cenie (typy na stronie: bikestore, breadcrumblist, organization, product, website)
   - gambacicli.com: pomijam (blokada potwierdzona w tym runie)
   - cyklozitny.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - oebikes.ie: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - oebikes.ie: niedostepny (outofstock)
   - rotoruabike.fr: brak wymaganych slow (power meter) - pomijam
   - bike24.fr: pomijam (blokada potwierdzona w tym runie)
   - specializedrocklin.com: brak danych o cenie (typy na stronie: breadcrumblist, product)
@@ -3175,7 +3183,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - cyklomania.pl: HTTP 404
   - katalog.bikeworld.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
   - erowery.pl: blad pobierania (ConnectionError)
-  - mtbiker.pl: blad pobierania (ReadTimeout)
+  - mtbiker.pl: brak danych o cenie (typy na stronie: breadcrumblist, collectionpage)
   - rowertour.com: brak danych o cenie (typy na stronie: breadcrumblist, itemlist, webpage)
   - cyklomania.pl: HTTP 404
   - ccache.cc: brak wymaganych slow (sl) - pomijam
@@ -3189,7 +3197,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - backcountry.com: HTTP 202
   - mapquest.com: HTTP 202
   - mapquest.com: HTTP 202
-  - cbinsights.com: brak danych o cenie (typy na stronie: breadcrumblist, corporation, profilepage)
+  - cbinsights.com: brak danych o cenie (typy na stronie: breadcrumblist, corporation, faqpage, profilepage)
   - mapquest.com: HTTP 202
   - bike-components.de: 4116.02 PLN poza widelkami [1500.0..3200.0] - pomijam
   - bike-components.de: 4116.02 PLN poza widelkami [1500.0..3200.0] - pomijam
@@ -3227,7 +3235,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - mapquest.com: HTTP 202
   + rowerowaholandia.pl: 1970.99 PLN = 1970.99 PLN [EAN OK]
   - 2wheels.pl: brak wymaganych slow (power meter) - pomijam
-  - tradeinn.com: pomijam (blokada potwierdzona w tym runie)
+  - tradeinn.com: brak danych o cenie (typy na stronie: faqpage, organization, webpage)
   - bikeman.com: waluta USD poza dozwolonym regionem - pomijam
   - worldwidecyclery.com: niedostepny (outofstock)
   - universalcycles.com: waluta USD poza dozwolonym regionem - pomijam
@@ -3254,7 +3262,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - gentec-eo.com: brak danych o cenie (typy na stronie: organization, webpage, website)
   - thewheelhousebikes.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - r2-bike.com: pomijam (blokada potwierdzona w tym runie)
-  - bikestacja.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - bikestacja.pl: brak wymaganych slow (power meter) - pomijam
   - bike-discount.de: HTTP 404
   - bike-rs.pl: brak danych o cenie (typy na stronie: breadcrumblist, http://schema.org/product, onlinestore, product)
   - briellecyclery.com: waluta USD poza dozwolonym regionem - pomijam
@@ -3267,7 +3275,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - thewheelhousebikes.com: waluta USD poza dozwolonym regionem - pomijam
   - mapquest.com: HTTP 202
   - cyklomania.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - kastor-bike.erli.pl: brak wymaganych slow (power meter) - pomijam
+  - kastor-bike.erli.pl: HTTP 403 (przegladarka tez nie przeszla)
   - alchimowiczbike.pl: brak wymaganych slow (power meter) - pomijam
   - 2peaksbikes.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - 2peaksbikes.com: brak danych o cenie (typy na stronie: brak JSON-LD)
@@ -3309,7 +3317,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bike24.com: pomijam (blokada potwierdzona w tym runie)
   - garbaruk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - garbaruk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - tradeinn.com: pomijam (blokada potwierdzona w tym runie)
+  - tradeinn.com: brak danych o cenie (typy na stronie: breadcrumblist, itemlist, organization)
   - competitivecyclist.com: HTTP 202
   - cyklomania.pl: HTTP 404
   - garbaruk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
@@ -3349,10 +3357,10 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - batacz.cz: HTTP 403 (przegladarka tez nie przeszla)
   - diskontdrogerie.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
   - gamacz.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - gama-naradi.cz: HTTP 403 (przegladarka tez nie przeszla)
-  - drogerka24.cz: HTTP 403 (przegladarka tez nie przeszla)
+  - gama-naradi.cz: brak danych o cenie (typy na stronie: hardwarestore, organization)
+  - drogerka24.cz: brak danych o cenie (typy na stronie: product)
   - mitap.cz: HTTP 404
-  - az-kuchyn.cz: HTTP 403 (przegladarka tez nie przeszla)
+  - az-kuchyn.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
   - shop.dece.cz: blad pobierania (ConnectionError)
   - annuaire-entreprises.data.gouv.fr: brak danych o cenie (typy na stronie: brak JSON-LD)
   - leroymerlin.fr: HTTP 403 (przegladarka tez nie przeszla)
@@ -3370,12 +3378,12 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - cincodias.elpais.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - empresite.eleconomista.es: brak danych o cenie (typy na stronie: webpage)
   - es.kompass.com: HTTP 403 (przegladarka tez nie przeszla)
-  - mastercadena.es: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - mastercadena.es: brak wymaganych slow (garbaruk, aero) - pomijam
   - elmaestrodelailuminacion.es: brak wymaganych slow (garbaruk, aero) - pomijam
   - fnac.es: HTTP 403 (przegladarka tez nie przeszla)
   - worten.es: HTTP 403 (przegladarka tez nie przeszla)
   - carrefour.es: HTTP 403 (przegladarka tez nie przeszla)
-  - cincodias.elpais.com: HTTP 403 (przegladarka tez nie przeszla)
+  - cincodias.elpais.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - bol.com: HTTP 403 (przegladarka tez nie przeszla)
   ! przegladarka: blad (Error) - restart Chromium
   - galaxus.nl: HTTP 403 (przegladarka tez nie przeszla)
@@ -3410,7 +3418,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bike-components.de: brak wariantu '40' wsrod ofert - pomijam
   - mammothbikes.com: niedostepny (outofstock)
   + sm-parts.net: 88.24 EUR = 395.21 PLN [wariant 40 dopasowany] [EAN niepotwierdzony]
-  - sahadevafoundation.com: blad pobierania (ConnectionError)
+  - sahadevafoundation.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - garbaruk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - garbaruk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - cyklomania.pl: HTTP 404
@@ -3418,13 +3426,13 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bike24.pl: pomijam (blokada potwierdzona w tym runie)
   - bike24.com: pomijam (blokada potwierdzona w tym runie)
   - axevotech.eu: HTTP 403 (przegladarka tez nie przeszla)
-  - pepebike.cz: pomijam (blokada potwierdzona w tym runie)
+  - pepebike.cz: niedostepny (outofstock)
   - protocycles.cz: niedostepny (outofstock)
-  - bikepart.cz: HTTP 403 (przegladarka tez nie przeszla)
+  - bikepart.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
   - garbaruk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - garbaruk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - r2-bike.com: pomijam (blokada potwierdzona w tym runie)
-  - tradeinn.com: pomijam (blokada potwierdzona w tym runie)
+  - tradeinn.com: brak danych o cenie (typy na stronie: faqpage, organization, webpage)
   - fabreguesbicicletas.com: pomijam (blokada potwierdzona w tym runie)
   + mammothbikes.com: 81.34 EUR = 364.31 PLN [wariant 40 dopasowany] [EAN niepotwierdzony]
   - cyklomania.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
@@ -3433,13 +3441,13 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - garbaruk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - cyklomania.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
   - garbaruk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - kotnik.shop: brak danych o cenie (typy na stronie: brak JSON-LD)
+  + kotnik.shop: 114.0 EUR = 510.58 PLN [wariant 40 NIEZWERYFIKOWANY - cena zbiorcza] [EAN niepotwierdzony]
   - r2-bike.com: pomijam (blokada potwierdzona w tym runie)
   - kleinanzeigen.de: brak danych o cenie (typy na stronie: imageobject, website)
   - suicycle-store.com: brak wymaganych slow (aero) - pomijam
   + derbaranski.shop: 66.55 EUR = 298.06 PLN [wariant 40 dopasowany] [EAN niepotwierdzony]
   - bike24.lu: pomijam (blokada potwierdzona w tym runie)
-  - tradeinn.com: pomijam (blokada potwierdzona w tym runie)
+  - tradeinn.com: brak danych o cenie (typy na stronie: faqpage, organization, webpage)
   - sm-parts.net: brak danych o cenie (typy na stronie: breadcrumblist)
   - bike24.at: pomijam (blokada potwierdzona w tym runie)
   - bike24.lu: pomijam (blokada potwierdzona w tym runie)
@@ -3468,7 +3476,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - beko.com: HTTP 403 (przegladarka tez nie przeszla)
   - atelo.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
   - pl.rs-online.com: HTTP 403 (przegladarka tez nie przeszla)
-  - perfectplus.com.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
+  - perfectplus.com.pl: HTTP 404
   - lampy.pl: brak wymaganych slow (garbaruk, aero) - pomijam
   - sklep.elektrospark.pl: brak danych o cenie (typy na stronie: breadcrumblist, itemlist, organization)
   - taniaksiazka.pl: brak wymaganych slow (garbaruk, aero) - pomijam
@@ -3479,7 +3487,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bell-italia.com: HTTP 502
   - fni.it: brak wymaganych slow (garbaruk, aero) - pomijam
   - shop.cec.com: HTTP 403 (przegladarka tez nie przeszla)
-  - pharmasi.it: HTTP 403 (przegladarka tez nie przeszla)
+  - pharmasi.it: brak wymaganych slow (garbaruk, aero) - pomijam
   - diskontdrogerie.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
   - topenilevne.cz: brak danych o cenie (typy na stronie: breadcrumblist, itemlist, organization, website)
   - elektro-produkt.cz: HTTP 403 (przegladarka tez nie przeszla)
@@ -3490,7 +3498,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - carrefour.fr: pomijam (blokada potwierdzona w tym runie)
   - kaufland.fr: HTTP 403 (przegladarka tez nie przeszla)
   - worten.es: pomijam (blokada potwierdzona w tym runie)
-  - cincodias.elpais.com: pomijam (blokada potwierdzona w tym runie)
+  - cincodias.elpais.com: HTTP 403 (przegladarka tez nie przeszla)
   - rossellimac.es: brak wymaganych slow (garbaruk, aero) - pomijam
   - worten.es: pomijam (blokada potwierdzona w tym runie)
   - galaxus.nl: pomijam (blokada potwierdzona w tym runie)
@@ -3508,7 +3516,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - lowes.com: pomijam (blokada potwierdzona w tym runie)
   - garbaruk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - garbaruk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - bikepart.cz: pomijam (blokada potwierdzona w tym runie)
+  + bikepart.cz: 2390.0 CZK = 437.13 PLN [wariant 40 NIEZWERYFIKOWANY - cena zbiorcza] [EAN niepotwierdzony]
   - lordgunbicycles.com: pomijam (blokada potwierdzona w tym runie)
   + centrumrowerowe.pl: 359.99 PLN = 359.99 PLN [wariant 40 NIEZWERYFIKOWANY - cena zbiorcza] [EAN niepotwierdzony]
   - garbaruk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
@@ -3526,7 +3534,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bike24.es: pomijam (blokada potwierdzona w tym runie)
   - hap.pl: HTTP 503 (przegladarka tez nie przeszla)
   - bike24.com: pomijam (blokada potwierdzona w tym runie)
-  - tradeinn.com: pomijam (blokada potwierdzona w tym runie)
+  - tradeinn.com: brak danych o cenie (typy na stronie: itemlist, organization)
   - bike24.lu: pomijam (blokada potwierdzona w tym runie)
   - bike24.fi: pomijam (blokada potwierdzona w tym runie)
   + mammothbikes.com: 81.34 EUR = 364.31 PLN [wariant 40 NIEZWERYFIKOWANY - cena zbiorcza] [EAN niepotwierdzony]
@@ -3559,7 +3567,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - nrpzs.uzis.cz: blad pobierania (ConnectTimeout)
   - rejstrik-firem.kurzy.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
   - mapy.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - cz.kompass.com: HTTP 405
+  - cz.kompass.com: HTTP 403 (przegladarka tez nie przeszla)
   - cpa.cz: brak danych o cenie (typy na stronie: brak JSON-LD)
   - carrefour.fr: pomijam (blokada potwierdzona w tym runie)
   - claudebernard.fr: brak danych o cenie (typy na stronie: brak JSON-LD)
@@ -3571,14 +3579,14 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - empresite.eleconomista.es: HTTP 429 (przegladarka tez nie przeszla)
   - axesor.es: brak danych o cenie (typy na stronie: breadcrumblist, faqpage, itemlist, organization, sitenavigationelement)
   - einforma.com: brak danych o cenie (typy na stronie: breadcrumblist, faqpage, organization, webpage)
-  - ranking-empresas.lasprovincias.es: HTTP 403 (przegladarka tez nie przeszla)
+  - ranking-empresas.lasprovincias.es: brak danych o cenie (typy na stronie: localbusiness, newsarticle, webpage)
   - datoscif.es: brak danych o cenie (typy na stronie: brak JSON-LD)
   - schuurman-et.nl: blad pobierania (SSLError)
   + mdhelektroshop.nl: blokada ominieta headless Chromium
   - mdhelektroshop.nl: brak wymaganych slow (garbaruk, aero) - pomijam
   - elektroshop.nl: blad pobierania (SSLError)
   - bol.com: pomijam (blokada potwierdzona w tym runie)
-  - elektramat.nl: HTTP 403 (przegladarka tez nie przeszla)
+  - elektramat.nl: brak wymaganych slow (garbaruk, aero) - pomijam
   - bruneau.nl: HTTP 403 (przegladarka tez nie przeszla)
   - siteone.com: pomijam (blokada potwierdzona w tym runie)
   - walmart.com: brak danych o cenie (typy na stronie: webpage)
@@ -3592,7 +3600,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - competitivecyclist.com: HTTP 202
   - bike24.de: pomijam (blokada potwierdzona w tym runie)
   - strefasportu.pl: brak danych o cenie (typy na stronie: breadcrumblist, http://schema.org/product, onlinestore, product)
-  - tradeinn.com: pomijam (blokada potwierdzona w tym runie)
+  - tradeinn.com: brak danych o cenie (typy na stronie: faqpage, organization, webpage)
   - r2-bike.com: pomijam (blokada potwierdzona w tym runie)
   - bike-components.de: brak wariantu '40' wsrod ofert - pomijam
   + derbaranski.shop: 66.55 EUR = 298.06 PLN [wariant 40 dopasowany] [EAN niepotwierdzony]
@@ -3653,7 +3661,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - bmwpartsdeal.com: brak wymaganych slow (garbaruk, aero) - pomijam
   - lowes.com: pomijam (blokada potwierdzona w tym runie)
   - powermetercity.com: pomijam (blokada potwierdzona w tym runie)
-  - tradeinn.com: pomijam (blokada potwierdzona w tym runie)
+  - tradeinn.com: brak danych o cenie (typy na stronie: faqpage, organization, webpage)
   - mapquest.com: HTTP 202
   - cbinsights.com: brak danych o cenie (typy na stronie: breadcrumblist, organization, profilepage)
   - mapquest.com: HTTP 202
@@ -3661,7 +3669,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - mapquest.com: HTTP 202
   - global.garbaruk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - lordgunbicycles.com: pomijam (blokada potwierdzona w tym runie)
-  - dashaus-southeastasia.com: blad pobierania (ConnectTimeout)
+  - dashaus-southeastasia.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   + sm-parts.net: 96.64 EUR = 432.83 PLN [wariant 40 dopasowany] [EAN niepotwierdzony]
   - rennrad-news.de: pomijam (blokada potwierdzona w tym runie)
   - global.garbaruk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
@@ -3705,7 +3713,7 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - homedepot.com: pomijam (blokada potwierdzona w tym runie)
   - belk.com: pomijam (blokada potwierdzona w tym runie)
   - walmart.com: brak danych o cenie (typy na stronie: webpage)
-  - athome.com: brak danych o cenie (typy na stronie: itempage)
+  - athome.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - walmart.com: brak danych o cenie (typy na stronie: webpage)
   - lowes.com: pomijam (blokada potwierdzona w tym runie)
   - nfm.com: brak danych o cenie (typy na stronie: brak JSON-LD)
@@ -3716,8 +3724,8 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - mapquest.com: HTTP 202
   - cyklomania.pl: brak danych o cenie (typy na stronie: brak JSON-LD)
   - cyklomania.pl: HTTP 404
-  - kotnik.shop: brak danych o cenie (typy na stronie: brak JSON-LD)
-  - kotnik.www12.perfectnet.at: brak danych o cenie (typy na stronie: brak JSON-LD)
+  + kotnik.shop: 115.0 EUR = 515.06 PLN [wariant 40 NIEZWERYFIKOWANY - cena zbiorcza] [EAN niepotwierdzony]
+  - kotnik.www12.perfectnet.at: niedostepny (outofstock)
   - global.garbaruk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - global.garbaruk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - global.garbaruk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
@@ -3725,50 +3733,75 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
   - garbaruk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - garbaruk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
   - garbaruk.com: brak danych o cenie (typy na stronie: brak JSON-LD)
-[MONITOR] FORCE-AXS-PRAWA: blind spoty do sprawdzenia przez Google: 3mpolska.pl, academiadetopografie.ro, alltricks.fr, alltricks.it, auto-doc.fr, autodoc.pl, batna24.com, bellatisport.com, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fr, bike24.it, bike24.lu, bike24.nl, bike24.pl, bikeacademyshop.com, bikefast.pl, birk.no, bouticycle.com, bretagne-materiaux.fr, buycycle.com, capsfc.org, chrissports.ch, competitivecyclist.com, cryptorank.io, cyklisticke-prislusenstvi.heureka.cz, cyklomania.pl, darfi.net, decathlon.de, deporvillage.com, deporvillage.de, deporvillage.it, eglisearena.com, fabreguesbicicletas.com, fnac.com, galaxus.de, gambacicli.com, gambacicli.fr, gtstore.cz, hygi.de, ibkbike.ch, ibkbike.com, ibkbike.de, ibkbike.fr, ibksport.ch, ibksport.de, ibksport.es, idealo.es, idealo.fr, indeed.com, jensonusa.com, kola-radotin.cz, kompletni-sady.heureka.cz, kraftfahrrad.de, leboncoin.fr, lordgun.com, lordgun.de, lordgunbicycles.com, lordgunbicycles.fr, lvr-cycles.com, mantel.com, mapquest.com, nencinisport.it, nextag.de, otto.de, pajm.pl, papiermacherschule.at, powermetercity.com, prolocotrade.si, r2-bike.com, rat-bikes.com, rat-bikes.eu, rennrad-news.de, resocafecantineasso.fr, saintaubindecrosville.fr, sanferbike.com, servi-a.com, sklep.kadrzynski.pl, sprint-rowery.pl, tracxn.com, tradeinn.com, tradergames.fr, troc-velo.com, universalcycles.com, veloabike.pl, veloaxe.com, velodrom.cc, velofactory.ch, velonova.ee, velonova.lt, velopoint.pl, velostation.com, weightweenies.starbike.com
-[MONITOR] X0-CASSETTE: blind spoty do sprawdzenia przez Google: 123kolo.cz, alfashirt.com, allbike.dk, alltricks.com, alltricks.de, alltricks.es, alltricks.fr, alltricks.it, alltricks.nl, bicispasaje.es, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.it, bike24.lu, bike24.nl, bike24.pl, bikeexchange.com, bikefast.pl, bikeimport.ch, buycycle.com, clcbike.com, community.mtb-mag.com, competitivecyclist.com, crunchbase.com, cyklomania.pl, decathlon.it, deporvillage.de, deporvillage.nl, deporvillage.pl, dieguteseiteberlin.de, fabreguesbicicletas.com, fiets.nl, gambacicli.com, gambacicli.fr, hb61bikes.com, idealo.es, idealo.fr, jensonusa.com, kazety.heureka.cz, kbike.es, kompletni-sady.heureka.cz, lordgun.com, lordgun.de, lordgunbicycles.com, lordgunbicycles.es, lordgunbicycles.fr, lvr-cycles.com, maklinbikeshop.com, mantel.com, mapquest.com, movatik.com, mtbstupak.cz, mytopbike.com, pepebike.cz, performancebike.com, pienarbikeshop.com, power-bikes.pl, powermetercity.com, probikeshop.de, prodieselparts.com, quantavici.com, r2-bike.com, rat-bikes.com, rei.com, rennrad-news.de, retezy.heureka.cz, ridewill.com, spectrumbike.cz, sunandski.com, tienda.benotto.com, usedbikes-ob.de, velofactory.ch, zonacycles.com, zumbistore.pl
-[MONITOR] XX-SL-POWERMETER: blind spoty do sprawdzenia przez Google: 123kolo.cz, aktywnawyprawa.com, alltricks.es, alltricks.fr, alltricks.it, alltricks.nl, backcountry.com, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.lu, bike24.nl, bike24.pl, bikedepotonline.com, bikeimport.ch, bortonemoto.com, carrefour.fr, chrissports.ch, chunkocycles.com, ciclosartia.com, competitivecyclist.com, cyclingweb.nl, cyklisticke-prislusenstvi.heureka.cz, cyklomania.pl, deporvillage.pl, eastcitycycles.com, erli.pl, erowery.pl, fitness-zone.cz, fnac.com, gambacicli.com, gambacicli.fr, hupnakolo.cz, ibkbike.com, ibkbike.fr, ibksport.com, ibksport.eu, jbi.bike, jensonusa.com, kingcyclesport.com, komparzon.com, kompletni-sady.heureka.cz, landrys.com, lordgunbicycles.com, mapquest.com, marketbeat.com, mtbiker.pl, n1bikes.com, nencinisport.it, pepebike.cz, performancebike.com, powermetercity.com, prontosoccorsoveterinarioroma.it, r2-bike.com, rei.com, ridewill.com, s1w.cz, shopforgeek.com, slapacikolo.cz, sledshedshop.com, spectrumbike.cz, starbike.com, taddeistore.com, tormino.com, tradeinn.com, veloabike.pl, velofactory.ch, velonova.ee, velonova.lt, weightweenies.starbike.com, zumbistore.pl
-[MONITOR] GX-DERAILLEUR: blind spoty do sprawdzenia przez Google: 123kolo.cz, 2mcyklosport.cz, 2peaksbikes.com, 3mk.pl, alberabike.fr, alltricks.com, alltricks.es, alltricks.fr, alltricks.it, alltricks.nl, ascekhn.com, astunke.lt, benscycle.com, bici10.com, bike24.at, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.it, bike24.lu, bike24.nl, bike24.pl, bikefast.pl, bikegallery.cz, booniesbikes.com, buycycle.com, canadabicycleparts.com, carrefour.fr, chadjacksonpainting.com, codeval.es, competitivecyclist.com, deporvillage.pl, dispano.fr, dynamitebikelab.com, ebike-mag.com, emilebicyclettes.com, eubike.pl, eurodel.no, fiets.nl, fitness-zone.cz, flybike.cz, fnac.com, gambacicli.com, gambacicli.fr, hb61bikes.com, hibike.com, hupnakolo.cz, ibksport.com, ibksport.fr, idealo.es, idealo.fr, jensonusa.com, kompletni-sady.heureka.cz, kscycleworks.com, landrys.com, ltmracing.com, mantel.com, mapquest.com, marbleheadcycle.com, megabici.com, nencinisport.it, ofbike.cz, pepebike.cz, performancebike.com, pitchbook.com, power-bikes.pl, prehazovacky.heureka.cz, productvraag.nl, r2-bike.com, racycles.com, rat-bikes.com, rat-bikes.eu, ratscycles.com, redrockbicycle.com, rei.com, sarasotamusicarchive.org, sardicicli.com, sportler.com, super-bike.pl, tracxn.com, trailforks.com, trodo.nl, univers-carbone.com, veloabike.pl, velofactory.ch, velonova.lt, warszawakomornik.com.pl, weldom.fr, yawpcyclery.com, zumbistore.pl
-[MONITOR] IBS-V1X: blind spoty do sprawdzenia przez Google: atypikwear.com, bikeforums.net, bowhunterssupplystore.com, britannica.com, businessinsider.com, caravelselect.com, cvs.com, dickssportinggoods.com, drivechainss.com, gearjunkie.com, golf.fandom.com, golfgalaxy.com, goodrx.com, iccbusinessproducts.com, indeed.com, infinity-saddle.de, jtoudnqznwmu.lol, lifestylecollection.mbusa.com, lostgolfballs.com, m.alibaba.com, mapquest.com, martechfiresolutions.com, mountaingenius.org, pl.thefreedictionary.com, precise-performance.co.uk, primepulselink.org, prodieselparts.com, projectcece.com, pubs.acs.org, racearoundpoland.pl, ridepeaksupply.com, rocketreach.co, saddleroute.com, sistemmarin.com.tr, store.dish.com, titleist.ca, titleist.co.kr, titleist.co.uk, titleist.com, titleist.eu, titleist.in.th, titleist.se, todays-golfer.com, tractorsupply.com, tracxn.com, velonews.pl, virginiachronicle.com, weightweenies.starbike.com, wills-vegan-shoes.in, xfinity.com
-[MONITOR] X0-CHAIN: blind spoty do sprawdzenia przez Google: 123kolo.cz, alltricks.fr, astunke.lt, best-bike-parts.de, bici10.com, bicicletasapedales.com, bicispasaje.es, bike24.at, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.it, bike24.pl, bikesportadventure.com, bikesportul.cz, canadabicycleparts.com, catenagroup.es, competitivecyclist.com, fabreguesbicicletas.com, fanatykco.com, fnac.com, gambacicli.com, gambacicli.fr, grofova.cz, homedepot.com, ibkbike.com, ibkbike.fr, ibksport.com, ibksport.de, ibksport.es, ibksport.eu, ibksport.nl, idealo.at, idealo.es, idealo.fr, indeed.com, jensonusa.com, kbike.es, lordgun.com, lordgunbicycles.com, lordgunbicycles.es, lordgunbicycles.fr, mapquest.com, merriam-webster.com, pepebike.cz, performancebike.com, placedeslibraires.fr, powermetercity.com, quantavici.com, r2-bike.com, rei.com, retezy.heureka.cz, sklep.kadrzynski.pl, spectrumbike.cz, sportler.com, sprint-rowery.pl, taddeistore.com, trodo.es, trodo.fr, tudetic.com, tuning-bikes.de, vadebicis.com, velofactory.ch, vitalbikechains.com, wrightpediatricdentistry.com, zumbistore.pl
-[MONITOR] FORCE-AXS-LEWA: blind spoty do sprawdzenia przez Google: allbike.dk, alltricks.com, alltricks.de, alltricks.fr, alltricks.it, bdc-mag.com, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fr, bike24.it, bike24.lu, bike24.pl, bikeacademyshop.com, bikecomponenti.com, bikeimport.ch, bikesportworld.de, britannica.com, buycycle.com, competitivecyclist.com, creoproject.pl, cryptorank.io, cyclehubbox.com, decathlon.pl, deporvillage.de, deporvillage.it, deporvillage.pl, dialedcyclinglab.com, elvmotors.com, exactlywhatistime.com, fabreguesbicicletas.com, fahrradteiledirekt.com, galaxus.it, gambacicli.com, gambacicli.fr, ibkbike.com, ibksport.es, ibksport.eu, idealo.es, idealo.fr, indeed.com, intheknowcycling.com, jensonusa.com, leboncoin.fr, lordgun.com, lordgun.de, lordgunbicycles.com, lordgunbicycles.es, lordgunbicycles.fr, lvr-cycles.com, mantel.com, mapquest.com, movatik.com, nencinisport.it, parcosanpaolo.it, powermetercity.com, prolocotrade.si, r2-bike.com, rower.com.pl, rowerowy.com.pl, sanferbike.com, shop.free-bike.net, sprint-rowery.pl, starbike.com, tracxn.com, tradeinn.com, troc-velo.com, vcelisvet.cz, veloabike.pl, velofactory.ch, velondo.at, velondo.it, velondo.pl, velonova.ee, velopoint.pl, zoominfo.com
-[MONITOR] GARBARUK-40T-AERO: blind spoty do sprawdzenia przez Google: apsaccessori.it, axevotech.eu, az-kuchyn.cz, backcountry.com, batacz.cz, beko.com, belk.com, bell-italia.com, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.lu, bike24.nl, bike24.pl, bikeinside.org, bikepart.cz, binlist.io, bol.com, bruneau.nl, camelcamelcamel.com, carrefour.es, carrefour.fr, cincodias.elpais.com, competitivecyclist.com, cyklomania.pl, cz.kompass.com, dashaus-southeastasia.com, digitalbayshop.it, drogerka24.cz, elektramat.nl, elektro-produkt.cz, elektroshop.nl, empresite.eleconomista.es, es.kompass.com, europages.it, europages.pl, fabreguesbicicletas.com, fcpeuro.com, fnac.com, fnac.es, fr.kompass.com, galaxus.de, galaxus.fr, galaxus.nl, gama-naradi.cz, gowork.pl, grabagun.com, hap.pl, heizungsdiscount24.de, homedepot.com, intermotors.pl, ipublimar.pl, it.kompass.com, kaufland.fr, kaufland.pl, kompass.com, leroymerlin.es, leroymerlin.fr, levelninesports.com, lordgun.com, lordgunbicycles.com, lowes.com, mapquest.com, marketbeat.com, maxoutil.com, mitap.cz, nl.kompass.com, nrpzs.uzis.cz, okcaller.com, owg.pl, pajm.pl, pepebike.cz, pharmasi.it, pl.kompass.com, pl.rs-online.com, policie.gov.cz, powermetercity.com, prezzifarmaco.it, r2-bike.com, ranking-empresas.lasprovincias.es, rennrad-news.de, sahadevafoundation.com, schuurman-et.nl, shop.cec.com, shop.dece.cz, siteone.com, starbike.com, target.com, tellows.com, toolsxl.nl, tormino.com, tradeinn.com, traversbikes.com, turnermotorsport.com, weightweenies.starbike.com, wlw.de, worten.es, zoominfo.com, zwieger.pl
+[MONITOR] X0-CASSETTE: blind spoty do sprawdzenia przez Google: alfashirt.com, allbike.dk, alltricks.com, alltricks.de, alltricks.es, alltricks.fr, alltricks.it, alltricks.nl, bicispasaje.es, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.it, bike24.lu, bike24.nl, bike24.pl, bikeexchange.com, bikefast.pl, bikeimport.ch, buycycle.com, clcbike.com, community.mtb-mag.com, competitivecyclist.com, crunchbase.com, cyklomania.pl, decathlon.it, deporvillage.de, deporvillage.nl, deporvillage.pl, dieguteseiteberlin.de, fabreguesbicicletas.com, fiets.nl, gambacicli.com, gambacicli.fr, hb61bikes.com, idealo.es, idealo.fr, jensonusa.com, kazety.heureka.cz, kbike.es, kompletni-sady.heureka.cz, lordgun.com, lordgun.de, lordgunbicycles.com, lordgunbicycles.es, lordgunbicycles.fr, lvr-cycles.com, maklinbikeshop.com, mapquest.com, movatik.com, mytopbike.com, performancebike.com, pienarbikeshop.com, power-bikes.pl, powermetercity.com, probikeshop.de, prodieselparts.com, quantavici.com, r2-bike.com, rat-bikes.com, rei.com, rennrad-news.de, retezy.heureka.cz, ridewill.com, stashcycles.com, sunandski.com, tienda.benotto.com, usedbikes-ob.de, velofactory.ch, zonacycles.com, zumbistore.pl
+[MONITOR] GX-DERAILLEUR: blind spoty do sprawdzenia przez Google: 2peaksbikes.com, abalos-tx.com, alberabike.fr, alltricks.com, alltricks.es, alltricks.fr, alltricks.it, alltricks.nl, ascekhn.com, benscycle.com, bike24.at, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.it, bike24.lu, bike24.nl, bike24.pl, bikefast.pl, bikegallery.cz, booniesbikes.com, buycycle.com, canadabicycleparts.com, carrefour.fr, chadjacksonpainting.com, codeval.es, competitivecyclist.com, deporvillage.pl, dispano.fr, dynamitebikelab.com, eagle.justrite.com, ebike-mag.com, ebikestore.shop, emilebicyclettes.com, eubike.pl, eurodel.no, fiets.nl, fnac.com, gambacicli.com, gambacicli.fr, hb61bikes.com, hibike.com, ibksport.com, ibksport.fr, idealo.es, idealo.fr, jensonusa.com, kompletni-sady.heureka.cz, kscycleworks.com, landrys.com, ltmracing.com, mapquest.com, marbleheadcycle.com, megabici.com, nencinisport.it, performancebike.com, pitchbook.com, power-bikes.pl, prehazovacky.heureka.cz, productvraag.nl, r2-bike.com, racycles.com, rat-bikes.com, rat-bikes.eu, ratscycles.com, redrockbicycle.com, rei.com, sarasotamusicarchive.org, sardicicli.com, sportler.com, super-bike.pl, tracxn.com, trodo.nl, univers-carbone.com, veloabike.pl, velofactory.ch, velonova.lt, warszawakomornik.com.pl, weldom.fr, yawpcyclery.com, zumbistore.pl
+[MONITOR] GARBARUK-40T-AERO: blind spoty do sprawdzenia przez Google: apsaccessori.it, axevotech.eu, backcountry.com, batacz.cz, beko.com, belk.com, bell-italia.com, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.lu, bike24.nl, bike24.pl, bikeinside.org, binlist.io, bol.com, bruneau.nl, camelcamelcamel.com, carrefour.es, carrefour.fr, cincodias.elpais.com, competitivecyclist.com, cyklomania.pl, cz.kompass.com, digitalbayshop.it, elektro-produkt.cz, elektroshop.nl, empresite.eleconomista.es, es.kompass.com, europages.it, europages.pl, fabreguesbicicletas.com, fcpeuro.com, fnac.com, fnac.es, fr.kompass.com, galaxus.de, galaxus.fr, galaxus.nl, gowork.pl, grabagun.com, hap.pl, heizungsdiscount24.de, homedepot.com, intermotors.pl, ipublimar.pl, it.kompass.com, kaufland.fr, kaufland.pl, kompass.com, leroymerlin.es, leroymerlin.fr, levelninesports.com, lordgun.com, lordgunbicycles.com, lowes.com, mapquest.com, marketbeat.com, maxoutil.com, mitap.cz, nl.kompass.com, nrpzs.uzis.cz, okcaller.com, owg.pl, pajm.pl, perfectplus.com.pl, pl.kompass.com, pl.rs-online.com, policie.gov.cz, powermetercity.com, prezzifarmaco.it, r2-bike.com, rennrad-news.de, schuurman-et.nl, shop.cec.com, shop.dece.cz, siteone.com, starbike.com, target.com, tellows.com, toolsxl.nl, tormino.com, traversbikes.com, turnermotorsport.com, weightweenies.starbike.com, wlw.de, worten.es, zoominfo.com, zwieger.pl
+[MONITOR] IBS-V1X: blind spoty do sprawdzenia przez Google: atypikwear.com, bikeforums.net, bowhunterssupplystore.com, britannica.com, businessinsider.com, caravelselect.com, diamondtechnique.com, dickssportinggoods.com, gearjunkie.com, golf.fandom.com, golfballs.com, golfgalaxy.com, golfpass.com, goodrx.com, indeed.com, infinity-saddle.de, jtoudnqznwmu.lol, lifestylecollection.mbusa.com, lostgolfballs.com, m.alibaba.com, mapquest.com, martechfiresolutions.com, mountaingenius.org, pgn-nuenen.nl, picclick.es, pl.thefreedictionary.com, precise-performance.co.uk, primepulselink.org, prodieselparts.com, projectcece.com, pubs.acs.org, racearoundpoland.pl, ridepeaksupply.com, rocketreach.co, sistemmarin.com.tr, store.dish.com, titleist.ca, titleist.co.kr, titleist.co.uk, titleist.com, titleist.eu, titleist.in.th, titleist.se, todays-golfer.com, tractorsupply.com, tracxn.com, virginiachronicle.com, weightweenies.starbike.com, wills-vegan-shoes.in, x.com, xfinity.com
+[MONITOR] FORCE-AXS-PRAWA: blind spoty do sprawdzenia przez Google: 3mpolska.pl, academiadetopografie.ro, alltricks.fr, alltricks.it, auto-doc.fr, autodoc.pl, baldersbychurch.com, bellatisport.com, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fr, bike24.it, bike24.lu, bike24.nl, bike24.pl, bikeacademyshop.com, bikefast.pl, birk.no, bretagne-materiaux.fr, buycycle.com, capsfc.org, chrissports.ch, competitivecyclist.com, cryptorank.io, cyklisticke-prislusenstvi.heureka.cz, cyklomania.pl, darfi.net, decathlon.de, deporvillage.com, deporvillage.de, deporvillage.it, eglisearena.com, fabreguesbicicletas.com, fnac.com, galaxus.de, gambacicli.com, gambacicli.fr, gtstore.cz, hygi.de, ibkbike.ch, ibkbike.com, ibkbike.de, ibkbike.fr, ibksport.ch, ibksport.de, ibksport.es, idealo.es, idealo.fr, indeed.com, jensonusa.com, kola-radotin.cz, kompletni-sady.heureka.cz, kraftfahrrad.de, leboncoin.fr, lordgun.com, lordgun.de, lordgunbicycles.com, lordgunbicycles.fr, lvr-cycles.com, mapquest.com, nencinisport.it, otto.de, pajm.pl, papiermacherschule.at, powermetercity.com, r2-bike.com, rat-bikes.com, rat-bikes.eu, rennrad-news.de, resocafecantineasso.fr, saintaubindecrosville.fr, sanferbike.com, servi-a.com, sklep.kadrzynski.pl, sprint-rowery.pl, tracxn.com, tradergames.fr, troc-velo.com, universalcycles.com, veloabike.pl, velodrom.cc, velofactory.ch, velonova.ee, velonova.lt, velopoint.pl, weightweenies.starbike.com, wertykal.com
+[MONITOR] XX-SL-POWERMETER: blind spoty do sprawdzenia przez Google: aktywnawyprawa.com, alltricks.es, alltricks.fr, alltricks.it, alltricks.nl, backcountry.com, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.lu, bike24.nl, bike24.pl, bikedepotonline.com, bikeimport.ch, bortonemoto.com, carrefour.fr, chrissports.ch, chunkocycles.com, ciclosartia.com, competitivecyclist.com, cyclingweb.nl, cyklisticke-prislusenstvi.heureka.cz, cyklomania.pl, deporvillage.pl, eastcitycycles.com, erli.pl, erowery.pl, fnac.com, gambacicli.com, gambacicli.fr, ibkbike.com, ibkbike.fr, ibksport.com, ibksport.eu, jbi.bike, jensonusa.com, kastor-bike.erli.pl, kingcyclesport.com, komparzon.com, kompletni-sady.heureka.cz, landrys.com, lordgunbicycles.com, mapquest.com, marketbeat.com, n1bikes.com, nencinisport.it, performancebike.com, powermetercity.com, prontosoccorsoveterinarioroma.it, r2-bike.com, rei.com, ridewill.com, shopforgeek.com, slapacikolo.cz, sledshedshop.com, starbike.com, taddeistore.com, tormino.com, veloabike.pl, velofactory.ch, velonova.ee, velonova.lt, weightweenies.starbike.com, zumbistore.pl
+[MONITOR] X0-CHAIN: blind spoty do sprawdzenia przez Google: abalos-tx.com, alltricks.fr, alutech-cycles.com, best-bike-parts.de, bicicletasapedales.com, bicispasaje.es, bike24.at, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.it, bike24.pl, bikesportadventure.com, canadabicycleparts.com, competitivecyclist.com, fabreguesbicicletas.com, fanatykco.com, fnac.com, gambacicli.com, gambacicli.fr, grofova.cz, homedepot.com, ibkbike.com, ibkbike.fr, ibksport.com, ibksport.de, ibksport.es, ibksport.eu, ibksport.nl, idealo.at, idealo.es, idealo.fr, indeed.com, jensonusa.com, kbike.es, lordgun.com, lordgunbicycles.com, lordgunbicycles.es, lordgunbicycles.fr, mapquest.com, merriam-webster.com, performancebike.com, placedeslibraires.fr, powermetercity.com, quantavici.com, r2-bike.com, rei.com, retezy.heureka.cz, sklep.kadrzynski.pl, sportler.com, sprint-rowery.pl, taddeistore.com, trodo.es, trodo.fr, tudetic.com, tuning-bikes.de, vadebicis.com, velofactory.ch, wrightpediatricdentistry.com, x.com, zumbistore.pl
+[MONITOR] FORCE-AXS-LEWA: blind spoty do sprawdzenia przez Google: allbike.dk, alltricks.com, alltricks.de, alltricks.fr, alltricks.it, baldersbychurch.com, bdc-mag.com, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fr, bike24.it, bike24.lu, bike24.pl, bikeacademyshop.com, bikecomponenti.com, bikeimport.ch, bikesportworld.de, britannica.com, buycycle.com, carlsbadinn.com, cingolanibikeshop.com, competitivecyclist.com, creoproject.pl, cryptorank.io, cyclehubbox.com, decathlon.pl, deporvillage.de, deporvillage.it, deporvillage.pl, dialedcyclinglab.com, elvmotors.com, exactlywhatistime.com, fabreguesbicicletas.com, fahrradteiledirekt.com, galaxus.it, gambacicli.com, gambacicli.fr, ibkbike.com, ibksport.es, ibksport.eu, idealo.es, idealo.fr, indeed.com, intheknowcycling.com, jensonusa.com, lordgun.com, lordgun.de, lordgunbicycles.com, lordgunbicycles.es, lordgunbicycles.fr, lvr-cycles.com, mapquest.com, movatik.com, nencinisport.it, parcosanpaolo.it, powermetercity.com, r2-bike.com, ridewill.it, rower.com.pl, rowerowy.com.pl, sanferbike.com, shop.free-bike.net, sprint-rowery.pl, starbike.com, tracxn.com, troc-velo.com, vcelisvet.cz, veloabike.pl, velofactory.ch, velondo.at, velondo.it, velondo.pl, velonova.ee, velopoint.pl, wertykal.com, zoominfo.com
 [MONITOR] Canyon S15 VCLS 2.0: blind spoty do sprawdzenia przez Google: biclo.pl, buycycle.com, dell.com, fiets.nl, fmaofns.com, manualslib.de, mapquest.com, mtbiker.cz, mtbiker.de, mtbiker.it, mtbiker.pl, pitchbook.com, printables.com, rennrad-news.de, ricardo.ch, sets-robot.com, testbericht.de, tracxn.com, velonova.lt, weightweenies.starbike.com
-[SHOPPING] Canyon S15 VCLS 2.0: pomijam kraje si, nl, it, ch, lt, at (limit 3/produkt/run)
+[SHOPPING] IBS-V1X: pomijam kraje uk, nl, es, se (limit 3/produkt/run)
 [AUTH] serper: dostep odrzucony (HTTP 400) - wylaczam silnik do konca runu. HTTP 401/403: sprawdz odcisk sha256 klucza wyzej. HTTP 400 'not enough credits': konto Serper ma zero kredytow (darmowa pula 2500 jest jednorazowa, nie miesieczna) - lokalny licznik w data/serper_quota.json moze pokazywac wiecej niz naprawde zostalo (np. testy poza trackerem zuzywaja kredyty bez naszej wiedzy). Dokup kredyty na serper.dev albo czekaj na reset SerpAPI 1. dnia miesiaca.
 [AUTH] serper: poczatek odpowiedzi: {"message":"Not enough credits","statusCode":400}
-[SHOPPING] Canyon S15 VCLS 2.0 (gl=de, serpapi, fraza 1, str. 1): 14 ofert w feedzie, szukam: bike-magazin.de, bikeroar.com, buycycle.com, canyoncoolers.com, canyonspirit.com, community.broadcom.com, community.veeam.com, cyclingclaude.de, dell.com, education.nationalgeographic.org, en.wikipedia.org, fmaofns.com (+25)
-[SHOPPING] Canyon S15 VCLS 2.0 (gl=de, serpapi, fraza 2, str. 1): 40 ofert w feedzie, szukam: bike-magazin.de, bikeroar.com, buycycle.com, canyoncoolers.com, canyonspirit.com, community.broadcom.com, community.veeam.com, cyclingclaude.de, dell.com, education.nationalgeographic.org, en.wikipedia.org, fmaofns.com (+25)
-  - weightweenies.starbike.com: tytul nie pasuje do produktu ('Rockshox Seatpost Reverb AXS')
-[SHOPPING] Canyon S15 VCLS 2.0 (gl=de, serper, fraza 2, str. 2): 0 ofert w feedzie, szukam: bike-magazin.de, bikeroar.com, buycycle.com, canyoncoolers.com, canyonspirit.com, community.broadcom.com, community.veeam.com, cyclingclaude.de, dell.com, education.nationalgeographic.org, en.wikipedia.org, fmaofns.com (+25)
-[SHOPPING] Canyon S15 VCLS 2.0 (gl=pl, serpapi, fraza 1, str. 1): 21 ofert w feedzie, szukam: allegrolokalnie.pl, biclo.pl, easypath.pl, mtbiker.pl
-[SHOPPING] Canyon S15 VCLS 2.0 (gl=pl, serpapi, fraza 2, str. 1): 36 ofert w feedzie, szukam: allegrolokalnie.pl, biclo.pl, easypath.pl, mtbiker.pl
-[SHOPPING] Canyon S15 VCLS 2.0 (gl=pl, serper, fraza 2, str. 2): 0 ofert w feedzie, szukam: allegrolokalnie.pl, biclo.pl, easypath.pl, mtbiker.pl
-[SHOPPING] Canyon S15 VCLS 2.0 (gl=cz, serpapi, fraza 1, str. 1): 10 ofert w feedzie, szukam: bike-forum.cz, mtbiker.cz
-[SHOPPING] Canyon S15 VCLS 2.0 (gl=cz, serpapi, fraza 2, str. 1): 20 ofert w feedzie, szukam: bike-forum.cz, mtbiker.cz
-[SHOPPING] IBS-V1X: pomijam kraje uk, nl, es, se (limit 3/produkt/run)
-[SHOPPING] IBS-V1X (gl=us, serpapi, fraza 1, str. 1): 38 ofert w feedzie, szukam: a100.gov.bc.ca, adamellissaddles.com, admadison.com, atriathletesdiary.com, atypikwear.com, ballpro.com, big5sportinggoods.com, bikeforums.net, bikeroar.com, bikewheelshub.com, bivouacannarbor.com, blog.lostgolfballs.com (+133)
+[SHOPPING] IBS-V1X (gl=us, serpapi, fraza 1, str. 1): 10 ofert w feedzie, szukam: a100.gov.bc.ca, adamellissaddles.com, admadison.com, atriathletesdiary.com, atypikwear.com, ballpro.com, big5sportinggoods.com, bikeforums.net, bikeroar.com, bikewheelshub.com, bivouacannarbor.com, blog.lostgolfballs.com (+133)
   - cyclingkinetics.com: tytul nie pasuje do produktu ('Bianchi Infinito Ultegra Bicycle Carbon Fiber Saddle')
-  - cyclingkinetics.com: tytul nie pasuje do produktu ('Bianchi Infinito CV Ultegra Di2 Bicycle Carbon Fiber Saddle')
-  - cyclingkinetics.com: tytul nie pasuje do produktu ('Bianchi Infinito CV Ultegra Bicycle Carbon Fiber Saddle')
-  - cyclingkinetics.com: tytul nie pasuje do produktu ('Bianchi Infinito CV Dama Bianca Ultegra Bicycle Carbon Fiber')
-  - cyclingkinetics.com: tytul nie pasuje do produktu ('Bianchi Infinito CV Disc 105 Bicycle Carbon Fiber Saddle')
-  - cyclingkinetics.com: tytul nie pasuje do produktu ('Bianchi Infinito 105 Bicycle Carbon Fiber Saddle')
-  - cyclingkinetics.com: tytul nie pasuje do produktu ('Bianchi Infinito CV Disc Ultegra Bicycle Carbon Fiber Saddle')
   - golf.com: brak wymaganych slow ('Universal Bike Saddle: Ergonomic Design for All Riders Black')
-[SHOPPING] IBS-V1X (gl=us, serper, fraza 1, str. 2): 0 ofert w feedzie, szukam: a100.gov.bc.ca, adamellissaddles.com, admadison.com, atriathletesdiary.com, atypikwear.com, ballpro.com, big5sportinggoods.com, bikeforums.net, bikeroar.com, bikewheelshub.com, bivouacannarbor.com, blog.lostgolfballs.com (+133)
+[SHOPPING] IBS-V1X (gl=us, serpapi, fraza 2, str. 1): 19 ofert w feedzie, szukam: a100.gov.bc.ca, adamellissaddles.com, admadison.com, atriathletesdiary.com, atypikwear.com, ballpro.com, big5sportinggoods.com, bikeforums.net, bikeroar.com, bikewheelshub.com, bivouacannarbor.com, blog.lostgolfballs.com (+133)
+  - breeches.com: brak wymaganych slow ('Henri de Rivel Vegan-X All Purpose Pony Saddle')
+  - breeches.com: brak wymaganych slow ('Henri de Rivel Vegan-X All Purpose Pony Saddle')
+  - breeches.com: brak wymaganych slow ('Henri de Rivel Vegan-X All Purpose Pony Saddle')
+  - x.com: tytul nie pasuje do produktu ('Velo Fit E1 Saddle')
+  - breeches.com: brak wymaganych slow ('Henri de Rivel Vegan-X All Purpose Saddle')
+[SHOPPING] IBS-V1X (gl=pl, serpapi, fraza 1, str. 1): 6 ofert w feedzie, szukam: baluma.pl, centrumrowerowe.pl, infinitibike.pl, izigsm.pl, olx.pl, pilnyuczen.pl, racearoundpoland.pl, sprzedajemy.pl, velonews.pl, wrower.pl
+[SHOPPING] Google hasn't returned any results for this query.
+[SHOPPING] IBS-V1X (gl=pl, serpapi, fraza 2, str. 1): 0 ofert w feedzie, szukam: baluma.pl, centrumrowerowe.pl, infinitibike.pl, izigsm.pl, olx.pl, pilnyuczen.pl, racearoundpoland.pl, sprzedajemy.pl, velonews.pl, wrower.pl
+[SHOPPING] IBS-V1X (gl=de, serpapi, fraza 1, str. 1): 11 ofert w feedzie, szukam: bike-magazin.de, elektrofahrrad24.de, ibs-workwear.de, infinity-saddle.de, microsonic.de, rad-forum.de
+[SHOPPING] IBS-V1X (gl=de, serpapi, fraza 2, str. 1): 3 ofert w feedzie, szukam: bike-magazin.de, elektrofahrrad24.de, ibs-workwear.de, infinity-saddle.de, microsonic.de, rad-forum.de
+[SHOPPING] FORCE-AXS-LEWA: pomijam kraje fr, ch, es, cz, at, dk, be, lu, si, ee (limit 3/produkt/run)
+[SHOPPING] FORCE-AXS-LEWA (gl=de, serpapi, fraza 1, str. 1): 40 ofert w feedzie, szukam: 24to12converter.com, 365cycles.com, alexbicycles.com, alltricks.com, alltricks.de, baldersbychurch.com, bdc-mag.com, bici.cc, bicycleparts24.com, bicyclewarehouse.com, bikable.com, bikable.de (+114)
+  - jr-chains.de: brak wymaganych slow ('SRAM Force E1 AXS shift-/brakelever')
+  - jr-chains.de: brak wymaganych slow ('SRAM Force E1 AXS Schalt-/Bremshebel Hinterrad (rechts)')
+  - hollandbikeshop.com: brak wymaganych slow ('Sram Apex AXS HRD Shift')
+  - tnc-hamburg.com: brak wymaganych slow ('Sram Red E1 AXS Left Disc Brake Lever')
+  - jr-chains.de: brak wymaganych slow ('SRAM Force E1 AXS Shift/Brake unit')
+  - shop.eatsleepcycle.com: brak wymaganych slow ('Sram Rival AXS E1 Left Lever Replacement Kit')
+  - powermetercity.com: brak wymaganych slow ('SRAM Rival AXS E1 Shift/Brake Lever')
+  - jr-chains.de: brak wymaganych slow ('SRAM Rival AXS E1 Shift/Brake Lever')
+  - bicycleparts24.com: brak wymaganych slow ('Sram Force D2 Shfiter Exchange Kit Right')
+  - bike24.de: tytul nie pasuje do produktu ('SRAM Paddle Assembly for Apex AXS D1')
+  - bikable.de: brak wymaganych slow ('SRAM Shift-Brake System Rival AXS E1')
+  - r2-bike.com: brak wymaganych slow ('SRAM Apex AXS Shifter')
+  - tnc-hamburg.com: brak wymaganych slow ('Sram Red E1 Shift/hydraulic Brake AXS')
+[SHOPPING] FORCE-AXS-LEWA (gl=de, serper, fraza 1, str. 2): 0 ofert w feedzie, szukam: 24to12converter.com, 365cycles.com, alexbicycles.com, alltricks.com, alltricks.de, baldersbychurch.com, bdc-mag.com, bici.cc, bicycleparts24.com, bicyclewarehouse.com, bikable.com, bikable.de (+114)
+[SHOPPING] FORCE-AXS-LEWA (gl=de, serpapi, fraza 2, str. 1): 40 ofert w feedzie, szukam: 24to12converter.com, 365cycles.com, alexbicycles.com, alltricks.com, alltricks.de, baldersbychurch.com, bdc-mag.com, bici.cc, bicycleparts24.com, bicyclewarehouse.com, bikable.com, bikable.de (+114)
+  - jr-chains.de: brak wymaganych slow ('SRAM Force E1 AXS shift-/brakelever')
+  - jr-chains.de: brak wymaganych slow ('SRAM Force E1 AXS Schalt-/Bremshebel Hinterrad (rechts)')
+  - bike24.de: brak wymaganych slow ('Sram Apex AXS HRD Shift')
+  - bike24.de: brak wymaganych slow ('Sram Gear levers + Shifters')
+  - bike-discount.de: brak wymaganych slow ('Right Brake/Shift Lever SRAM Force AXS E1 Rear Caliper')
+  - tnc-hamburg.com: brak wymaganych slow ('SRAM Force eTap AXS Replacement Brake Lever Blade/Shift Padd')
+  - bike24.de: brak wymaganych slow ('SRAM Force 22 Hydraulic Road Front DoubleTap Lever Complete')
+  - bike24.de: brak wymaganych slow ('Sram Force AXS E1 Shifters')
+  - bike-discount.de: brak wymaganych slow ('SRAM Apex AXS Shifter')
+  - bike-discount.de: tytul nie pasuje do produktu ('SRAM Apex AXS')
+  - bike24.de: tytul nie pasuje do produktu ('Sram Red eTap AXS Comando')
+  - bicycleparts24.com: brak wymaganych slow ('Sram Force D2 Shfiter Exchange Kit Right')
+  - bike-discount.de: brak wymaganych slow ('SRAM Shift-Brake System Rival AXS E1')
+  + jr-chains.de: 269.0 EUR = 1204.8 PLN [Google Shopping]
 [SHOPPING] Budzet zapytan na ten run wyczerpany
 [AUTH] google: dostep odrzucony (HTTP 403) - wylaczam silnik do konca runu. Custom Search JSON API jest zamkniete dla nowych klientow (od 2026; starzy do 2027-01-01). Warstwa CSE dziala tylko na starych projektach Google Cloud - jesli nie masz takiego, usun sekrety GOOGLE_API_KEY/GOOGLE_CX.
 [AUTH] google: poczatek odpowiedzi: { "error": { "code": 403, "message": "This project does not have the access to Custom Search JSON API.", "errors": [ { "me
 [SERPER] Kredyty: zuzyte 0 w tym runie, lacznie 2500 z 2500 (pozostalo 0) - API POTWIERDZILO BRAK KREDYTOW
-[BLIND] FORCE-AXS-PRAWA: bez ceny (sklep blokuje, Google nie pokryl): 3mpolska.pl, academiadetopografie.ro, alltricks.fr, alltricks.it, auto-doc.fr, autodoc.pl, batna24.com, bellatisport.com, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fr, bike24.it, bike24.lu, bike24.nl, bike24.pl, bikeacademyshop.com, bikefast.pl, birk.no, bouticycle.com, bretagne-materiaux.fr, buycycle.com, capsfc.org, chrissports.ch, competitivecyclist.com, cryptorank.io, cyklisticke-prislusenstvi.heureka.cz, cyklomania.pl, darfi.net, decathlon.de, deporvillage.com, deporvillage.de, deporvillage.it, eglisearena.com, fabreguesbicicletas.com, fnac.com, galaxus.de, gambacicli.com, gambacicli.fr, gtstore.cz, hygi.de, ibkbike.ch, ibkbike.com, ibkbike.de, ibkbike.fr, ibksport.ch, ibksport.de, ibksport.es, idealo.es, idealo.fr, indeed.com, jensonusa.com, kola-radotin.cz, kompletni-sady.heureka.cz, kraftfahrrad.de, leboncoin.fr, lordgun.com, lordgun.de, lordgunbicycles.com, lordgunbicycles.fr, lvr-cycles.com, mantel.com, mapquest.com, nencinisport.it, nextag.de, otto.de, pajm.pl, papiermacherschule.at, powermetercity.com, prolocotrade.si, r2-bike.com, rat-bikes.com, rat-bikes.eu, rennrad-news.de, resocafecantineasso.fr, saintaubindecrosville.fr, sanferbike.com, servi-a.com, sklep.kadrzynski.pl, sprint-rowery.pl, tracxn.com, tradeinn.com, tradergames.fr, troc-velo.com, universalcycles.com, veloabike.pl, veloaxe.com, velodrom.cc, velofactory.ch, velonova.ee, velonova.lt, velopoint.pl, velostation.com, weightweenies.starbike.com
-[BLIND] X0-CASSETTE: bez ceny (sklep blokuje, Google nie pokryl): 123kolo.cz, alfashirt.com, allbike.dk, alltricks.com, alltricks.de, alltricks.es, alltricks.fr, alltricks.it, alltricks.nl, bicispasaje.es, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.it, bike24.lu, bike24.nl, bike24.pl, bikeexchange.com, bikefast.pl, bikeimport.ch, buycycle.com, clcbike.com, community.mtb-mag.com, competitivecyclist.com, crunchbase.com, cyklomania.pl, decathlon.it, deporvillage.de, deporvillage.nl, deporvillage.pl, dieguteseiteberlin.de, fabreguesbicicletas.com, fiets.nl, gambacicli.com, gambacicli.fr, hb61bikes.com, idealo.es, idealo.fr, jensonusa.com, kazety.heureka.cz, kbike.es, kompletni-sady.heureka.cz, lordgun.com, lordgun.de, lordgunbicycles.com, lordgunbicycles.es, lordgunbicycles.fr, lvr-cycles.com, maklinbikeshop.com, mantel.com, mapquest.com, movatik.com, mtbstupak.cz, mytopbike.com, pepebike.cz, performancebike.com, pienarbikeshop.com, power-bikes.pl, powermetercity.com, probikeshop.de, prodieselparts.com, quantavici.com, r2-bike.com, rat-bikes.com, rei.com, rennrad-news.de, retezy.heureka.cz, ridewill.com, spectrumbike.cz, sunandski.com, tienda.benotto.com, usedbikes-ob.de, velofactory.ch, zonacycles.com, zumbistore.pl
-[BLIND] XX-SL-POWERMETER: bez ceny (sklep blokuje, Google nie pokryl): 123kolo.cz, aktywnawyprawa.com, alltricks.es, alltricks.fr, alltricks.it, alltricks.nl, backcountry.com, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.lu, bike24.nl, bike24.pl, bikedepotonline.com, bikeimport.ch, bortonemoto.com, carrefour.fr, chrissports.ch, chunkocycles.com, ciclosartia.com, competitivecyclist.com, cyclingweb.nl, cyklisticke-prislusenstvi.heureka.cz, cyklomania.pl, deporvillage.pl, eastcitycycles.com, erli.pl, erowery.pl, fitness-zone.cz, fnac.com, gambacicli.com, gambacicli.fr, hupnakolo.cz, ibkbike.com, ibkbike.fr, ibksport.com, ibksport.eu, jbi.bike, jensonusa.com, kingcyclesport.com, komparzon.com, kompletni-sady.heureka.cz, landrys.com, lordgunbicycles.com, mapquest.com, marketbeat.com, mtbiker.pl, n1bikes.com, nencinisport.it, pepebike.cz, performancebike.com, powermetercity.com, prontosoccorsoveterinarioroma.it, r2-bike.com, rei.com, ridewill.com, s1w.cz, shopforgeek.com, slapacikolo.cz, sledshedshop.com, spectrumbike.cz, starbike.com, taddeistore.com, tormino.com, tradeinn.com, veloabike.pl, velofactory.ch, velonova.ee, velonova.lt, weightweenies.starbike.com, zumbistore.pl
-[BLIND] GX-DERAILLEUR: bez ceny (sklep blokuje, Google nie pokryl): 123kolo.cz, 2mcyklosport.cz, 2peaksbikes.com, 3mk.pl, alberabike.fr, alltricks.com, alltricks.es, alltricks.fr, alltricks.it, alltricks.nl, ascekhn.com, astunke.lt, benscycle.com, bici10.com, bike24.at, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.it, bike24.lu, bike24.nl, bike24.pl, bikefast.pl, bikegallery.cz, booniesbikes.com, buycycle.com, canadabicycleparts.com, carrefour.fr, chadjacksonpainting.com, codeval.es, competitivecyclist.com, deporvillage.pl, dispano.fr, dynamitebikelab.com, ebike-mag.com, emilebicyclettes.com, eubike.pl, eurodel.no, fiets.nl, fitness-zone.cz, flybike.cz, fnac.com, gambacicli.com, gambacicli.fr, hb61bikes.com, hibike.com, hupnakolo.cz, ibksport.com, ibksport.fr, idealo.es, idealo.fr, jensonusa.com, kompletni-sady.heureka.cz, kscycleworks.com, landrys.com, ltmracing.com, mantel.com, mapquest.com, marbleheadcycle.com, megabici.com, nencinisport.it, ofbike.cz, pepebike.cz, performancebike.com, pitchbook.com, power-bikes.pl, prehazovacky.heureka.cz, productvraag.nl, r2-bike.com, racycles.com, rat-bikes.com, rat-bikes.eu, ratscycles.com, redrockbicycle.com, rei.com, sarasotamusicarchive.org, sardicicli.com, sportler.com, super-bike.pl, tracxn.com, trailforks.com, trodo.nl, univers-carbone.com, veloabike.pl, velofactory.ch, velonova.lt, warszawakomornik.com.pl, weldom.fr, yawpcyclery.com, zumbistore.pl
-[BLIND] IBS-V1X: bez ceny (sklep blokuje, Google nie pokryl): atypikwear.com, bikeforums.net, bowhunterssupplystore.com, britannica.com, businessinsider.com, caravelselect.com, cvs.com, dickssportinggoods.com, drivechainss.com, gearjunkie.com, golf.fandom.com, golfgalaxy.com, goodrx.com, iccbusinessproducts.com, indeed.com, infinity-saddle.de, jtoudnqznwmu.lol, lifestylecollection.mbusa.com, lostgolfballs.com, m.alibaba.com, mapquest.com, martechfiresolutions.com, mountaingenius.org, pl.thefreedictionary.com, precise-performance.co.uk, primepulselink.org, prodieselparts.com, projectcece.com, pubs.acs.org, racearoundpoland.pl, ridepeaksupply.com, rocketreach.co, saddleroute.com, sistemmarin.com.tr, store.dish.com, titleist.ca, titleist.co.kr, titleist.co.uk, titleist.com, titleist.eu, titleist.in.th, titleist.se, todays-golfer.com, tractorsupply.com, tracxn.com, velonews.pl, virginiachronicle.com, weightweenies.starbike.com, wills-vegan-shoes.in, xfinity.com
-[BLIND] X0-CHAIN: bez ceny (sklep blokuje, Google nie pokryl): 123kolo.cz, alltricks.fr, astunke.lt, best-bike-parts.de, bici10.com, bicicletasapedales.com, bicispasaje.es, bike24.at, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.it, bike24.pl, bikesportadventure.com, bikesportul.cz, canadabicycleparts.com, catenagroup.es, competitivecyclist.com, fabreguesbicicletas.com, fanatykco.com, fnac.com, gambacicli.com, gambacicli.fr, grofova.cz, homedepot.com, ibkbike.com, ibkbike.fr, ibksport.com, ibksport.de, ibksport.es, ibksport.eu, ibksport.nl, idealo.at, idealo.es, idealo.fr, indeed.com, jensonusa.com, kbike.es, lordgun.com, lordgunbicycles.com, lordgunbicycles.es, lordgunbicycles.fr, mapquest.com, merriam-webster.com, pepebike.cz, performancebike.com, placedeslibraires.fr, powermetercity.com, quantavici.com, r2-bike.com, rei.com, retezy.heureka.cz, sklep.kadrzynski.pl, spectrumbike.cz, sportler.com, sprint-rowery.pl, taddeistore.com, trodo.es, trodo.fr, tudetic.com, tuning-bikes.de, vadebicis.com, velofactory.ch, vitalbikechains.com, wrightpediatricdentistry.com, zumbistore.pl
-[BLIND] FORCE-AXS-LEWA: bez ceny (sklep blokuje, Google nie pokryl): allbike.dk, alltricks.com, alltricks.de, alltricks.fr, alltricks.it, bdc-mag.com, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fr, bike24.it, bike24.lu, bike24.pl, bikeacademyshop.com, bikecomponenti.com, bikeimport.ch, bikesportworld.de, britannica.com, buycycle.com, competitivecyclist.com, creoproject.pl, cryptorank.io, cyclehubbox.com, decathlon.pl, deporvillage.de, deporvillage.it, deporvillage.pl, dialedcyclinglab.com, elvmotors.com, exactlywhatistime.com, fabreguesbicicletas.com, fahrradteiledirekt.com, galaxus.it, gambacicli.com, gambacicli.fr, ibkbike.com, ibksport.es, ibksport.eu, idealo.es, idealo.fr, indeed.com, intheknowcycling.com, jensonusa.com, leboncoin.fr, lordgun.com, lordgun.de, lordgunbicycles.com, lordgunbicycles.es, lordgunbicycles.fr, lvr-cycles.com, mantel.com, mapquest.com, movatik.com, nencinisport.it, parcosanpaolo.it, powermetercity.com, prolocotrade.si, r2-bike.com, rower.com.pl, rowerowy.com.pl, sanferbike.com, shop.free-bike.net, sprint-rowery.pl, starbike.com, tracxn.com, tradeinn.com, troc-velo.com, vcelisvet.cz, veloabike.pl, velofactory.ch, velondo.at, velondo.it, velondo.pl, velonova.ee, velopoint.pl, zoominfo.com
-[BLIND] GARBARUK-40T-AERO: bez ceny (sklep blokuje, Google nie pokryl): apsaccessori.it, axevotech.eu, az-kuchyn.cz, backcountry.com, batacz.cz, beko.com, belk.com, bell-italia.com, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.lu, bike24.nl, bike24.pl, bikeinside.org, bikepart.cz, binlist.io, bol.com, bruneau.nl, camelcamelcamel.com, carrefour.es, carrefour.fr, cincodias.elpais.com, competitivecyclist.com, cyklomania.pl, cz.kompass.com, dashaus-southeastasia.com, digitalbayshop.it, drogerka24.cz, elektramat.nl, elektro-produkt.cz, elektroshop.nl, empresite.eleconomista.es, es.kompass.com, europages.it, europages.pl, fabreguesbicicletas.com, fcpeuro.com, fnac.com, fnac.es, fr.kompass.com, galaxus.de, galaxus.fr, galaxus.nl, gama-naradi.cz, gowork.pl, grabagun.com, hap.pl, heizungsdiscount24.de, homedepot.com, intermotors.pl, ipublimar.pl, it.kompass.com, kaufland.fr, kaufland.pl, kompass.com, leroymerlin.es, leroymerlin.fr, levelninesports.com, lordgun.com, lordgunbicycles.com, lowes.com, mapquest.com, marketbeat.com, maxoutil.com, mitap.cz, nl.kompass.com, nrpzs.uzis.cz, okcaller.com, owg.pl, pajm.pl, pepebike.cz, pharmasi.it, pl.kompass.com, pl.rs-online.com, policie.gov.cz, powermetercity.com, prezzifarmaco.it, r2-bike.com, ranking-empresas.lasprovincias.es, rennrad-news.de, sahadevafoundation.com, schuurman-et.nl, shop.cec.com, shop.dece.cz, siteone.com, starbike.com, target.com, tellows.com, toolsxl.nl, tormino.com, tradeinn.com, traversbikes.com, turnermotorsport.com, weightweenies.starbike.com, wlw.de, worten.es, zoominfo.com, zwieger.pl
+[BLIND] X0-CASSETTE: bez ceny (sklep blokuje, Google nie pokryl): alfashirt.com, allbike.dk, alltricks.com, alltricks.de, alltricks.es, alltricks.fr, alltricks.it, alltricks.nl, bicispasaje.es, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.it, bike24.lu, bike24.nl, bike24.pl, bikeexchange.com, bikefast.pl, bikeimport.ch, buycycle.com, clcbike.com, community.mtb-mag.com, competitivecyclist.com, crunchbase.com, cyklomania.pl, decathlon.it, deporvillage.de, deporvillage.nl, deporvillage.pl, dieguteseiteberlin.de, fabreguesbicicletas.com, fiets.nl, gambacicli.com, gambacicli.fr, hb61bikes.com, idealo.es, idealo.fr, jensonusa.com, kazety.heureka.cz, kbike.es, kompletni-sady.heureka.cz, lordgun.com, lordgun.de, lordgunbicycles.com, lordgunbicycles.es, lordgunbicycles.fr, lvr-cycles.com, maklinbikeshop.com, mapquest.com, movatik.com, mytopbike.com, performancebike.com, pienarbikeshop.com, power-bikes.pl, powermetercity.com, probikeshop.de, prodieselparts.com, quantavici.com, r2-bike.com, rat-bikes.com, rei.com, rennrad-news.de, retezy.heureka.cz, ridewill.com, stashcycles.com, sunandski.com, tienda.benotto.com, usedbikes-ob.de, velofactory.ch, zonacycles.com, zumbistore.pl
+[BLIND] GX-DERAILLEUR: bez ceny (sklep blokuje, Google nie pokryl): 2peaksbikes.com, abalos-tx.com, alberabike.fr, alltricks.com, alltricks.es, alltricks.fr, alltricks.it, alltricks.nl, ascekhn.com, benscycle.com, bike24.at, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.it, bike24.lu, bike24.nl, bike24.pl, bikefast.pl, bikegallery.cz, booniesbikes.com, buycycle.com, canadabicycleparts.com, carrefour.fr, chadjacksonpainting.com, codeval.es, competitivecyclist.com, deporvillage.pl, dispano.fr, dynamitebikelab.com, eagle.justrite.com, ebike-mag.com, ebikestore.shop, emilebicyclettes.com, eubike.pl, eurodel.no, fiets.nl, fnac.com, gambacicli.com, gambacicli.fr, hb61bikes.com, hibike.com, ibksport.com, ibksport.fr, idealo.es, idealo.fr, jensonusa.com, kompletni-sady.heureka.cz, kscycleworks.com, landrys.com, ltmracing.com, mapquest.com, marbleheadcycle.com, megabici.com, nencinisport.it, performancebike.com, pitchbook.com, power-bikes.pl, prehazovacky.heureka.cz, productvraag.nl, r2-bike.com, racycles.com, rat-bikes.com, rat-bikes.eu, ratscycles.com, redrockbicycle.com, rei.com, sarasotamusicarchive.org, sardicicli.com, sportler.com, super-bike.pl, tracxn.com, trodo.nl, univers-carbone.com, veloabike.pl, velofactory.ch, velonova.lt, warszawakomornik.com.pl, weldom.fr, yawpcyclery.com, zumbistore.pl
+[BLIND] GARBARUK-40T-AERO: bez ceny (sklep blokuje, Google nie pokryl): apsaccessori.it, axevotech.eu, backcountry.com, batacz.cz, beko.com, belk.com, bell-italia.com, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.lu, bike24.nl, bike24.pl, bikeinside.org, binlist.io, bol.com, bruneau.nl, camelcamelcamel.com, carrefour.es, carrefour.fr, cincodias.elpais.com, competitivecyclist.com, cyklomania.pl, cz.kompass.com, digitalbayshop.it, elektro-produkt.cz, elektroshop.nl, empresite.eleconomista.es, es.kompass.com, europages.it, europages.pl, fabreguesbicicletas.com, fcpeuro.com, fnac.com, fnac.es, fr.kompass.com, galaxus.de, galaxus.fr, galaxus.nl, gowork.pl, grabagun.com, hap.pl, heizungsdiscount24.de, homedepot.com, intermotors.pl, ipublimar.pl, it.kompass.com, kaufland.fr, kaufland.pl, kompass.com, leroymerlin.es, leroymerlin.fr, levelninesports.com, lordgun.com, lordgunbicycles.com, lowes.com, mapquest.com, marketbeat.com, maxoutil.com, mitap.cz, nl.kompass.com, nrpzs.uzis.cz, okcaller.com, owg.pl, pajm.pl, perfectplus.com.pl, pl.kompass.com, pl.rs-online.com, policie.gov.cz, powermetercity.com, prezzifarmaco.it, r2-bike.com, rennrad-news.de, schuurman-et.nl, shop.cec.com, shop.dece.cz, siteone.com, starbike.com, target.com, tellows.com, toolsxl.nl, tormino.com, traversbikes.com, turnermotorsport.com, weightweenies.starbike.com, wlw.de, worten.es, zoominfo.com, zwieger.pl
+[BLIND] IBS-V1X: bez ceny (sklep blokuje, Google nie pokryl): atypikwear.com, bikeforums.net, bowhunterssupplystore.com, britannica.com, businessinsider.com, caravelselect.com, diamondtechnique.com, dickssportinggoods.com, gearjunkie.com, golf.fandom.com, golfballs.com, golfgalaxy.com, golfpass.com, goodrx.com, indeed.com, infinity-saddle.de, jtoudnqznwmu.lol, lifestylecollection.mbusa.com, lostgolfballs.com, m.alibaba.com, mapquest.com, martechfiresolutions.com, mountaingenius.org, pgn-nuenen.nl, picclick.es, pl.thefreedictionary.com, precise-performance.co.uk, primepulselink.org, prodieselparts.com, projectcece.com, pubs.acs.org, racearoundpoland.pl, ridepeaksupply.com, rocketreach.co, sistemmarin.com.tr, store.dish.com, titleist.ca, titleist.co.kr, titleist.co.uk, titleist.com, titleist.eu, titleist.in.th, titleist.se, todays-golfer.com, tractorsupply.com, tracxn.com, virginiachronicle.com, weightweenies.starbike.com, wills-vegan-shoes.in, x.com, xfinity.com
+[BLIND] FORCE-AXS-PRAWA: bez ceny (sklep blokuje, Google nie pokryl): 3mpolska.pl, academiadetopografie.ro, alltricks.fr, alltricks.it, auto-doc.fr, autodoc.pl, baldersbychurch.com, bellatisport.com, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fr, bike24.it, bike24.lu, bike24.nl, bike24.pl, bikeacademyshop.com, bikefast.pl, birk.no, bretagne-materiaux.fr, buycycle.com, capsfc.org, chrissports.ch, competitivecyclist.com, cryptorank.io, cyklisticke-prislusenstvi.heureka.cz, cyklomania.pl, darfi.net, decathlon.de, deporvillage.com, deporvillage.de, deporvillage.it, eglisearena.com, fabreguesbicicletas.com, fnac.com, galaxus.de, gambacicli.com, gambacicli.fr, gtstore.cz, hygi.de, ibkbike.ch, ibkbike.com, ibkbike.de, ibkbike.fr, ibksport.ch, ibksport.de, ibksport.es, idealo.es, idealo.fr, indeed.com, jensonusa.com, kola-radotin.cz, kompletni-sady.heureka.cz, kraftfahrrad.de, leboncoin.fr, lordgun.com, lordgun.de, lordgunbicycles.com, lordgunbicycles.fr, lvr-cycles.com, mapquest.com, nencinisport.it, otto.de, pajm.pl, papiermacherschule.at, powermetercity.com, r2-bike.com, rat-bikes.com, rat-bikes.eu, rennrad-news.de, resocafecantineasso.fr, saintaubindecrosville.fr, sanferbike.com, servi-a.com, sklep.kadrzynski.pl, sprint-rowery.pl, tracxn.com, tradergames.fr, troc-velo.com, universalcycles.com, veloabike.pl, velodrom.cc, velofactory.ch, velonova.ee, velonova.lt, velopoint.pl, weightweenies.starbike.com, wertykal.com
+[BLIND] XX-SL-POWERMETER: bez ceny (sklep blokuje, Google nie pokryl): aktywnawyprawa.com, alltricks.es, alltricks.fr, alltricks.it, alltricks.nl, backcountry.com, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.lu, bike24.nl, bike24.pl, bikedepotonline.com, bikeimport.ch, bortonemoto.com, carrefour.fr, chrissports.ch, chunkocycles.com, ciclosartia.com, competitivecyclist.com, cyclingweb.nl, cyklisticke-prislusenstvi.heureka.cz, cyklomania.pl, deporvillage.pl, eastcitycycles.com, erli.pl, erowery.pl, fnac.com, gambacicli.com, gambacicli.fr, ibkbike.com, ibkbike.fr, ibksport.com, ibksport.eu, jbi.bike, jensonusa.com, kastor-bike.erli.pl, kingcyclesport.com, komparzon.com, kompletni-sady.heureka.cz, landrys.com, lordgunbicycles.com, mapquest.com, marketbeat.com, n1bikes.com, nencinisport.it, performancebike.com, powermetercity.com, prontosoccorsoveterinarioroma.it, r2-bike.com, rei.com, ridewill.com, shopforgeek.com, slapacikolo.cz, sledshedshop.com, starbike.com, taddeistore.com, tormino.com, veloabike.pl, velofactory.ch, velonova.ee, velonova.lt, weightweenies.starbike.com, zumbistore.pl
+[BLIND] X0-CHAIN: bez ceny (sklep blokuje, Google nie pokryl): abalos-tx.com, alltricks.fr, alutech-cycles.com, best-bike-parts.de, bicicletasapedales.com, bicispasaje.es, bike24.at, bike24.com, bike24.de, bike24.es, bike24.fi, bike24.fr, bike24.it, bike24.pl, bikesportadventure.com, canadabicycleparts.com, competitivecyclist.com, fabreguesbicicletas.com, fanatykco.com, fnac.com, gambacicli.com, gambacicli.fr, grofova.cz, homedepot.com, ibkbike.com, ibkbike.fr, ibksport.com, ibksport.de, ibksport.es, ibksport.eu, ibksport.nl, idealo.at, idealo.es, idealo.fr, indeed.com, jensonusa.com, kbike.es, lordgun.com, lordgunbicycles.com, lordgunbicycles.es, lordgunbicycles.fr, mapquest.com, merriam-webster.com, performancebike.com, placedeslibraires.fr, powermetercity.com, quantavici.com, r2-bike.com, rei.com, retezy.heureka.cz, sklep.kadrzynski.pl, sportler.com, sprint-rowery.pl, taddeistore.com, trodo.es, trodo.fr, tudetic.com, tuning-bikes.de, vadebicis.com, velofactory.ch, wrightpediatricdentistry.com, x.com, zumbistore.pl
+[BLIND] FORCE-AXS-LEWA: bez ceny (sklep blokuje, Google nie pokryl): allbike.dk, alltricks.com, alltricks.de, alltricks.fr, alltricks.it, baldersbychurch.com, bdc-mag.com, bike24.at, bike24.be, bike24.com, bike24.de, bike24.es, bike24.fr, bike24.it, bike24.lu, bike24.pl, bikeacademyshop.com, bikecomponenti.com, bikeimport.ch, bikesportworld.de, britannica.com, buycycle.com, carlsbadinn.com, cingolanibikeshop.com, competitivecyclist.com, creoproject.pl, cryptorank.io, cyclehubbox.com, decathlon.pl, deporvillage.de, deporvillage.it, deporvillage.pl, dialedcyclinglab.com, elvmotors.com, exactlywhatistime.com, fabreguesbicicletas.com, fahrradteiledirekt.com, galaxus.it, gambacicli.com, gambacicli.fr, ibkbike.com, ibksport.es, ibksport.eu, idealo.es, idealo.fr, indeed.com, intheknowcycling.com, jensonusa.com, lordgun.com, lordgun.de, lordgunbicycles.com, lordgunbicycles.es, lordgunbicycles.fr, lvr-cycles.com, mapquest.com, movatik.com, nencinisport.it, parcosanpaolo.it, powermetercity.com, r2-bike.com, ridewill.it, rower.com.pl, rowerowy.com.pl, sanferbike.com, shop.free-bike.net, sprint-rowery.pl, starbike.com, tracxn.com, troc-velo.com, vcelisvet.cz, veloabike.pl, velofactory.ch, velondo.at, velondo.it, velondo.pl, velonova.ee, velopoint.pl, wertykal.com, zoominfo.com
 [BLIND] Canyon S15 VCLS 2.0: bez ceny (sklep blokuje, Google nie pokryl): biclo.pl, buycycle.com, dell.com, fiets.nl, fmaofns.com, manualslib.de, mapquest.com, mtbiker.cz, mtbiker.de, mtbiker.it, mtbiker.pl, pitchbook.com, printables.com, rennrad-news.de, ricardo.ch, sets-robot.com, testbericht.de, tracxn.com, velonova.lt, weightweenies.starbike.com
 [HISTORIA] Canyon S15 VCLS 2.0: najnizsza 600.0 PLN (olx.pl)
 [HISTORIA] IBS-V1X: najnizsza 1599.28 PLN (cyclingupgrades.com)
@@ -3780,6 +3813,6 @@ Produkty: ['Canyon S15 VCLS 2.0', 'IBS-V1X', 'FORCE-AXS-LEWA', 'FORCE-AXS-PRAWA'
 [HISTORIA] XX-SL-POWERMETER: najnizsza 1612.32 PLN (bike-discount.de)
 [HISTORIA] GARBARUK-40T-AERO: najnizsza 298.06 PLN (derbaranski.shop)
 [EXCEL] Zapisano /home/runner/work/PriceChecker/PriceChecker/output/prices.xlsx
-[CZAS] Light FIRE: przebieg trwal 183 min 38 s
+[CZAS] run z harmonogramu: przebieg trwal 189 min 11 s
 [DASHBOARD] Zapisano /home/runner/work/PriceChecker/PriceChecker/output/dashboard.html (+ docs/index.html dla GitHub Pages)
 Gotowe.
